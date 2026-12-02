@@ -1,0 +1,8 @@
+code,payment_format
+0,Reinvestment
+1,Cheque
+2,Credit Card
+3,ACH
+4,Cash
+5,Wire
+6,Bitcoin
