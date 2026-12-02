@@ -1,0 +1,24 @@
+receipt_id,line_no,text,amount,scope,legibility,reason
+R01,1,1554 Belgium Beer,9.09,alcohol,clear,alcohol (outside CPI food at home)
+R05,41,[illegible],,food,illegible,food line with an unreadable amount
+R05,42,BATON ... FAIR TRADE,,food,illegible,food line with an unreadable amount
+R05,47,CAULIFLOWER RAINBOW ORGANIC,,food,illegible,food line with an unreadable amount
+R05,55,PRESERVE RECYCLINE TOOTHBRUSH,2.99,nonfood,clear,"not food (household goods, medicine, fuel)"
+R05,61,[partly illegible] BLEND,,food,illegible,food line with an unreadable amount
+R05,62,[illegible],,food,illegible,food line with an unreadable amount
+R06,1,BigRollPaperTowels/100sh/11x8,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,2,BigRollPaperTowels/100sh/11x8,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,3,BigRollPaperTowels/100sh/11x8,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,4,GladGallonZipperStorageBag10c,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,8,DURABLE-WaxPaper/50SqFt#75050,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,10,HalloweenCrmcPlntrNnPlHD31102,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R06,20,Venezia Soap Coconut,0.9999,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,8,S/K NAPKINS 140,0.63,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,13,FLEX STRAWS,0.89,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,14,"SWTHR PLATES7""48",1.63,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,19,BALOONS 14CT,1.25,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,21,KLEENEX POCKET,1.29,nonfood,clear,"not food (household goods, medicine, fuel)"
+R09,27,CHEER 96ZPP499,4.29,nonfood,clear,"not food (household goods, medicine, fuel)"
+R11,7,[out of focus] EGGLANDS,,food,illegible,food line with an unreadable amount
+R11,8,[out of focus] LAYERED DIP,,food,illegible,food line with an unreadable amount
+R11,9,[out of focus] CHICKEN SALAD,,food,illegible,food line with an unreadable amount

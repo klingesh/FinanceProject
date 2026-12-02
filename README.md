@@ -1,10 +1,10 @@
-# Finance portfolio: ten projects in valuation, financial modelling, FP&A and quantitative finance
+# Finance portfolio: projects in valuation, financial modelling, FP&A and quantitative finance
 
-Ten projects built on public data for Indian listed companies and markets, from financial statement analysis and valuation to an LBO, portfolio optimisation, Value at Risk and options pricing. Projects 1-7 are built in Excel with live formulas (Project 5 adds a 9-page research report); projects 8-10 are Python notebooks. Every project folder has the model or code, a README with the method and results, the original source files with links (`source_data/`), a plain-language guide (`explained_simply/`) and automated checks that confirm the numbers.
+The first ten projects use public data for Indian listed companies and markets, from financial statement analysis and valuation to an LBO, portfolio optimisation, Value at Risk and options pricing. Projects 1-7 are built in Excel with live formulas (Project 5 adds a 9-page research report); projects 8-10 are Python notebooks. Every project folder has the model or code, a README with the method and results, the original source files with links (`source_data/`), a plain-language guide (`explained_simply/`) and automated checks that confirm the numbers.
 
 Data is as of October 2026: Project 1 uses accounts downloaded on 15-Oct-2026, Project 2 prices from 19-Oct-2026, and the other projects data to the 30-Oct-2026 close.
 
-## The ten projects
+## Projects
 
 | # | Project | Company or data | What it shows | Headline result |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Data is as of October 2026: Project 1 uses accounts downloaded on 15-Oct-2026, P
 | 8 | [Portfolio analysis](08-portfolio-analysis/) | Ten NIFTY 50 stocks, Nov-2021 to Oct-2026 | Returns, volatility, beta, Sharpe ratio, efficient frontier, out-of-sample test (Python) | Maximum-Sharpe portfolio 1.03 against 0.47 for equal weights; fitted on 2021-24, it lost 4.4% a year in 2024-26 |
 | 9 | [Risk analysis: Value at Risk](09-risk-analysis-var/) | ₹1 crore portfolio of six NSE-listed ETFs | Historical, parametric and Monte Carlo VaR and Expected Shortfall, backtests (Python) | One-day 99% VaR ₹1.56 lakh (historical) against ₹1.29 lakh (normal); the normal model fails the backtest |
 | 10 | [Options pricing](10-options-pricing/) | NIFTY 50 index options, 30-Oct-2026 | Black-Scholes, binomial trees, Greeks, implied volatility, delta hedging (Python) | 23-Nov-2026 at-the-money implied volatility 14.07%; puts struck 5% below the forward trade at 4.41 volatility points more than calls struck 5% above it |
+| 12 | [Personal inflation tracker](12-personal-inflation-tracker/) | Public US grocery receipts and BLS prices | Reweight food price changes by receipt spending, benchmark OCR and track the gap | Basket inflation of 2.69% against official food-at-home inflation of 2.50% in October 2026 |
 
 ## Selected charts
 
@@ -66,6 +67,6 @@ Company annual reports, results and investor presentations; NSE data (option cha
 
 ## Branches
 
-Each project was built on its own branch (`project-01-ratio-analysis` to `project-10-options-pricing`) and merged into `main` through a pull request, so `main` holds all ten.
+The first ten projects were built on separate branches (`project-01-ratio-analysis` to `project-10-options-pricing`) and merged into `main` through a pull request, with subsequent projects reviewed individually.
 
 Educational projects, not investment advice.

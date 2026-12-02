@@ -1,0 +1,12 @@
+receipt_id,rotate_cw,crop,blur_boxes,why
+R01,90,"0.27,0.0,0.67,1.0","0.30,0.148,0.66,0.190;0.30,0.195,0.66,0.275;0.30,0.81,0.62,0.855",card digits and payment codes; crop drops a person's leg
+R02,90,"0.32,0.0,0.70,1.0","0.49,0.065,0.57,0.080;0.34,0.818,0.66,0.893;0.34,0.915,0.66,0.972",store manager's first name; card digits and payment codes; transaction barcode
+R03,90,"0.12,0.05,0.88,1.0","0.45,0.216,0.62,0.247;0.28,0.53,0.68,0.63;0.28,0.69,0.73,0.79",store manager's first name; card digits and payment codes; transaction barcode
+R04,90,"0.10,0.02,0.90,1.0","0.44,0.19,0.58,0.215;0.26,0.535,0.65,0.65;0.26,0.70,0.70,0.80",store manager's first name; card digits and payment codes; transaction barcode
+R05,90,"0.22,0.02,0.54,1.0","0.23,0.80,0.535,0.877;0.46,0.888,0.535,0.912",card digits and payment codes; cashier's first name
+R06,0,"0.0,0.0,1.0,1.0","0.29,0.862,0.43,0.884",cashier's first name
+R07,0,"0.0,0.0,1.0,1.0",,no personal data
+R08,0,"0.0,0.0,1.0,1.0","0.22,0.85,0.80,0.905",survey user ID and password
+R09,0,"0.0,0.0,1.0,1.0",,no personal data
+R10,0,"0.0,0.0,1.0,1.0",,no personal data (a finger is visible)
+R11,0,"0.12,0.0,1.0,1.0",,crop drops the edge of a second receipt (card and cashier fields)
