@@ -1,0 +1,11 @@
+model,item,value
+rules,k_out,8.0
+rules,k_in,4.0
+rules,h_pass,12.0
+rules,w_cyc,168.0
+hgb_tx,boosting_rounds,54.0
+hgb_tx,n_features,8.0
+hgb_tx,val_pr_auc,0.05176069867262328
+hgb_graph,boosting_rounds,298.0
+hgb_graph,n_features,40.0
+hgb_graph,val_pr_auc,0.3214757927607302

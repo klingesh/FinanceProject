@@ -1,0 +1,28 @@
+url,file,datetime,status,bytes
+https://web.archive.org/web/20261128150229id_/https://download.bls.gov/pub/time.series/cu/cu.item,source_data/bls/catalog/cu.item.txt,2026-12-01 22:29:38,200,16554
+https://web.archive.org/web/20261128150236id_/https://download.bls.gov/pub/time.series/ap/ap.item,source_data/bls/catalog/ap.item.txt,2026-12-01 22:29:41,200,9242
+https://web.archive.org/web/20250802020720id_/https://download.bls.gov/pub/time.series/ap/ap.series,source_data/bls/catalog/ap.series.txt,2026-12-01 22:29:46,200,230906
+https://web.archive.org/web/20261128083418id_/https://www.bls.gov/cpi/tables/relative-importance/2025.xlsx,source_data/bls/relative_importance/BLS_CPI_relative_importance_2025.xlsx,2026-12-01 22:29:50,200,59502
+https://web.archive.org/web/20261119230905id_/https://www.bls.gov/cpi/tables/relative-importance/2025.htm,source_data/bls/relative_importance/BLS_CPI_relative_importance_2025.htm,2026-12-01 22:29:54,200,98653
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/cu_00.json,2026-12-01 22:33:37,200,263241
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/cu_01.json,2026-12-01 22:33:41,200,244378
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/cu_02.json,2026-12-01 22:33:45,200,263233
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/cu_03.json,2026-12-01 22:33:49,200,263235
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 15 series 2017-2026),source_data/bls/api/cu_04.json,2026-12-01 22:33:53,200,156919
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/ap_00.json,2026-12-01 22:33:56,200,2411
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/ap_01.json,2026-12-01 22:34:00,200,2411
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 6 series 2017-2026),source_data/bls/api/ap_02.json,2026-12-01 22:34:03,200,643
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/ap_00.json,2026-12-01 23:11:13,200,249136
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 25 series 2017-2026),source_data/bls/api/ap_01.json,2026-12-01 23:11:16,200,238198
+https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST 6 series 2017-2026),source_data/bls/api/ap_02.json,2026-12-01 23:11:20,200,53661
+https://upload.wikimedia.org/wikipedia/commons/f/f3/OSE_Food_Receipt_-_Cameron_Market_21_July_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,source_data/receipts/original/R01_original.jpg,2026-12-01 22:18:28,200,4223637
+https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/OSE_Apprenticeship_Food_Receipt_-_WalMart_25_July_2021.jpeg/3840px-OSE_Apprenticeship_Food_Receipt_-_WalMart_25_July_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,source_data/receipts/original/R02_original.jpg,2026-12-01 22:17:59,200,2947750
+https://upload.wikimedia.org/wikipedia/commons/a/af/Walmart_Food_Receipt_8_Sep_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,source_data/receipts/original/R03_original.jpg,2026-12-01 22:18:58,200,3709820
+https://upload.wikimedia.org/wikipedia/commons/9/9c/Walmart_Food_Receipt_11_Sep_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,source_data/receipts/original/R04_original.jpg,2026-12-01 22:18:46,200,3809846
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Trader_Joe%E2%80%99s_Food_Receipt_12_Sep_2021.jpeg/3840px-Trader_Joe%E2%80%99s_Food_Receipt_12_Sep_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,source_data/receipts/original/R05_original.jpg,2026-12-01 22:18:36,200,1886705
+https://upload.wikimedia.org/wikipedia/commons/3/31/99_cents_only_store_receipt_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,source_data/receipts/original/R06_original.jpg,2026-12-01 22:17:51,200,694806
+https://upload.wikimedia.org/wikipedia/commons/9/9e/Family_Dollar_store_receipt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,source_data/receipts/original/R07_original.jpg,2026-12-01 22:17:55,200,130950
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Target_Receipt_5-12-2018.jpg/3840px-Target_Receipt_5-12-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,source_data/receipts/original/R08_original.jpg,2026-12-01 22:18:32,200,2040853
+https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Alexander%27s_Supermarket_receipt%2C_late_twentieth_century.tif/lossless-page1-500px-Alexander%27s_Supermarket_receipt%2C_late_twentieth_century.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,source_data/receipts/original/R09_original.jpg,2026-12-01 22:17:53,200,820446
+https://live.staticflickr.com/65535/52084850605_b2024eb016_b.jpg,source_data/receipts/original/R10_original.jpg,2026-12-01 22:24:20,200,166204
+https://live.staticflickr.com/5160/13431958883_18ff8386aa_b.jpg,source_data/receipts/original/R11_original.jpg,2026-12-01 22:24:25,200,80393

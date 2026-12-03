@@ -1,0 +1,17 @@
+metric,value
+receipts,11.0
+true readable lines,234.0
+true lines found (count),162.0
+amounts exactly right (count),155.0
+parsed lines (count),188.0
+items found (%),69.23076923076923
+"amount exactly right, of found lines (%)",95.67901234567901
+"amount exactly right, of all readable lines (%)",66.23931623931624
+precision: parsed lines that match a true line (%),86.17021276595744
+printed total read correctly (receipts),8.0
+receipts with a printed total,9.0
+parsed items + tax add up to the parsed total (receipts),3.0
+receipts where a total was parsed,8.0
+parsed items + tax add up to the true printed total (receipts),3.0
+date read correctly (receipts),6.0
+receipts with a printed date,7.0
