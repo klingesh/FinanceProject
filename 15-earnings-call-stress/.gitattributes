@@ -1,0 +1,17 @@
+*.pdf binary
+*.xlsx binary
+*.xls binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.docx binary
+*.pptx binary
+*.parquet binary
+*.mp3 binary
+*.wav binary
+*.m4a binary
+*.duckdb binary
+*.gz binary
+*.mp4 binary

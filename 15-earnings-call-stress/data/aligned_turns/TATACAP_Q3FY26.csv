@@ -1,0 +1,93 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,100,101,99,0.0,40.91,101
+1,Viral Shah,host,,prepared,False,125,126,122,41.81,82.83,125
+2,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,prepared,True,2820,2886,2722,84.56,1462.52,2913
+3,Moderator,moderator,,qa,False,23,25,25,1468.25,1505.16,82
+4,Raghav,analyst,,qa,False,57,57,57,1508.98,1528.95,57
+5,Sandeep Tripathy,management,HEAD OF STRATEGY AND INVESTOR RELATIONS – TATA CAPITAL LIMITED,qa,False,11,11,7,1529.75,1531.35,7
+6,Raghav,analyst,,qa,False,48,49,48,1531.65,1547.55,49
+7,Rakesh Bhatia,management,CHIEF FINANCIAL OFFICER – TATA CAPITAL LIMITED,qa,True,82,84,78,1549.43,1571.77,83
+8,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,24,24,23,1573.17,1583.51,26
+9,Raghav,analyst,,qa,False,21,21,20,1588.08,1595.94,24
+10,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,19,20,12,1598.37,1671.22,72
+11,Sandeep Tripathy,management,HEAD OF STRATEGY AND INVESTOR RELATIONS – TATA CAPITAL LIMITED,qa,False,14,14,14,1675.97,1689.79,22
+12,Raghav,analyst,,qa,False,11,11,11,1692.42,1696.44,11
+13,Moderator,moderator,,qa,False,21,21,20,1699.19,1707.03,21
+14,Avinash Singh,analyst,,qa,False,220,223,188,1710.73,1807.58,247
+15,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,309,311,282,1812.35,1944.03,317
+16,Avinash Singh,analyst,,qa,False,96,97,89,1947.74,1977.95,98
+17,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,184,184,180,1978.67,2055.56,186
+18,Avinash Singh,analyst,,qa,False,4,4,4,2057.89,2058.93,4
+19,Moderator,moderator,,qa,False,18,18,16,2059.09,2068.97,20
+20,Nischint Chawathe,analyst,,qa,False,51,52,45,2070.79,2091.52,48
+21,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,160,161,154,2092.97,2161.51,160
+22,Nischint Chawathe,analyst,,qa,False,30,31,31,2163.76,2171.18,31
+23,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,31,31,30,2172.85,2183.81,30
+24,Nischint Chawathe,analyst,,qa,False,1,1,1,,,0
+25,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,86,87,87,2189.78,2233.98,97
+26,Nischint Chawathe,analyst,,qa,False,26,26,20,2236.75,2245.75,28
+27,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,97,97,91,2246.77,2284.06,97
+28,Nischint Chawathe,analyst,,qa,False,46,46,45,2287.5,2305.18,46
+29,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,221,221,216,2306.74,2398.16,234
+30,Nischint Chawathe,analyst,,qa,False,14,14,14,2401.04,2405.64,16
+31,Moderator,moderator,,qa,False,21,21,16,2406.3,2417.46,24
+32,Sucrit D Patil,analyst,,qa,False,81,81,77,2418.52,2455.62,79
+33,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,228,228,219,2457.35,2556.54,230
+34,Sucrit D Patil,analyst,,qa,False,63,63,63,2557.9,2585.39,63
+35,Rakesh Bhatia,management,CHIEF FINANCIAL OFFICER – TATA CAPITAL LIMITED,qa,True,173,178,161,2587.89,2663.97,206
+36,Sucrit D Patil,analyst,,qa,False,17,17,16,2666.41,2669.67,16
+37,Moderator,moderator,,qa,False,18,18,17,2674.03,2680.67,18
+38,Abhijit Tibrewal,analyst,,qa,False,93,93,91,2682.35,2719.03,93
+39,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,163,163,163,2720.33,2792.28,171
+40,Abhijit Tibrewal,analyst,,qa,False,20,20,18,2795.86,2801.9,19
+41,Moderator,moderator,,qa,False,6,6,0,,,0
+42,Abhijit Tibrewal,analyst,,qa,False,4,4,1,,,0
+43,Moderator,moderator,,qa,False,3,3,0,,,0
+44,Abhijit Tibrewal,analyst,,qa,False,99,99,96,2817.13,2856.49,97
+45,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,223,223,207,2857.74,2958.05,229
+46,Abhijit Tibrewal,analyst,,qa,False,31,31,5,2984.27,2990.83,19
+47,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,77,77,66,2992.57,3024.29,70
+48,Abhijit Tibrewal,analyst,,qa,False,6,6,0,,,0
+49,Moderator,moderator,,qa,False,11,11,0,,,0
+50,Abhijit Tibrewal,analyst,,qa,False,4,4,0,,,0
+51,Moderator,moderator,,qa,False,1,1,0,,,0
+52,Abhijit Tibrewal,analyst,,qa,False,129,130,89,3050.08,3088.1,105
+53,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,19,19,18,3090.04,3105.33,19
+54,Abhijit Tibrewal,analyst,,qa,False,6,6,6,3108.6,3111.42,6
+55,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,1,1,1,,,0
+56,Abhijit Tibrewal,analyst,,qa,False,4,4,2,,,0
+57,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,2,2,2,,,0
+58,Moderator,moderator,,qa,False,24,24,24,3117.78,3127.02,24
+59,Himanshu Taluja,analyst,,qa,False,127,127,118,3129.29,3177.62,130
+60,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,146,146,142,3179.34,3248.04,144
+61,Himanshu Taluja,analyst,,qa,False,20,20,18,3249.5,3259.29,21
+62,Sarosh Amaria,analyst,,qa,False,65,68,67,3259.94,3289.69,74
+63,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,9,9,9,3289.69,3293.75,10
+64,Himanshu Taluja,analyst,,qa,False,90,90,85,3300.7,3331.35,97
+65,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,185,186,173,3335.02,3417.66,176
+66,Himanshu Taluja,analyst,,qa,False,4,4,3,3425.02,3425.86,3
+67,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,2,2,2,,,0
+68,Moderator,moderator,,qa,False,16,16,16,3429.76,3434.78,16
+69,Shubhranshu Mishra,analyst,,qa,False,23,23,20,3436.27,3444.51,20
+70,Shubhranshu Mishra,analyst,,qa,False,99,100,96,3447.59,3490.69,101
+71,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,50,51,48,3491.53,3518.0,53
+72,Shubhranshu Mishra,analyst,,qa,False,6,6,5,3518.0,3520.32,5
+73,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,265,268,252,3520.32,3653.58,270
+74,Sarosh Amaria,analyst,,qa,False,68,68,65,3656.73,3691.64,74
+75,Shubhranshu Mishra,analyst,,qa,False,8,8,8,3692.97,3695.31,8
+76,Sarosh Amaria,analyst,,qa,False,32,32,30,3696.95,3711.97,36
+77,Shubhranshu Mishra,analyst,,qa,False,16,17,17,3712.91,3721.45,17
+78,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,18,18,18,3721.83,3728.41,19
+79,Shubhranshu Mishra,analyst,,qa,False,7,7,6,3729.56,3732.76,7
+80,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,1,1,1,,,0
+81,Shubhranshu Mishra,analyst,,qa,False,8,8,7,3734.61,3736.95,7
+82,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,7,7,7,3741.95,3744.15,7
+83,Shubhranshu Mishra,analyst,,qa,False,18,18,16,3745.89,3749.51,18
+84,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,26,26,26,3750.15,3755.87,26
+85,Shubhranshu Mishra,analyst,,qa,False,13,13,12,3756.41,3759.67,15
+86,Sarosh Amaria,analyst,,qa,False,13,13,11,3760.09,3769.41,11
+87,Shubhranshu Mishra,analyst,,qa,False,9,9,9,3769.79,3771.97,9
+88,Moderator,moderator,,qa,False,28,28,28,3772.55,3780.57,28
+89,Viral Shah,host,,qa,False,20,20,19,3784.54,3790.12,19
+90,Rajiv Sabharwal,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,qa,True,151,151,145,3791.6,3843.95,154
+91,Moderator,moderator,,qa,False,311,314,27,3848.14,3857.16,28

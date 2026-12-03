@@ -1,0 +1,342 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+HYUNDAI_Q1FY27,2,0,prepared,K. S. Hariharan,3,0.3528,0.0157,0.6315,neutral
+HYUNDAI_Q1FY27,2,1,prepared,K. S. Hariharan,14,0.2586,0.0147,0.7267,neutral
+HYUNDAI_Q1FY27,2,2,prepared,K. S. Hariharan,12,0.0785,0.021,0.9005,neutral
+HYUNDAI_Q1FY27,2,3,prepared,K. S. Hariharan,24,0.1343,0.0204,0.8454,neutral
+HYUNDAI_Q1FY27,2,4,prepared,K. S. Hariharan,39,0.0624,0.0136,0.924,neutral
+HYUNDAI_Q1FY27,2,5,prepared,K. S. Hariharan,7,0.0439,0.0133,0.9428,neutral
+HYUNDAI_Q1FY27,2,6,prepared,K. S. Hariharan,4,0.0505,0.023,0.9265,neutral
+HYUNDAI_Q1FY27,3,0,prepared,Tarun Garg,4,0.6986,0.0174,0.284,positive
+HYUNDAI_Q1FY27,3,1,prepared,Tarun Garg,3,0.151,0.0267,0.8223,neutral
+HYUNDAI_Q1FY27,3,2,prepared,Tarun Garg,17,0.5963,0.0124,0.3913,positive
+HYUNDAI_Q1FY27,3,3,prepared,Tarun Garg,16,0.7807,0.0111,0.2081,positive
+HYUNDAI_Q1FY27,3,4,prepared,Tarun Garg,28,0.8879,0.0098,0.1023,positive
+HYUNDAI_Q1FY27,3,5,prepared,Tarun Garg,31,0.7657,0.0088,0.2256,positive
+HYUNDAI_Q1FY27,3,6,prepared,Tarun Garg,15,0.8317,0.008,0.1604,positive
+HYUNDAI_Q1FY27,3,7,prepared,Tarun Garg,22,0.8588,0.0074,0.1338,positive
+HYUNDAI_Q1FY27,3,8,prepared,Tarun Garg,6,0.0747,0.0145,0.9108,neutral
+HYUNDAI_Q1FY27,3,9,prepared,Tarun Garg,8,0.9475,0.0248,0.0278,positive
+HYUNDAI_Q1FY27,3,10,prepared,Tarun Garg,32,0.9565,0.0191,0.0243,positive
+HYUNDAI_Q1FY27,3,11,prepared,Tarun Garg,25,0.0131,0.9664,0.0205,negative
+HYUNDAI_Q1FY27,3,12,prepared,Tarun Garg,17,0.0101,0.9732,0.0166,negative
+HYUNDAI_Q1FY27,3,13,prepared,Tarun Garg,10,0.0766,0.0181,0.9053,neutral
+HYUNDAI_Q1FY27,3,14,prepared,Tarun Garg,23,0.9035,0.0104,0.0861,positive
+HYUNDAI_Q1FY27,3,15,prepared,Tarun Garg,25,0.9329,0.014,0.053,positive
+HYUNDAI_Q1FY27,3,16,prepared,Tarun Garg,23,0.6647,0.3087,0.0266,positive
+HYUNDAI_Q1FY27,3,17,prepared,Tarun Garg,11,0.916,0.0156,0.0685,positive
+HYUNDAI_Q1FY27,3,18,prepared,Tarun Garg,25,0.9543,0.0212,0.0246,positive
+HYUNDAI_Q1FY27,3,19,prepared,Tarun Garg,22,0.9567,0.0208,0.0224,positive
+HYUNDAI_Q1FY27,3,20,prepared,Tarun Garg,9,0.9411,0.0152,0.0437,positive
+HYUNDAI_Q1FY27,3,21,prepared,Tarun Garg,37,0.9548,0.0202,0.0249,positive
+HYUNDAI_Q1FY27,3,22,prepared,Tarun Garg,6,0.0818,0.0149,0.9033,neutral
+HYUNDAI_Q1FY27,3,23,prepared,Tarun Garg,22,0.0199,0.952,0.0281,negative
+HYUNDAI_Q1FY27,3,24,prepared,Tarun Garg,13,0.0085,0.9712,0.0203,negative
+HYUNDAI_Q1FY27,3,25,prepared,Tarun Garg,11,0.9218,0.0102,0.068,positive
+HYUNDAI_Q1FY27,3,26,prepared,Tarun Garg,16,0.9535,0.0187,0.0278,positive
+HYUNDAI_Q1FY27,3,27,prepared,Tarun Garg,13,0.9535,0.0182,0.0283,positive
+HYUNDAI_Q1FY27,3,28,prepared,Tarun Garg,17,0.5226,0.0091,0.4683,positive
+HYUNDAI_Q1FY27,3,29,prepared,Tarun Garg,13,0.9475,0.0113,0.0411,positive
+HYUNDAI_Q1FY27,3,30,prepared,Tarun Garg,35,0.9534,0.02,0.0266,positive
+HYUNDAI_Q1FY27,3,31,prepared,Tarun Garg,41,0.1387,0.0238,0.8374,neutral
+HYUNDAI_Q1FY27,3,32,prepared,Tarun Garg,24,0.7924,0.0091,0.1986,positive
+HYUNDAI_Q1FY27,3,33,prepared,Tarun Garg,31,0.0103,0.9725,0.0172,negative
+HYUNDAI_Q1FY27,3,34,prepared,Tarun Garg,11,0.1217,0.7114,0.167,negative
+HYUNDAI_Q1FY27,3,35,prepared,Tarun Garg,21,0.9097,0.0135,0.0767,positive
+HYUNDAI_Q1FY27,3,36,prepared,Tarun Garg,14,0.955,0.0198,0.0253,positive
+HYUNDAI_Q1FY27,3,37,prepared,Tarun Garg,21,0.947,0.0162,0.0368,positive
+HYUNDAI_Q1FY27,3,38,prepared,Tarun Garg,18,0.9529,0.0169,0.0301,positive
+HYUNDAI_Q1FY27,3,39,prepared,Tarun Garg,11,0.8691,0.0095,0.1214,positive
+HYUNDAI_Q1FY27,3,40,prepared,Tarun Garg,22,0.9102,0.0558,0.034,positive
+HYUNDAI_Q1FY27,3,41,prepared,Tarun Garg,23,0.8488,0.0119,0.1393,positive
+HYUNDAI_Q1FY27,3,42,prepared,Tarun Garg,24,0.9434,0.0136,0.0429,positive
+HYUNDAI_Q1FY27,3,43,prepared,Tarun Garg,9,0.7407,0.0105,0.2488,positive
+HYUNDAI_Q1FY27,3,44,prepared,Tarun Garg,36,0.9524,0.0131,0.0345,positive
+HYUNDAI_Q1FY27,3,45,prepared,Tarun Garg,15,0.127,0.0099,0.8631,neutral
+HYUNDAI_Q1FY27,3,46,prepared,Tarun Garg,18,0.1089,0.0092,0.8818,neutral
+HYUNDAI_Q1FY27,3,47,prepared,Tarun Garg,21,0.0443,0.0153,0.9405,neutral
+HYUNDAI_Q1FY27,3,48,prepared,Tarun Garg,29,0.901,0.0083,0.0907,positive
+HYUNDAI_Q1FY27,3,49,prepared,Tarun Garg,23,0.5864,0.0082,0.4054,positive
+HYUNDAI_Q1FY27,3,50,prepared,Tarun Garg,16,0.2641,0.0082,0.7277,neutral
+HYUNDAI_Q1FY27,3,51,prepared,Tarun Garg,21,0.4453,0.0099,0.5447,neutral
+HYUNDAI_Q1FY27,3,52,prepared,Tarun Garg,20,0.8522,0.0077,0.1401,positive
+HYUNDAI_Q1FY27,3,53,prepared,Tarun Garg,28,0.5169,0.0108,0.4723,positive
+HYUNDAI_Q1FY27,3,54,prepared,Tarun Garg,22,0.9012,0.0083,0.0905,positive
+HYUNDAI_Q1FY27,3,55,prepared,Tarun Garg,18,0.8903,0.0118,0.0979,positive
+HYUNDAI_Q1FY27,3,56,prepared,Tarun Garg,20,0.0542,0.0179,0.9278,neutral
+HYUNDAI_Q1FY27,3,57,prepared,Tarun Garg,3,0.0882,0.0132,0.8986,neutral
+HYUNDAI_Q1FY27,4,0,prepared,K. S. Hariharan,3,0.6476,0.0172,0.3352,positive
+HYUNDAI_Q1FY27,4,1,prepared,K. S. Hariharan,10,0.0755,0.0479,0.8766,neutral
+HYUNDAI_Q1FY27,4,2,prepared,K. S. Hariharan,28,0.025,0.9663,0.0087,negative
+HYUNDAI_Q1FY27,4,3,prepared,K. S. Hariharan,19,0.0078,0.9695,0.0227,negative
+HYUNDAI_Q1FY27,4,4,prepared,K. S. Hariharan,26,0.9334,0.0482,0.0184,positive
+HYUNDAI_Q1FY27,4,5,prepared,K. S. Hariharan,13,0.2739,0.6832,0.0429,negative
+HYUNDAI_Q1FY27,4,6,prepared,K. S. Hariharan,8,0.1339,0.0111,0.8549,neutral
+HYUNDAI_Q1FY27,4,7,prepared,K. S. Hariharan,31,0.916,0.009,0.075,positive
+HYUNDAI_Q1FY27,4,8,prepared,K. S. Hariharan,30,0.9542,0.0184,0.0274,positive
+HYUNDAI_Q1FY27,4,9,prepared,K. S. Hariharan,7,0.0354,0.0207,0.9438,neutral
+HYUNDAI_Q1FY27,4,10,prepared,K. S. Hariharan,23,0.2946,0.5666,0.1388,negative
+HYUNDAI_Q1FY27,4,11,prepared,K. S. Hariharan,20,0.9551,0.0273,0.0176,positive
+HYUNDAI_Q1FY27,4,12,prepared,K. S. Hariharan,15,0.2614,0.7058,0.0329,negative
+HYUNDAI_Q1FY27,4,13,prepared,K. S. Hariharan,14,0.7805,0.1843,0.0352,positive
+HYUNDAI_Q1FY27,4,14,prepared,K. S. Hariharan,17,0.2353,0.6583,0.1065,negative
+HYUNDAI_Q1FY27,4,15,prepared,K. S. Hariharan,10,0.0783,0.0293,0.8924,neutral
+HYUNDAI_Q1FY27,4,16,prepared,K. S. Hariharan,15,0.0588,0.6281,0.3131,negative
+HYUNDAI_Q1FY27,4,17,prepared,K. S. Hariharan,10,0.0805,0.0954,0.8241,neutral
+HYUNDAI_Q1FY27,4,18,prepared,K. S. Hariharan,13,0.0158,0.9382,0.0461,negative
+HYUNDAI_Q1FY27,4,19,prepared,K. S. Hariharan,37,0.0094,0.9672,0.0234,negative
+HYUNDAI_Q1FY27,4,20,prepared,K. S. Hariharan,16,0.0094,0.9614,0.0292,negative
+HYUNDAI_Q1FY27,4,21,prepared,K. S. Hariharan,14,0.9199,0.0134,0.0667,positive
+HYUNDAI_Q1FY27,4,22,prepared,K. S. Hariharan,19,0.0306,0.949,0.0205,negative
+HYUNDAI_Q1FY27,4,23,prepared,K. S. Hariharan,16,0.7147,0.2236,0.0616,positive
+HYUNDAI_Q1FY27,4,24,prepared,K. S. Hariharan,22,0.452,0.5105,0.0376,negative
+HYUNDAI_Q1FY27,4,25,prepared,K. S. Hariharan,25,0.2499,0.7196,0.0306,negative
+HYUNDAI_Q1FY27,4,26,prepared,K. S. Hariharan,4,0.0347,0.0369,0.9284,neutral
+HYUNDAI_Q1FY27,4,27,prepared,K. S. Hariharan,8,0.2433,0.0132,0.7436,neutral
+HYUNDAI_Q1FY27,4,28,prepared,K. S. Hariharan,7,0.0472,0.0154,0.9374,neutral
+HYUNDAI_Q1FY27,4,29,prepared,K. S. Hariharan,3,0.0882,0.0132,0.8986,neutral
+HYUNDAI_Q1FY27,7,0,qa,K. S. Hariharan,19,0.0522,0.1806,0.7672,neutral
+HYUNDAI_Q1FY27,7,1,qa,K. S. Hariharan,10,0.0389,0.662,0.2991,negative
+HYUNDAI_Q1FY27,7,2,qa,K. S. Hariharan,51,0.8273,0.1003,0.0724,positive
+HYUNDAI_Q1FY27,7,3,qa,K. S. Hariharan,11,0.9233,0.0109,0.0658,positive
+HYUNDAI_Q1FY27,7,4,qa,K. S. Hariharan,11,0.041,0.0262,0.9328,neutral
+HYUNDAI_Q1FY27,7,5,qa,K. S. Hariharan,17,0.761,0.1305,0.1085,positive
+HYUNDAI_Q1FY27,7,6,qa,K. S. Hariharan,18,0.0798,0.0125,0.9076,neutral
+HYUNDAI_Q1FY27,7,7,qa,K. S. Hariharan,12,0.0843,0.0115,0.9042,neutral
+HYUNDAI_Q1FY27,8,0,qa,Tarun Garg,16,0.8576,0.0106,0.1317,positive
+HYUNDAI_Q1FY27,8,1,qa,Tarun Garg,6,0.1284,0.0176,0.854,neutral
+HYUNDAI_Q1FY27,8,2,qa,Tarun Garg,9,0.0679,0.0192,0.9129,neutral
+HYUNDAI_Q1FY27,8,3,qa,Tarun Garg,11,0.0949,0.013,0.8921,neutral
+HYUNDAI_Q1FY27,8,4,qa,Tarun Garg,14,0.0896,0.0223,0.8881,neutral
+HYUNDAI_Q1FY27,8,5,qa,Tarun Garg,18,0.032,0.9193,0.0487,negative
+HYUNDAI_Q1FY27,8,6,qa,Tarun Garg,7,0.0593,0.064,0.8767,neutral
+HYUNDAI_Q1FY27,8,7,qa,Tarun Garg,5,0.2065,0.2599,0.5335,neutral
+HYUNDAI_Q1FY27,8,8,qa,Tarun Garg,17,0.0358,0.1473,0.8168,neutral
+HYUNDAI_Q1FY27,8,9,qa,Tarun Garg,46,0.945,0.0151,0.0399,positive
+HYUNDAI_Q1FY27,10,0,qa,Tarun Garg,10,0.0595,0.0293,0.9112,neutral
+HYUNDAI_Q1FY27,10,1,qa,Tarun Garg,9,0.0497,0.0282,0.922,neutral
+HYUNDAI_Q1FY27,10,2,qa,Tarun Garg,9,0.028,0.068,0.9039,neutral
+HYUNDAI_Q1FY27,10,3,qa,Tarun Garg,5,0.0287,0.6836,0.2877,negative
+HYUNDAI_Q1FY27,10,4,qa,Tarun Garg,16,0.1825,0.0113,0.8063,neutral
+HYUNDAI_Q1FY27,10,5,qa,Tarun Garg,4,0.9036,0.0117,0.0847,positive
+HYUNDAI_Q1FY27,10,6,qa,Tarun Garg,17,0.8684,0.0264,0.1052,positive
+HYUNDAI_Q1FY27,10,7,qa,Tarun Garg,16,0.596,0.2944,0.1096,positive
+HYUNDAI_Q1FY27,10,8,qa,Tarun Garg,6,0.0804,0.5111,0.4085,negative
+HYUNDAI_Q1FY27,10,9,qa,Tarun Garg,12,0.0293,0.9308,0.0399,negative
+HYUNDAI_Q1FY27,10,10,qa,Tarun Garg,12,0.0922,0.0287,0.8791,neutral
+HYUNDAI_Q1FY27,10,11,qa,Tarun Garg,24,0.122,0.0097,0.8683,neutral
+HYUNDAI_Q1FY27,12,0,qa,Tarun Garg,37,0.6947,0.1087,0.1966,positive
+HYUNDAI_Q1FY27,12,1,qa,Tarun Garg,15,0.2291,0.0272,0.7437,neutral
+HYUNDAI_Q1FY27,12,2,qa,Tarun Garg,27,0.8631,0.0089,0.128,positive
+HYUNDAI_Q1FY27,12,3,qa,Tarun Garg,19,0.8151,0.0126,0.1724,positive
+HYUNDAI_Q1FY27,12,4,qa,Tarun Garg,29,0.9146,0.0099,0.0756,positive
+HYUNDAI_Q1FY27,12,5,qa,Tarun Garg,14,0.9091,0.0149,0.0761,positive
+HYUNDAI_Q1FY27,12,6,qa,Tarun Garg,34,0.3338,0.0128,0.6534,neutral
+HYUNDAI_Q1FY27,12,7,qa,Tarun Garg,24,0.9238,0.0136,0.0626,positive
+HYUNDAI_Q1FY27,12,8,qa,Tarun Garg,13,0.8501,0.0081,0.1417,positive
+HYUNDAI_Q1FY27,15,0,qa,Tarun Garg,5,0.0413,0.0507,0.9079,neutral
+HYUNDAI_Q1FY27,15,1,qa,Tarun Garg,10,0.0398,0.1574,0.8028,neutral
+HYUNDAI_Q1FY27,15,2,qa,Tarun Garg,15,0.1091,0.0151,0.8758,neutral
+HYUNDAI_Q1FY27,15,3,qa,Tarun Garg,6,0.0498,0.0237,0.9265,neutral
+HYUNDAI_Q1FY27,15,4,qa,Tarun Garg,27,0.5699,0.0113,0.4187,positive
+HYUNDAI_Q1FY27,15,5,qa,Tarun Garg,12,0.0666,0.0204,0.913,neutral
+HYUNDAI_Q1FY27,15,6,qa,Tarun Garg,7,0.1232,0.4424,0.4344,negative
+HYUNDAI_Q1FY27,15,7,qa,Tarun Garg,7,0.0489,0.0468,0.9044,neutral
+HYUNDAI_Q1FY27,15,8,qa,Tarun Garg,14,0.0584,0.0394,0.9022,neutral
+HYUNDAI_Q1FY27,15,9,qa,Tarun Garg,17,0.0384,0.1492,0.8124,neutral
+HYUNDAI_Q1FY27,15,10,qa,Tarun Garg,20,0.6066,0.0919,0.3015,positive
+HYUNDAI_Q1FY27,15,11,qa,Tarun Garg,16,0.0966,0.5496,0.3537,negative
+HYUNDAI_Q1FY27,15,12,qa,Tarun Garg,17,0.0629,0.0122,0.9249,neutral
+HYUNDAI_Q1FY27,15,13,qa,Tarun Garg,22,0.4664,0.0136,0.52,neutral
+HYUNDAI_Q1FY27,17,0,qa,Tarun Garg,8,0.2066,0.0356,0.7578,neutral
+HYUNDAI_Q1FY27,17,1,qa,Tarun Garg,10,0.1345,0.0077,0.8577,neutral
+HYUNDAI_Q1FY27,17,2,qa,Tarun Garg,9,0.0258,0.0434,0.9308,neutral
+HYUNDAI_Q1FY27,17,3,qa,Tarun Garg,20,0.0852,0.0132,0.9017,neutral
+HYUNDAI_Q1FY27,19,0,qa,Tarun Garg,36,0.5327,0.0112,0.4561,positive
+HYUNDAI_Q1FY27,19,1,qa,Tarun Garg,15,0.1457,0.1728,0.6815,neutral
+HYUNDAI_Q1FY27,19,2,qa,Tarun Garg,12,0.9176,0.011,0.0714,positive
+HYUNDAI_Q1FY27,19,3,qa,Tarun Garg,11,0.8527,0.0102,0.1371,positive
+HYUNDAI_Q1FY27,19,4,qa,Tarun Garg,18,0.0361,0.0154,0.9485,neutral
+HYUNDAI_Q1FY27,19,5,qa,Tarun Garg,15,0.1979,0.0086,0.7934,neutral
+HYUNDAI_Q1FY27,19,6,qa,Tarun Garg,9,0.1129,0.017,0.87,neutral
+HYUNDAI_Q1FY27,19,7,qa,Tarun Garg,13,0.8567,0.0074,0.1358,positive
+HYUNDAI_Q1FY27,19,8,qa,Tarun Garg,10,0.3962,0.0092,0.5946,neutral
+HYUNDAI_Q1FY27,19,9,qa,Tarun Garg,11,0.1429,0.0094,0.8477,neutral
+HYUNDAI_Q1FY27,19,10,qa,Tarun Garg,20,0.065,0.0116,0.9233,neutral
+HYUNDAI_Q1FY27,19,11,qa,Tarun Garg,19,0.8637,0.0081,0.1282,positive
+HYUNDAI_Q1FY27,19,12,qa,Tarun Garg,12,0.184,0.0072,0.8088,neutral
+HYUNDAI_Q1FY27,19,13,qa,Tarun Garg,22,0.9417,0.0117,0.0466,positive
+HYUNDAI_Q1FY27,19,14,qa,Tarun Garg,28,0.1851,0.0117,0.8031,neutral
+HYUNDAI_Q1FY27,22,0,qa,Tarun Garg,18,0.0599,0.0138,0.9263,neutral
+HYUNDAI_Q1FY27,22,1,qa,Tarun Garg,20,0.0309,0.0208,0.9483,neutral
+HYUNDAI_Q1FY27,22,2,qa,Tarun Garg,7,0.0414,0.042,0.9167,neutral
+HYUNDAI_Q1FY27,22,3,qa,Tarun Garg,16,0.1299,0.0134,0.8566,neutral
+HYUNDAI_Q1FY27,22,4,qa,Tarun Garg,12,0.1067,0.0119,0.8815,neutral
+HYUNDAI_Q1FY27,22,5,qa,Tarun Garg,6,0.0467,0.0203,0.9331,neutral
+HYUNDAI_Q1FY27,22,6,qa,Tarun Garg,24,0.0721,0.1003,0.8276,neutral
+HYUNDAI_Q1FY27,22,7,qa,Tarun Garg,22,0.8901,0.0073,0.1026,positive
+HYUNDAI_Q1FY27,22,8,qa,Tarun Garg,15,0.4496,0.0098,0.5406,neutral
+HYUNDAI_Q1FY27,22,9,qa,Tarun Garg,5,0.0838,0.0167,0.8995,neutral
+HYUNDAI_Q1FY27,22,10,qa,Tarun Garg,11,0.1309,0.011,0.8581,neutral
+HYUNDAI_Q1FY27,22,11,qa,Tarun Garg,22,0.9437,0.0123,0.044,positive
+HYUNDAI_Q1FY27,22,12,qa,Tarun Garg,7,0.0846,0.0279,0.8876,neutral
+HYUNDAI_Q1FY27,24,0,qa,Tarun Garg,13,0.1652,0.0127,0.8221,neutral
+HYUNDAI_Q1FY27,24,1,qa,Tarun Garg,12,0.884,0.0097,0.1063,positive
+HYUNDAI_Q1FY27,24,2,qa,Tarun Garg,22,0.3154,0.0188,0.6658,neutral
+HYUNDAI_Q1FY27,24,3,qa,Tarun Garg,18,0.1466,0.0086,0.8448,neutral
+HYUNDAI_Q1FY27,24,4,qa,Tarun Garg,26,0.2161,0.0086,0.7753,neutral
+HYUNDAI_Q1FY27,24,5,qa,Tarun Garg,12,0.055,0.0239,0.9211,neutral
+HYUNDAI_Q1FY27,24,6,qa,Tarun Garg,13,0.2729,0.0689,0.6582,neutral
+HYUNDAI_Q1FY27,24,7,qa,Tarun Garg,12,0.8041,0.0072,0.1887,positive
+HYUNDAI_Q1FY27,24,8,qa,Tarun Garg,8,0.89,0.0813,0.0287,positive
+HYUNDAI_Q1FY27,24,9,qa,Tarun Garg,10,0.9434,0.0153,0.0413,positive
+HYUNDAI_Q1FY27,24,10,qa,Tarun Garg,32,0.9457,0.0154,0.0389,positive
+HYUNDAI_Q1FY27,24,11,qa,Tarun Garg,24,0.9547,0.0181,0.0272,positive
+HYUNDAI_Q1FY27,24,12,qa,Tarun Garg,49,0.9539,0.0179,0.0282,positive
+HYUNDAI_Q1FY27,24,13,qa,Tarun Garg,30,0.9444,0.0159,0.0397,positive
+HYUNDAI_Q1FY27,24,14,qa,Tarun Garg,19,0.846,0.008,0.146,positive
+HYUNDAI_Q1FY27,24,15,qa,Tarun Garg,6,0.0418,0.0898,0.8684,neutral
+HYUNDAI_Q1FY27,24,16,qa,Tarun Garg,6,0.8893,0.0106,0.1001,positive
+HYUNDAI_Q1FY27,24,17,qa,Tarun Garg,14,0.9325,0.0115,0.0559,positive
+HYUNDAI_Q1FY27,24,18,qa,Tarun Garg,8,0.0728,0.0163,0.9109,neutral
+HYUNDAI_Q1FY27,25,0,qa,K. S. Hariharan,17,0.9297,0.0087,0.0616,positive
+HYUNDAI_Q1FY27,25,1,qa,K. S. Hariharan,11,0.9098,0.0083,0.0819,positive
+HYUNDAI_Q1FY27,25,2,qa,K. S. Hariharan,10,0.0687,0.0809,0.8504,neutral
+HYUNDAI_Q1FY27,25,3,qa,K. S. Hariharan,20,0.9466,0.0135,0.0399,positive
+HYUNDAI_Q1FY27,28,0,qa,Tarun Garg,3,0.2681,0.0214,0.7104,neutral
+HYUNDAI_Q1FY27,30,0,qa,Tarun Garg,5,0.0393,0.0222,0.9385,neutral
+HYUNDAI_Q1FY27,30,1,qa,Tarun Garg,19,0.4171,0.015,0.5679,neutral
+HYUNDAI_Q1FY27,30,2,qa,Tarun Garg,18,0.2115,0.0094,0.7791,neutral
+HYUNDAI_Q1FY27,30,3,qa,Tarun Garg,5,0.1174,0.0224,0.8601,neutral
+HYUNDAI_Q1FY27,30,4,qa,Tarun Garg,5,0.0711,0.0254,0.9035,neutral
+HYUNDAI_Q1FY27,30,5,qa,Tarun Garg,12,0.1905,0.0155,0.794,neutral
+HYUNDAI_Q1FY27,30,6,qa,Tarun Garg,5,0.402,0.0227,0.5754,neutral
+HYUNDAI_Q1FY27,32,0,qa,Tarun Garg,12,0.8684,0.0196,0.1121,positive
+HYUNDAI_Q1FY27,32,1,qa,Tarun Garg,11,0.7942,0.0069,0.1989,positive
+HYUNDAI_Q1FY27,32,2,qa,Tarun Garg,15,0.1672,0.0087,0.8241,neutral
+HYUNDAI_Q1FY27,32,3,qa,Tarun Garg,10,0.0766,0.0184,0.905,neutral
+HYUNDAI_Q1FY27,32,4,qa,Tarun Garg,11,0.1064,0.0104,0.8833,neutral
+HYUNDAI_Q1FY27,32,5,qa,Tarun Garg,13,0.1615,0.0084,0.8301,neutral
+HYUNDAI_Q1FY27,32,6,qa,Tarun Garg,14,0.4909,0.0147,0.4944,neutral
+HYUNDAI_Q1FY27,32,7,qa,Tarun Garg,5,0.0425,0.0581,0.8994,neutral
+HYUNDAI_Q1FY27,32,8,qa,Tarun Garg,28,0.1659,0.0135,0.8207,neutral
+HYUNDAI_Q1FY27,32,9,qa,Tarun Garg,19,0.0486,0.0219,0.9295,neutral
+HYUNDAI_Q1FY27,32,10,qa,Tarun Garg,7,0.4786,0.0152,0.5061,neutral
+HYUNDAI_Q1FY27,32,11,qa,Tarun Garg,12,0.3656,0.0147,0.6197,neutral
+HYUNDAI_Q1FY27,32,12,qa,Tarun Garg,23,0.57,0.0091,0.4209,positive
+HYUNDAI_Q1FY27,34,0,qa,Tarun Garg,14,0.065,0.0293,0.9057,neutral
+HYUNDAI_Q1FY27,34,1,qa,Tarun Garg,36,0.1839,0.1097,0.7064,neutral
+HYUNDAI_Q1FY27,34,2,qa,Tarun Garg,7,0.0624,0.047,0.8906,neutral
+HYUNDAI_Q1FY27,34,3,qa,Tarun Garg,19,0.1824,0.0095,0.808,neutral
+HYUNDAI_Q1FY27,34,4,qa,Tarun Garg,9,0.9336,0.0115,0.0549,positive
+HYUNDAI_Q1FY27,34,5,qa,Tarun Garg,14,0.8477,0.0118,0.1405,positive
+HYUNDAI_Q1FY27,34,6,qa,Tarun Garg,14,0.681,0.0123,0.3067,positive
+HYUNDAI_Q1FY27,34,7,qa,Tarun Garg,34,0.098,0.2722,0.6298,neutral
+HYUNDAI_Q1FY27,34,8,qa,Tarun Garg,17,0.6409,0.0108,0.3483,positive
+HYUNDAI_Q1FY27,37,0,qa,Tarun Garg,14,0.0087,0.9718,0.0194,negative
+HYUNDAI_Q1FY27,37,1,qa,Tarun Garg,17,0.9558,0.0162,0.028,positive
+HYUNDAI_Q1FY27,37,2,qa,Tarun Garg,13,0.5023,0.0663,0.4314,positive
+HYUNDAI_Q1FY27,37,3,qa,Tarun Garg,11,0.4259,0.2833,0.2908,positive
+HYUNDAI_Q1FY27,37,4,qa,Tarun Garg,16,0.5008,0.0251,0.4742,positive
+HYUNDAI_Q1FY27,37,5,qa,Tarun Garg,10,0.1681,0.0134,0.8184,neutral
+HYUNDAI_Q1FY27,37,6,qa,Tarun Garg,15,0.1223,0.0166,0.8612,neutral
+HYUNDAI_Q1FY27,37,7,qa,Tarun Garg,11,0.9437,0.0202,0.0361,positive
+HYUNDAI_Q1FY27,37,8,qa,Tarun Garg,21,0.033,0.9192,0.0478,negative
+HYUNDAI_Q1FY27,37,9,qa,Tarun Garg,25,0.8992,0.0216,0.0792,positive
+HYUNDAI_Q1FY27,40,0,qa,Tarun Garg,16,0.0681,0.568,0.3639,negative
+HYUNDAI_Q1FY27,40,1,qa,Tarun Garg,11,0.0471,0.0851,0.8678,neutral
+HYUNDAI_Q1FY27,40,2,qa,Tarun Garg,15,0.9578,0.017,0.0252,positive
+HYUNDAI_Q1FY27,40,3,qa,Tarun Garg,12,0.1999,0.0349,0.7653,neutral
+HYUNDAI_Q1FY27,40,4,qa,Tarun Garg,15,0.0626,0.0333,0.9041,neutral
+HYUNDAI_Q1FY27,40,5,qa,Tarun Garg,9,0.9007,0.0114,0.0879,positive
+HYUNDAI_Q1FY27,40,6,qa,Tarun Garg,46,0.0703,0.0109,0.9188,neutral
+HYUNDAI_Q1FY27,40,7,qa,Tarun Garg,16,0.9292,0.0091,0.0617,positive
+HYUNDAI_Q1FY27,40,8,qa,Tarun Garg,8,0.9384,0.018,0.0437,positive
+HYUNDAI_Q1FY27,40,9,qa,Tarun Garg,25,0.0731,0.0815,0.8454,neutral
+HYUNDAI_Q1FY27,40,10,qa,Tarun Garg,21,0.9512,0.0184,0.0304,positive
+HYUNDAI_Q1FY27,40,11,qa,Tarun Garg,13,0.0608,0.0139,0.9252,neutral
+HYUNDAI_Q1FY27,40,12,qa,Tarun Garg,21,0.803,0.0352,0.1618,positive
+HYUNDAI_Q1FY27,40,13,qa,Tarun Garg,15,0.3047,0.0101,0.6851,neutral
+HYUNDAI_Q1FY27,40,14,qa,Tarun Garg,25,0.468,0.0109,0.5211,neutral
+HYUNDAI_Q1FY27,40,15,qa,Tarun Garg,7,0.9219,0.015,0.0631,positive
+HYUNDAI_Q1FY27,40,16,qa,Tarun Garg,17,0.1686,0.0374,0.794,neutral
+HYUNDAI_Q1FY27,40,17,qa,Tarun Garg,6,0.2398,0.0244,0.7358,neutral
+HYUNDAI_Q1FY27,42,0,qa,K. S. Hariharan,22,0.0444,0.0723,0.8833,neutral
+HYUNDAI_Q1FY27,42,1,qa,K. S. Hariharan,11,0.5778,0.0216,0.4006,positive
+HYUNDAI_Q1FY27,42,2,qa,K. S. Hariharan,18,0.9457,0.0246,0.0296,positive
+HYUNDAI_Q1FY27,42,3,qa,K. S. Hariharan,36,0.2727,0.0374,0.6898,neutral
+HYUNDAI_Q1FY27,42,4,qa,K. S. Hariharan,3,0.1483,0.0088,0.8429,neutral
+HYUNDAI_Q1FY27,45,0,qa,Tarun Garg,26,0.1666,0.0145,0.819,neutral
+HYUNDAI_Q1FY27,45,1,qa,Tarun Garg,14,0.1813,0.007,0.8117,neutral
+HYUNDAI_Q1FY27,45,2,qa,Tarun Garg,11,0.1049,0.0082,0.8869,neutral
+HYUNDAI_Q1FY27,45,3,qa,Tarun Garg,17,0.0751,0.0146,0.9104,neutral
+HYUNDAI_Q1FY27,45,4,qa,Tarun Garg,22,0.8681,0.0068,0.1252,positive
+HYUNDAI_Q1FY27,45,5,qa,Tarun Garg,15,0.0269,0.098,0.8752,neutral
+HYUNDAI_Q1FY27,45,6,qa,Tarun Garg,21,0.1153,0.009,0.8757,neutral
+HYUNDAI_Q1FY27,47,0,qa,Tarun Garg,12,0.1924,0.0242,0.7835,neutral
+HYUNDAI_Q1FY27,47,1,qa,Tarun Garg,15,0.0072,0.973,0.0198,negative
+HYUNDAI_Q1FY27,47,2,qa,Tarun Garg,14,0.6362,0.0191,0.3446,positive
+HYUNDAI_Q1FY27,47,3,qa,Tarun Garg,11,0.0353,0.0952,0.8695,neutral
+HYUNDAI_Q1FY27,50,0,qa,Tarun Garg,27,0.1863,0.011,0.8027,neutral
+HYUNDAI_Q1FY27,50,1,qa,Tarun Garg,6,0.0379,0.0401,0.9221,neutral
+HYUNDAI_Q1FY27,50,2,qa,Tarun Garg,11,0.8977,0.0098,0.0925,positive
+HYUNDAI_Q1FY27,50,3,qa,Tarun Garg,14,0.1995,0.0708,0.7297,neutral
+HYUNDAI_Q1FY27,50,4,qa,Tarun Garg,7,0.1799,0.0183,0.8018,neutral
+HYUNDAI_Q1FY27,50,5,qa,Tarun Garg,18,0.012,0.9632,0.0248,negative
+HYUNDAI_Q1FY27,50,6,qa,Tarun Garg,14,0.6636,0.0973,0.2392,positive
+HYUNDAI_Q1FY27,52,0,qa,Tarun Garg,10,0.0742,0.0273,0.8985,neutral
+HYUNDAI_Q1FY27,52,1,qa,Tarun Garg,7,0.0489,0.0318,0.9194,neutral
+HYUNDAI_Q1FY27,52,2,qa,Tarun Garg,3,0.0458,0.1461,0.8081,neutral
+HYUNDAI_Q1FY27,52,3,qa,Tarun Garg,6,0.0283,0.1008,0.8709,neutral
+HYUNDAI_Q1FY27,52,4,qa,Tarun Garg,9,0.1019,0.2139,0.6842,neutral
+HYUNDAI_Q1FY27,52,5,qa,Tarun Garg,15,0.0447,0.042,0.9133,neutral
+HYUNDAI_Q1FY27,54,0,qa,Tarun Garg,17,0.0847,0.045,0.8703,neutral
+HYUNDAI_Q1FY27,54,1,qa,Tarun Garg,33,0.891,0.0088,0.1002,positive
+HYUNDAI_Q1FY27,54,2,qa,Tarun Garg,13,0.8961,0.0125,0.0914,positive
+HYUNDAI_Q1FY27,54,3,qa,Tarun Garg,14,0.9093,0.011,0.0797,positive
+HYUNDAI_Q1FY27,54,4,qa,Tarun Garg,9,0.4326,0.0119,0.5555,neutral
+HYUNDAI_Q1FY27,54,5,qa,Tarun Garg,24,0.0542,0.0209,0.925,neutral
+HYUNDAI_Q1FY27,54,6,qa,Tarun Garg,22,0.8608,0.0077,0.1315,positive
+HYUNDAI_Q1FY27,56,0,qa,Tarun Garg,12,0.0822,0.0214,0.8963,neutral
+HYUNDAI_Q1FY27,56,1,qa,Tarun Garg,7,0.0202,0.2457,0.7341,neutral
+HYUNDAI_Q1FY27,56,2,qa,Tarun Garg,20,0.2796,0.0209,0.6995,neutral
+HYUNDAI_Q1FY27,58,0,qa,Tarun Garg,11,0.186,0.01,0.804,neutral
+HYUNDAI_Q1FY27,58,1,qa,Tarun Garg,14,0.0968,0.0123,0.891,neutral
+HYUNDAI_Q1FY27,58,2,qa,Tarun Garg,29,0.1303,0.0098,0.8599,neutral
+HYUNDAI_Q1FY27,58,3,qa,Tarun Garg,7,0.2176,0.0115,0.7709,neutral
+HYUNDAI_Q1FY27,61,0,qa,Tarun Garg,8,0.029,0.0843,0.8867,neutral
+HYUNDAI_Q1FY27,61,1,qa,Tarun Garg,13,0.1499,0.0192,0.8308,neutral
+HYUNDAI_Q1FY27,61,2,qa,Tarun Garg,7,0.271,0.0105,0.7185,neutral
+HYUNDAI_Q1FY27,61,3,qa,Tarun Garg,20,0.8622,0.0068,0.131,positive
+HYUNDAI_Q1FY27,61,4,qa,Tarun Garg,5,0.0563,0.0469,0.8969,neutral
+HYUNDAI_Q1FY27,61,5,qa,Tarun Garg,21,0.9099,0.0131,0.0769,positive
+HYUNDAI_Q1FY27,61,6,qa,Tarun Garg,4,0.0856,0.0178,0.8966,neutral
+HYUNDAI_Q1FY27,61,7,qa,Tarun Garg,17,0.1319,0.0089,0.8593,neutral
+HYUNDAI_Q1FY27,61,8,qa,Tarun Garg,16,0.4794,0.009,0.5116,neutral
+HYUNDAI_Q1FY27,61,9,qa,Tarun Garg,21,0.8831,0.0081,0.1088,positive
+HYUNDAI_Q1FY27,63,0,qa,K. S. Hariharan,10,0.1891,0.329,0.4819,neutral
+HYUNDAI_Q1FY27,63,1,qa,K. S. Hariharan,6,0.0706,0.0348,0.8946,neutral
+HYUNDAI_Q1FY27,63,2,qa,K. S. Hariharan,34,0.8419,0.0111,0.147,positive
+HYUNDAI_Q1FY27,64,0,qa,Tarun Garg,13,0.0274,0.5994,0.3732,negative
+HYUNDAI_Q1FY27,64,1,qa,Tarun Garg,10,0.1516,0.0114,0.8369,neutral
+HYUNDAI_Q1FY27,67,0,qa,Tarun Garg,4,0.058,0.0934,0.8486,neutral
+HYUNDAI_Q1FY27,67,1,qa,Tarun Garg,9,0.0363,0.0678,0.8959,neutral
+HYUNDAI_Q1FY27,67,2,qa,Tarun Garg,13,0.7197,0.1247,0.1555,positive
+HYUNDAI_Q1FY27,67,3,qa,Tarun Garg,18,0.9519,0.0191,0.0289,positive
+HYUNDAI_Q1FY27,67,4,qa,Tarun Garg,11,0.042,0.0402,0.9178,neutral
+HYUNDAI_Q1FY27,67,5,qa,Tarun Garg,12,0.0329,0.1623,0.8048,neutral
+HYUNDAI_Q1FY27,67,6,qa,Tarun Garg,35,0.0742,0.0154,0.9104,neutral
+HYUNDAI_Q1FY27,67,7,qa,Tarun Garg,38,0.6287,0.0095,0.3618,positive
+HYUNDAI_Q1FY27,67,8,qa,Tarun Garg,7,0.0438,0.0331,0.9231,neutral
+HYUNDAI_Q1FY27,68,0,qa,K. S. Hariharan,17,0.9412,0.0122,0.0466,positive
+HYUNDAI_Q1FY27,68,1,qa,K. S. Hariharan,19,0.0477,0.0475,0.9048,neutral
+HYUNDAI_Q1FY27,68,2,qa,K. S. Hariharan,14,0.8405,0.0175,0.142,positive
+HYUNDAI_Q1FY27,68,3,qa,K. S. Hariharan,11,0.7845,0.0071,0.2084,positive
+HYUNDAI_Q1FY27,68,4,qa,K. S. Hariharan,15,0.9331,0.0112,0.0557,positive
+HYUNDAI_Q1FY27,68,5,qa,K. S. Hariharan,18,0.3253,0.0094,0.6653,neutral
+HYUNDAI_Q1FY27,68,6,qa,K. S. Hariharan,17,0.5628,0.018,0.4192,positive
+HYUNDAI_Q1FY27,68,7,qa,K. S. Hariharan,4,0.2093,0.0108,0.7799,neutral
+HYUNDAI_Q1FY27,68,8,qa,K. S. Hariharan,19,0.0842,0.0229,0.8929,neutral
+HYUNDAI_Q1FY27,70,0,qa,Tarun Garg,3,0.2445,0.0328,0.7227,neutral
+HYUNDAI_Q1FY27,70,1,qa,Tarun Garg,13,0.0389,0.03,0.9311,neutral
+HYUNDAI_Q1FY27,70,2,qa,Tarun Garg,11,0.0211,0.3567,0.6222,neutral
+HYUNDAI_Q1FY27,70,3,qa,Tarun Garg,8,0.0805,0.0147,0.9048,neutral

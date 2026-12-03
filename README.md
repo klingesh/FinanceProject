@@ -21,6 +21,7 @@ Data is as of October 2026: Project 1 uses accounts downloaded on 15-Oct-2026, P
 | 12 | [Personal inflation tracker](12-personal-inflation-tracker/) | Public US grocery receipts and BLS prices | Reweight food price changes by receipt spending, benchmark OCR and track the gap | Basket inflation of 2.69% against official food-at-home inflation of 2.50% in October 2026 |
 | 13 | [Insider cluster buys in the US and India](13-insider-cluster-buys/) | US and Indian insiders | Compare cluster and single disclosures with subsequent benchmark-relative returns. | [Results and validation](13-insider-cluster-buys/README.md) |
 | 14 | [Money mule detection on synthetic bank transfers](14-money-mule-detection/) | IBM HI-Small | Compare four detectors and their recovery of labelled laundering attempts. | The graph model found 68 of 86 labelled laundering attempts (79.1%) |
+| 15 | [Earnings call stress and Indian stock returns](15-earnings-call-stress/) | Indian earnings calls | Measure voice and text features against subsequent abnormal returns. | [Results and validation](15-earnings-call-stress/README.md) |
 
 ## Selected charts
 

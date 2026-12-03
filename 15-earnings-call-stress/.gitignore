@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+.env
+*.key
+
+# Local only: call recordings (audio and video), word-level Whisper output, caches, logs
+source_data/recordings/
+data/whisper/
+cache/
+logs/
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.aac
+*.webm
+*.ogg
+*.flac
+*.wma
+*.part
+
+# Local only (too large for the 60 MB limit; links in source_data/README.md and data/*.csv):
+# the exchange letters and the official transcript PDFs. Their text extracts are published
+# in data/turns/ and data/recording_letters.csv.
+source_data/company_filings/letters/
+source_data/company_filings/transcripts/
+WORK_NOTES.md

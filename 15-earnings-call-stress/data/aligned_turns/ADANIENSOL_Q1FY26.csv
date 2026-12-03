@@ -1,0 +1,151 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,150,152,137,0.82,57.06,147
+1,Vijil Jain,management,Head IR – AESL Disclaimer: This transcript is provided without express or implied warranties of any kind and should be read in conjunction with the accompanying materials published by the company. The,prepared,False,120,122,106,58.82,97.08,115
+2,Kandarp Patel,management,CEO – AESL,prepared,True,1032,1045,875,99.64,645.14,947
+3,Moderator,moderator,,qa,False,25,27,27,646.89,674.7,83
+4,Mohit Kumar,analyst,,qa,False,83,83,74,680.65,714.17,84
+5,Kandarp Patel,management,CEO – AESL,qa,True,93,93,89,719.15,767.66,93
+6,Mohit Kumar,analyst,,qa,False,13,13,0,,,0
+7,Kunjal Mehta,management,CFO – AESL,qa,True,160,160,144,777.98,838.82,157
+8,Mohit Kumar,analyst,,qa,False,20,20,9,849.94,852.62,9
+9,Kandarp Patel,management,CEO – AESL,qa,True,42,42,41,853.74,874.86,41
+10,Mohit Kumar,analyst,,qa,False,44,44,35,902.41,923.21,50
+11,Kandarp Patel,management,CEO – AESL,qa,True,123,124,117,924.71,985.95,131
+12,Mohit Kumar,analyst,,qa,False,77,77,68,988.36,1022.36,78
+13,Kunjal Mehta,management,CFO – AESL,qa,True,146,150,136,1024.43,1081.33,147
+14,Moderator,moderator,,qa,False,11,11,10,1093.06,1096.6,11
+15,Anuj Upadhyay,analyst,,qa,False,73,73,68,1102.11,1130.35,82
+16,Kandarp Patel,management,CEO – AESL,qa,True,201,201,190,1132.11,1229.96,201
+17,Anuj Upadhyay,analyst,,qa,False,20,20,16,1236.37,1243.21,18
+18,Kandarp Patel,management,CEO – AESL,qa,True,53,53,50,1244.92,1283.82,51
+19,Anuj Upadhyay,analyst,,qa,False,58,58,47,1287.63,1307.01,54
+20,Kandarp Patel,management,CEO – AESL,qa,True,32,33,29,1308.67,1321.07,33
+21,Anuj Upadhyay,analyst,,qa,False,7,7,7,1326.03,1327.67,7
+22,Kandarp Patel,management,CEO – AESL,qa,True,19,20,11,1328.98,1336.97,16
+23,Anuj Upadhyay,analyst,,qa,False,95,95,85,1344.74,1374.45,93
+24,Kandarp Patel,management,CEO – AESL,qa,True,138,137,29,1375.62,1480.85,52
+25,Anuj Upadhyay,analyst,,qa,False,32,32,1,,,0
+26,Kandarp Patel,management,CEO – AESL,qa,True,23,23,1,,,0
+27,Moderator,moderator,,qa,False,12,12,0,,,0
+28,Dhruv Muchhal,analyst,,qa,False,43,43,40,1486.89,1504.52,49
+29,Kandarp Patel,management,CEO – AESL,qa,True,22,22,0,,,0
+30,Dhruv Muchhal,analyst,,qa,False,14,14,9,1516.12,1520.99,12
+31,Kandarp Patel,management,CEO – AESL,qa,True,24,24,18,1523.02,1530.16,22
+32,Dhruv Muchhal,analyst,,qa,False,36,36,35,1532.11,1542.87,35
+33,Kandarp Patel,management,CEO – AESL,qa,True,2,2,0,,,0
+34,Dhruv Muchhal,analyst,,qa,False,39,38,23,1545.28,1553.12,26
+35,Kunjal Mehta,management,CFO – AESL,qa,True,39,39,23,1556.62,1566.92,25
+36,Dhruv Muchhal,analyst,,qa,False,18,22,15,1571.98,1576.08,19
+37,Kunjal Mehta,management,CFO – AESL,qa,True,1,1,1,,,0
+38,Dhruv Muchhal,analyst,,qa,False,41,41,36,1579.07,1591.31,37
+39,Kunjal Mehta,management,CFO – AESL,qa,True,59,60,57,1592.4,1611.75,60
+40,Dhruv Muchhal,analyst,,qa,False,87,88,80,1612.86,1640.51,90
+41,Kandarp Patel,management,CEO – AESL,qa,True,204,206,194,1641.15,1747.04,203
+42,Dhruv Muchhal,analyst,,qa,False,61,59,45,1750.74,1769.78,48
+43,Kandarp Patel,management,CEO – AESL,qa,True,67,71,42,1772.12,1804.82,44
+44,Dhruv Muchhal,analyst,,qa,False,18,19,17,1807.15,1812.49,20
+45,Kandarp Patel,management,CEO – AESL,qa,True,1,1,0,,,0
+46,Dhruv Muchhal,analyst,,qa,False,49,48,48,1813.5,1827.24,49
+47,Kandarp Patel,management,CEO – AESL,qa,True,41,41,39,1828.19,1846.91,39
+48,Dhruv Muchhal,analyst,,qa,False,63,64,58,1851.58,1873.76,60
+49,Kandarp Patel,management,CEO – AESL,qa,True,108,108,100,1875.83,1924.98,108
+50,Dhruv Muchhal,analyst,,qa,False,34,34,28,1927.56,1937.36,32
+51,Kandarp Patel,management,CEO – AESL,qa,True,10,10,8,1938.03,1942.1,9
+52,Dhruv Muchhal,analyst,,qa,False,15,15,15,1944.74,1947.84,15
+53,Moderator,moderator,,qa,False,17,17,14,1950.69,1955.99,15
+54,Aditya Trivedi,analyst,,qa,False,97,96,85,1957.99,1991.71,96
+55,Kandarp Patel,management,CEO – AESL,qa,True,115,115,113,1993.49,2052.55,114
+56,Aditya Trivedi,analyst,,qa,False,32,32,29,2056.27,2065.71,32
+57,Kandarp Patel,management,CEO – AESL,qa,True,107,107,102,2067.74,2118.74,108
+58,Aditya Trivedi,analyst,,qa,False,46,47,42,2121.52,2136.84,47
+59,Kandarp Patel,management,CEO – AESL,qa,True,29,29,29,2137.84,2151.76,29
+60,Aditya Trivedi,analyst,,qa,False,7,7,4,2155.64,2156.44,4
+61,Kunjal Mehta,management,CFO – AESL,qa,True,84,86,83,2156.84,2182.61,83
+62,Aditya Trivedi,analyst,,qa,False,3,3,2,,,0
+63,Moderator,moderator,,qa,False,17,17,15,2190.21,2194.45,15
+64,Nikhil,analyst,,qa,False,22,23,20,2198.39,2208.86,21
+65,Kandarp Patel,management,CEO – AESL,qa,True,7,7,6,2210.66,2213.76,6
+66,Nikhil,analyst,,qa,False,17,17,9,2216.35,2219.33,10
+67,Kandarp Patel,management,CEO – AESL,qa,True,10,10,8,2221.27,2225.91,9
+68,Nikhil,analyst,,qa,False,71,70,65,2232.18,2253.14,69
+69,Kandarp Patel,management,CEO – AESL,qa,True,146,144,137,2254.74,2328.79,142
+70,Nikhil,analyst,,qa,False,31,30,26,2331.45,2342.71,27
+71,Kandarp Patel,management,CEO – AESL,qa,True,85,84,81,2344.39,2373.2,84
+72,Nikhil,analyst,,qa,False,21,21,16,2376.3,2382.32,16
+73,Kandarp Patel,management,CEO – AESL,qa,True,1,1,1,,,0
+74,Nikhil,analyst,,qa,False,25,25,22,2386.0,2396.32,24
+75,Kandarp Patel,management,CEO – AESL,qa,True,64,63,61,2397.0,2421.29,68
+76,Nikhil,analyst,,qa,False,19,19,15,2421.51,2430.28,17
+77,Moderator,moderator,,qa,False,16,16,13,2431.42,2438.12,16
+78,Jalaj Manocha,analyst,,qa,False,45,45,45,2446.32,2462.04,46
+79,Kandarp Patel,management,CEO – AESL,qa,True,38,39,30,2466.67,2483.81,37
+80,Jalaj Manocha,analyst,,qa,False,27,26,26,2487.25,2497.21,26
+81,Kandarp Patel,management,CEO – AESL,qa,True,44,44,44,2498.34,2512.3,44
+82,Jalaj Manocha,analyst,,qa,False,13,13,12,2514.91,2517.61,12
+83,Kandarp Patel,management,CEO – AESL,qa,True,1,1,1,,,0
+84,Jalaj Manocha,analyst,,qa,False,57,59,53,2520.21,2539.12,56
+85,Kandarp Patel,management,CEO – AESL,qa,True,107,115,115,2541.16,2589.99,117
+86,Jalaj Manocha,analyst,,qa,False,10,10,4,2592.93,2595.91,5
+87,Moderator,moderator,,qa,False,16,16,15,2600.78,2605.58,16
+88,Shirom Kapur,analyst,,qa,False,20,20,16,2608.4,2615.0,17
+89,Kandarp Patel,management,CEO – AESL,qa,True,89,91,81,2620.78,2656.52,92
+90,Shirom Kapur,analyst,,qa,False,15,15,14,2658.24,2662.84,15
+91,Kandarp Patel,management,CEO – AESL,qa,True,3,3,1,,,0
+92,Shirom Kapur,analyst,,qa,False,32,33,28,2666.21,2677.32,30
+93,Kunjal Mehta,management,CFO – AESL,qa,True,38,40,37,2677.58,2691.58,39
+94,Shirom Kapur,analyst,,qa,False,7,7,4,2694.23,2695.07,4
+95,Moderator,moderator,,qa,False,13,13,10,2698.54,2701.52,10
+96,Dhruv Muchhal,analyst,,qa,False,54,52,43,2706.89,2726.59,48
+97,Kandarp Patel,management,CEO – AESL,qa,True,73,73,45,2726.95,2759.82,47
+98,Dhruv Muchhal,analyst,,qa,False,23,23,22,2761.98,2768.04,22
+99,Kandarp Patel,management,CEO – AESL,qa,True,87,86,84,2769.37,2806.4,86
+100,Moderator,moderator,,qa,False,12,12,11,2819.61,2823.59,12
+101,Mahesh Patil,analyst,,qa,False,37,37,32,2827.19,2838.64,37
+102,Kandarp Patel,management,CEO – AESL,qa,True,1,1,1,,,0
+103,Mahesh Patil,analyst,,qa,False,41,41,36,2842.6,2856.96,44
+104,Kandarp Patel,management,CEO – AESL,qa,True,89,89,72,2858.2,2909.33,84
+105,Mahesh Patil,analyst,,qa,False,26,28,24,2914.75,2923.83,26
+106,Kandarp Patel,management,CEO – AESL,qa,True,29,30,29,2925.48,2939.06,30
+107,Mahesh Patil,analyst,,qa,False,44,43,38,2946.23,2960.78,40
+108,Kandarp Patel,management,CEO – AESL,qa,True,26,26,25,2962.07,2976.84,26
+109,Mahesh Patil,analyst,,qa,False,39,39,31,2981.14,2996.76,40
+110,Kandarp Patel,management,CEO – AESL,qa,True,81,81,76,2996.76,3043.96,78
+111,Moderator,moderator,,qa,False,12,12,11,3051.41,3055.31,12
+112,Bharat Shah,analyst,,qa,False,41,41,36,3058.28,3070.34,39
+113,Kandarp Patel,management,CEO – AESL,qa,True,179,178,170,3071.75,3171.03,185
+114,Bhavik Shah,analyst,,qa,False,28,28,24,3173.09,3179.94,30
+115,Kandarp Patel,management,CEO – AESL,qa,True,74,74,74,3181.27,3213.08,77
+116,Bhavik Shah,analyst,,qa,False,36,36,33,3215.47,3229.7,34
+117,Kunjal Mehta,management,CFO – AESL,qa,True,30,31,29,3232.91,3241.81,31
+118,Bhavik Shah,analyst,,qa,False,29,29,23,3247.28,3255.76,24
+119,Kandarp Patel,management,CEO – AESL,qa,True,7,8,7,3259.34,3261.32,8
+120,Bhavik Shah,analyst,,qa,False,2,2,1,,,0
+121,Kandarp Patel,management,CEO – AESL,qa,True,163,164,156,3274.56,3346.99,161
+122,Moderator,moderator,,qa,False,12,12,11,3356.4,3359.94,11
+123,Vishal Periwal,analyst,,qa,False,72,71,66,3366.22,3394.67,77
+124,Kandarp Patel,management,CEO – AESL,qa,True,48,48,35,3396.89,3419.91,40
+125,Vishal Periwal,analyst,,qa,False,36,35,30,3424.96,3437.86,32
+126,Kandarp Patel,management,CEO – AESL,qa,True,29,29,29,3440.5,3453.2,29
+127,Vishal Periwal,analyst,,qa,False,32,32,30,3454.98,3464.87,34
+128,Kandarp Patel,management,CEO – AESL,qa,True,12,12,10,3466.12,3470.96,11
+129,Vishal Periwal,analyst,,qa,False,23,23,22,3472.69,3483.23,24
+130,Kunjal Mehta,management,CFO – AESL,qa,True,41,41,37,3483.67,3502.99,45
+131,Vishal Periwal,analyst,,qa,False,43,43,39,3504.71,3517.01,39
+132,Kandarp Patel,management,CEO – AESL,qa,True,20,20,17,3521.73,3529.61,21
+133,Vishal Periwal,analyst,,qa,False,25,25,17,3532.51,3537.1,17
+134,Kandarp Patel,management,CEO – AESL,qa,True,26,26,23,3539.17,3548.74,24
+135,Moderator,moderator,,qa,False,11,11,11,3559.71,3562.49,11
+136,Vinod,analyst,,qa,False,71,70,61,3565.64,3594.24,73
+137,Kandarp Patel,management,CEO – AESL,qa,True,162,162,154,3596.27,3683.67,173
+138,Vinod,analyst,,qa,False,20,21,20,3685.7,3691.43,22
+139,Kandarp Patel,management,CEO – AESL,qa,True,15,14,14,3692.7,3699.99,14
+140,Vinod,analyst,,qa,False,40,41,33,3700.17,3715.79,37
+141,Kandarp Patel,management,CEO – AESL,qa,True,47,46,45,3716.85,3740.58,45
+142,Vinod,analyst,,qa,False,31,31,28,3743.45,3751.25,31
+143,Kandarp Patel,management,CEO – AESL,qa,True,9,9,7,3751.25,3753.89,7
+144,Moderator,moderator,,qa,False,11,11,0,,,0
+145,Anuj Upadhyay,analyst,,qa,False,64,64,3,3765.16,3795.83,6
+146,Kandarp Patel,management,CEO – AESL,qa,True,77,77,70,3796.36,3834.63,77
+147,Moderator,moderator,,qa,False,32,33,33,3844.47,3854.39,33
+148,Kunjal Mehta,management,CFO – AESL,qa,True,61,61,60,3858.62,3875.62,60
+149,Moderator,moderator,,qa,False,24,24,22,3877.76,3885.2,24

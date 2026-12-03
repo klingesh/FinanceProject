@@ -1,0 +1,83 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,124,123,118,0.0,50.39,122
+1,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",prepared,True,1711,1771,1693,61.49,729.33,1755
+2,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",prepared,True,529,549,507,731.91,947.36,556
+3,Moderator,moderator,,qa,False,27,29,29,949.98,983.51,86
+4,Kumar Rakesh,analyst,,qa,False,74,81,73,984.91,1009.37,80
+5,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,358,364,351,1012.83,1139.59,362
+6,Kumar Rakesh,analyst,,qa,False,61,63,60,1141.4,1156.88,62
+7,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,78,80,77,1157.8,1187.44,79
+8,Kumar Rakesh,analyst,,qa,False,39,40,39,1188.52,1199.04,40
+9,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,220,225,209,1199.99,1271.73,219
+10,Kumar Rakesh,analyst,,qa,False,15,15,13,1273.1,1276.1,14
+11,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,4,4,2,,,0
+12,Moderator,moderator,,qa,False,15,15,15,1280.79,1286.17,15
+13,Nitin Padmanabhan,analyst,,qa,False,117,117,115,1289.74,1341.4,121
+14,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,270,272,250,1344.95,1441.57,262
+15,Nitin Padmanabhan,analyst,,qa,False,14,14,11,1444.37,1447.13,12
+16,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,2,2,2,,,0
+17,Moderator,moderator,,qa,False,19,19,18,1452.21,1458.23,19
+18,Sudheer Guntupalli,analyst,,qa,False,82,83,78,1460.29,1488.6,86
+19,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,168,169,21,1491.08,1536.4,24
+20,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,200,201,180,1543.69,1610.19,184
+21,Sudheer Guntupalli,analyst,,qa,False,55,55,53,1613.13,1629.21,55
+22,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,393,393,369,1630.74,1752.84,385
+23,Sudheer Guntupalli,analyst,,qa,False,41,41,40,1755.75,1766.81,41
+24,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,124,126,115,1766.81,1801.11,123
+25,Sudheer Guntupalli,analyst,,qa,False,6,6,3,1803.24,1803.82,4
+26,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,3,3,2,,,0
+27,Moderator,moderator,,qa,False,67,67,64,1807.39,1849.74,68
+28,Rishi Jhunjhunwala,analyst,,qa,False,126,126,123,1853.31,1907.8,132
+29,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,126,128,101,1911.05,1948.7,108
+30,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,347,347,331,1951.67,2060.92,341
+31,Rishi Jhunjhunwala,analyst,,qa,False,36,36,36,2063.89,2077.07,40
+32,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,90,90,90,2078.41,2109.67,94
+33,Rishi Jhunjhunwala,analyst,,qa,False,7,7,7,2112.4,2113.46,7
+34,Moderator,moderator,,qa,False,19,19,18,2116.04,2124.87,20
+35,Rod Bourgeois,analyst,,qa,False,83,83,77,2132.26,2163.19,83
+36,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,270,271,247,2164.7,2249.92,256
+37,Rod Bourgeois,analyst,,qa,False,60,60,60,2256.68,2279.99,60
+38,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,418,419,397,2281.07,2430.43,422
+39,Rod Bourgeois,analyst,,qa,False,2,2,2,,,0
+40,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,2,2,1,,,0
+41,Moderator,moderator,,qa,False,18,18,17,2436.32,2443.44,18
+42,Sandeep Shah,analyst,,qa,False,68,68,64,2445.76,2471.08,67
+43,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,79,79,66,2478.86,2505.21,70
+44,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,68,68,33,2506.11,2526.0,37
+45,Sandeep Shah,analyst,,qa,False,53,55,47,2532.04,2549.42,48
+46,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,28,28,0,,,0
+47,Sandeep Shah,analyst,,qa,False,15,15,0,,,0
+48,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,7,7,0,,,0
+49,Sandeep Shah,analyst,,qa,False,6,6,0,,,0
+50,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,2,2,2,,,0
+51,Moderator,moderator,,qa,False,18,18,16,2579.38,2585.08,16
+52,Abhishek Shindadkar,analyst,,qa,False,112,112,97,2593.49,2634.8,110
+53,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,148,150,136,2636.1,2686.43,146
+54,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,156,157,146,2688.24,2742.24,155
+55,Abhishek Shindadkar,analyst,,qa,False,17,17,15,2745.88,2749.48,15
+56,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,3,3,2,,,0
+57,Moderator,moderator,,qa,False,18,18,18,2752.91,2759.92,18
+58,Vibhor Singhal,analyst,,qa,False,134,135,114,2762.27,2803.18,121
+59,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,244,252,199,2806.1,2898.88,209
+60,Vibhor Singhal,analyst,,qa,False,12,12,10,2901.68,2903.26,10
+61,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,2,2,0,,,0
+62,Vibhor Singhal,analyst,,qa,False,74,76,67,2908.04,2933.12,79
+63,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,68,68,55,2934.96,2960.85,57
+64,Vibhor Singhal,analyst,,qa,False,26,26,25,2961.71,2968.06,26
+65,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,16,16,15,2968.08,2973.16,15
+66,Vibhor Singhal,analyst,,qa,False,55,57,48,2974.41,2988.01,51
+67,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,140,142,135,2991.1,3045.38,141
+68,Vibhor Singhal,analyst,,qa,False,39,39,35,3047.15,3056.64,40
+69,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,50,50,42,3056.96,3073.45,50
+70,Vibhor Singhal,analyst,,qa,False,15,15,14,3075.37,3078.49,14
+71,Rohit Anand,management,"CHIEF FINANCIAL OFFICER,",qa,True,2,2,1,,,0
+72,Moderator,moderator,,qa,False,17,17,16,3081.5,3088.25,17
+73,Sumeet Jain,analyst,,qa,False,38,38,35,3090.77,3102.99,36
+74,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,276,280,265,3107.58,3199.32,279
+75,Sumeet Jain,analyst,,qa,False,60,62,57,3202.36,3222.22,60
+76,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,30,30,30,3224.16,3230.3,30
+77,Sumeet Jain,analyst,,qa,False,7,7,7,3233.46,3235.2,7
+78,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,6,6,0,,,0
+79,Moderator,moderator,,qa,False,34,34,33,3236.07,3248.41,34
+80,Mohit Joshi,management,"CHIEF EXECUTIVE OFFICER AND MANAGING DIRECTOR, TECH MAHINDRA LIMITED",qa,True,120,122,108,3258.52,3297.59,109
+81,Moderator,moderator,,qa,False,24,24,24,3300.49,3309.28,24

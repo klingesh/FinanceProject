@@ -1,0 +1,136 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,133,134,128,0.0,48.94,133
+1,Ajay Bansal,management,,prepared,False,157,158,147,53.07,108.57,153
+2,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,prepared,True,1057,1073,940,108.81,579.42,1089
+3,Moderator,moderator,,qa,False,28,30,28,580.56,604.39,71
+4,Ashok Ajmera,analyst,,qa,False,169,169,158,606.37,676.11,171
+5,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,996,1002,918,679.25,1082.38,1048
+6,Ashok Ajmera,analyst,,qa,False,12,13,13,1083.28,1088.34,14
+7,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,10,10,9,1090.66,1094.7,9
+8,Ashok Ajmera,analyst,,qa,False,257,260,236,1095.67,1202.53,255
+9,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,153,153,134,1204.42,1275.76,143
+10,Ashok Ajmera,analyst,,qa,False,15,15,15,1277.07,1288.79,15
+11,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,53,56,51,1290.52,1311.86,58
+12,Ashok Ajmera,analyst,,qa,False,105,107,99,1312.59,1360.71,112
+13,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,396,401,380,1362.55,1529.22,406
+14,Ashok Ajmera,analyst,,qa,False,7,7,7,1531.91,1533.31,7
+15,Moderator,moderator,,qa,False,15,15,13,1536.2,1540.28,15
+16,Maruk Adajania,analyst,,qa,False,127,129,124,1543.08,1607.56,126
+17,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,559,561,529,1609.08,1818.7,576
+18,Maruk Adajania,analyst,,qa,False,18,18,18,1820.47,1825.91,18
+19,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,138,142,131,1827.95,1888.22,142
+20,Maruk Adajania,analyst,,qa,False,11,11,10,1889.53,1892.73,10
+21,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,8,8,7,1896.16,1897.54,7
+22,Maruk Adajania,analyst,,qa,False,8,8,8,1899.55,1902.09,8
+23,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,179,179,171,1902.09,1978.4,180
+24,Maruk Adajania,analyst,,qa,False,42,43,41,1980.34,1993.14,41
+25,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,151,152,143,1995.28,2059.97,166
+26,Moderator,moderator,,qa,False,12,12,11,2073.16,2077.1,12
+27,Jai Mundhra,analyst,,qa,False,197,200,191,2081.22,2160.13,206
+28,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,266,267,248,2161.82,2268.84,271
+29,Jai Mundhra,analyst,,qa,False,71,70,67,2270.98,2295.89,68
+30,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,212,212,197,2298.13,2377.39,221
+31,Omprakash Karwa,analyst,,qa,False,21,21,20,2386.14,2393.76,22
+32,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,6,6,6,2394.26,2395.7,6
+33,Jai Mundhra,analyst,,qa,False,10,10,7,2397.18,2399.6,7
+34,Omprakash Karwa,analyst,,qa,False,42,42,31,2400.34,2420.38,34
+35,Jai Mundhra,analyst,,qa,False,93,93,87,2423.69,2460.13,93
+36,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,309,309,219,2460.73,2592.16,269
+37,Jai Mundhra,analyst,,qa,False,38,39,38,2594.0,2612.18,39
+38,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,2,2,2,,,0
+39,Jai Mundhra,analyst,,qa,False,3,3,2,,,0
+40,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,10,10,7,2635.73,2640.51,7
+41,Jai Mundhra,analyst,,qa,False,9,10,0,,,0
+42,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,3,3,3,2644.41,2646.67,3
+43,Jai Mundhra,analyst,,qa,False,8,8,3,2649.56,2652.52,3
+44,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,13,13,13,2657.59,2666.6,14
+45,Jai Mundhra,analyst,,qa,False,19,19,17,2667.77,2675.07,17
+46,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,4,4,0,,,0
+47,Omprakash Karwa,analyst,,qa,False,18,18,12,2678.38,2685.81,12
+48,Jai Mundhra,analyst,,qa,False,9,9,8,2689.49,2691.41,8
+49,Omprakash Karwa,analyst,,qa,False,7,7,7,2693.02,2696.44,7
+50,Jai Mundhra,analyst,,qa,False,3,3,0,,,0
+51,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,9,9,6,2704.17,2707.61,7
+52,Omprakash Karwa,analyst,,qa,False,1,1,1,,,0
+53,Jai Mundhra,analyst,,qa,False,13,13,12,2710.2,2713.1,13
+54,Omprakash Karwa,analyst,,qa,False,4,4,3,2718.15,2720.69,3
+55,Jai Mundhra,analyst,,qa,False,22,22,20,2724.54,2728.04,21
+56,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,4,4,4,2732.85,2733.67,4
+57,Jai Mundhra,analyst,,qa,False,35,35,34,2734.17,2749.89,37
+58,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,29,29,23,2750.53,2764.39,28
+59,Moderator,moderator,,qa,False,14,15,11,2766.03,2771.75,13
+60,Jai Mundhra,analyst,,qa,False,2,2,2,,,0
+61,Moderator,moderator,,qa,False,16,16,13,2775.99,2779.99,13
+62,Param Subramanian,analyst,,qa,False,49,52,51,2782.33,2800.25,51
+63,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,17,17,14,2801.93,2811.49,15
+64,Param Subramanian,analyst,,qa,False,46,48,42,2813.61,2826.34,44
+65,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,10,10,10,2829.74,2832.42,10
+66,Param Subramanian,analyst,,qa,False,26,26,18,2834.37,2842.87,26
+67,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,38,38,35,2842.99,2864.16,37
+68,Param Subramanian,analyst,,qa,False,2,2,0,,,0
+69,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,4,4,3,2867.35,2869.33,3
+70,Param Subramanian,analyst,,qa,False,59,59,53,2871.82,2891.59,55
+71,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,101,101,96,2892.86,2932.24,99
+72,Param Subramanian,analyst,,qa,False,18,18,16,2933.69,2937.75,17
+73,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,40,40,39,2938.11,2952.47,43
+74,Param Subramanian,analyst,,qa,False,28,28,27,2954.55,2963.15,27
+75,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,158,158,147,2965.16,3033.48,166
+76,Param Subramanian,analyst,,qa,False,30,30,25,3035.34,3044.1,27
+77,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,113,113,104,3046.96,3088.17,114
+78,Param Subramanian,analyst,,qa,False,13,13,13,3090.08,3093.04,13
+79,Moderator,moderator,,qa,False,17,17,14,3095.75,3105.25,29
+80,Jayant Kharote,analyst,,qa,False,30,30,29,3106.32,3114.54,30
+81,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,83,84,79,3116.65,3159.09,98
+82,Jayant Kharote,analyst,,qa,False,9,9,7,3161.26,3163.82,10
+83,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,12,12,12,3173.19,3177.93,12
+84,Jayant Kharote,analyst,,qa,False,33,33,33,3179.2,3187.4,33
+85,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,571,575,555,3187.58,3409.84,588
+86,Jayant Kharote,analyst,,qa,False,16,18,13,3413.37,3417.71,16
+87,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,1,1,1,,,0
+88,Jayant Kharote,analyst,,qa,False,8,8,7,3418.65,3423.03,8
+89,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,2,2,2,,,0
+90,Moderator,moderator,,qa,False,17,17,7,3427.58,3429.18,7
+91,Ashlesh Sonje,analyst,,qa,False,51,51,50,3432.98,3452.26,50
+92,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,103,103,86,3458.14,3493.19,94
+93,Ashlesh Sonje,analyst,,qa,False,20,20,19,3495.26,3501.88,19
+94,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,47,47,46,3502.88,3524.48,59
+95,Ashlesh Sonje,analyst,,qa,False,27,28,26,3525.31,3538.41,27
+96,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,10,10,7,3539.96,3543.06,7
+97,Ashlesh Sonje,analyst,,qa,False,7,7,7,3546.74,3549.3,7
+98,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,4,4,3,3559.25,3559.67,3
+99,Ashlesh Sonje,analyst,,qa,False,105,107,98,3561.94,3599.97,103
+100,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,119,123,112,3601.83,3652.83,129
+101,Ashlesh Sonje,analyst,,qa,False,23,23,21,3655.61,3663.63,22
+102,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,73,73,70,3664.43,3692.39,73
+103,Ashlesh Sonje,analyst,,qa,False,22,22,22,3695.72,3702.72,22
+104,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,10,10,10,3705.32,3709.95,11
+105,Ashlesh Sonje,analyst,,qa,False,9,9,9,3712.55,3714.79,9
+106,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,24,24,24,3715.66,3724.34,25
+107,Ashlesh Sonje,analyst,,qa,False,13,13,11,3725.94,3729.25,11
+108,Moderator,moderator,,qa,False,19,19,15,3731.87,3737.93,18
+109,Parth Gutka,analyst,,qa,False,28,28,26,3739.76,3749.5,26
+110,Dhirendra Jain,management,CHIEF FINANCIAL OFFICER,qa,True,9,9,7,3759.35,3760.99,7
+111,Parth Gutka,analyst,,qa,False,67,67,63,3762.71,3789.16,76
+112,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,72,71,19,3826.98,3836.74,20
+113,Parth Gutka,analyst,,qa,False,22,22,19,3837.65,3845.09,20
+114,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,2,2,2,,,0
+115,Parth Gutka,analyst,,qa,False,8,8,8,3849.43,3851.59,8
+116,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,7,7,4,3852.03,3852.89,5
+117,Parth Gutka,analyst,,qa,False,7,7,5,3854.06,3855.78,5
+118,Moderator,moderator,,qa,False,25,25,21,3856.0,3867.53,24
+119,Dixit Doshi,analyst,,qa,False,10,10,9,3869.75,3872.59,10
+120,Moderator,moderator,,qa,False,12,12,12,3872.93,3877.43,12
+121,Dixit Doshi,analyst,,qa,False,39,39,30,3879.83,3897.93,36
+122,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,65,65,56,3901.18,3925.12,65
+123,Dixit Doshi,analyst,,qa,False,14,14,0,,,0
+124,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,1,1,0,,,0
+125,Dixit Doshi,analyst,,qa,False,53,54,9,3930.15,3949.64,10
+126,Ramasubramanian S,management,EXECUTIVE DIRECTOR,qa,False,6,6,0,,,0
+127,Dixit Doshi,analyst,,qa,False,21,21,0,,,0
+128,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,9,9,0,,,0
+129,Dixit Doshi,analyst,,qa,False,28,28,0,,,0
+130,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,1,1,0,,,0
+131,Dixit Doshi,analyst,,qa,False,9,9,2,,,0
+132,Moderator,moderator,,qa,False,32,34,31,4005.41,4013.67,32
+133,Asheesh Pandey,management,MANAGING DIRECTOR AND CEO,qa,True,129,129,125,4016.05,4071.83,127
+134,Moderator,moderator,,qa,False,24,24,23,4073.77,4080.34,25

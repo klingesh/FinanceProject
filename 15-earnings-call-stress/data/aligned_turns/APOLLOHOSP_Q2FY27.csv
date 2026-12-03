@@ -1,0 +1,39 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,90,92,85,0.66,31.41,93
+1,Mayank Vaswani,host,,prepared,False,195,189,182,34.08,111.68,190
+2,Suneeta Reddy,management,,prepared,False,53,54,54,113.64,135.76,54
+3,Moderator,moderator,,prepared,False,9,9,6,136.36,138.52,7
+4,Suneeta Reddy,management,,prepared,False,1073,1108,1042,150.86,712.2,1104
+5,Moderator,moderator,,qa,False,21,23,22,715.28,752.52,89
+6,Neha Manpuria,analyst,,qa,False,172,173,165,755.24,813.39,181
+7,Suneeta Reddy,management,,qa,False,128,129,113,817.32,867.71,122
+8,Neha Manpuria,analyst,,qa,False,39,39,33,870.23,887.18,46
+9,Madhivanan B.,analyst,,qa,False,149,149,143,892.11,946.36,151
+10,Neha Manpuria,analyst,,qa,False,29,30,29,947.44,955.5,29
+11,Madhivanan B.,analyst,,qa,False,29,30,29,956.52,966.23,29
+12,Neha Manpuria,analyst,,qa,False,5,5,5,967.48,968.7,5
+13,Moderator,moderator,,qa,False,13,13,12,975.26,986.59,31
+14,Abdulkader P,analyst,,qa,False,52,53,48,991.8,1016.26,57
+15,Sanjiv Gupta,analyst,,qa,False,240,247,233,1023.69,1109.46,252
+16,Abdulkader P,analyst,,qa,False,38,38,35,1110.59,1128.17,41
+17,A. Krishnan,analyst,,qa,False,281,283,267,1130.71,1223.47,294
+18,Abdulkader P,analyst,,qa,False,3,3,2,,,0
+19,Moderator,moderator,,qa,False,12,12,10,1231.94,1235.62,11
+20,Damayanti Kerai,analyst,,qa,False,51,53,45,1241.17,1268.58,59
+21,Madhivanan B.,analyst,,qa,False,412,416,396,1271.65,1418.19,421
+22,Damayanti Kerai,analyst,,qa,False,55,55,50,1419.75,1445.43,55
+23,Madhivanan B.,analyst,,qa,False,107,107,101,1446.56,1480.87,103
+24,Damayanti Kerai,analyst,,qa,False,45,45,44,1482.85,1502.93,45
+25,A. Krishnan,analyst,,qa,False,209,211,189,1504.21,1585.01,211
+26,Damayanti Kerai,analyst,,qa,False,6,6,6,1587.18,1589.06,6
+27,Moderator,moderator,,qa,False,12,12,4,1599.12,1600.58,4
+28,Yash Sedani,analyst,,qa,False,67,67,56,1606.34,1639.47,65
+29,Suneeta Reddy,management,,qa,False,309,310,293,1639.47,1782.4,326
+30,Yash Sedani,analyst,,qa,False,41,41,34,1786.66,1802.88,37
+31,Obul Reddy,analyst,,qa,False,31,31,30,1803.54,1814.67,30
+32,Yash Sedani,analyst,,qa,False,13,13,11,1817.93,1824.23,16
+33,Obul Reddy,analyst,,qa,False,30,30,28,1826.31,1839.7,29
+34,Yash Sedani,analyst,,qa,False,5,5,5,1841.1,1842.26,5
+35,Moderator,moderator,,qa,False,19,19,17,1861.3,1865.82,18
+36,Suneeta Reddy,management,,qa,False,141,142,137,1868.91,1929.62,144
+37,Moderator,moderator,,qa,False,77,77,22,1933.05,1939.45,22

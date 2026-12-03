@@ -1,0 +1,417 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+DRREDDY_Q2FY26,0,0,prepared,Aishwarya Sitharam,12,0.3001,0.0124,0.6875,neutral
+DRREDDY_Q2FY26,0,1,prepared,Aishwarya Sitharam,3,0.0377,0.0165,0.9458,neutral
+DRREDDY_Q2FY26,0,2,prepared,Aishwarya Sitharam,9,0.0407,0.0259,0.9334,neutral
+DRREDDY_Q2FY26,0,3,prepared,Aishwarya Sitharam,4,0.0373,0.0196,0.9431,neutral
+DRREDDY_Q2FY26,0,4,prepared,Aishwarya Sitharam,30,0.0558,0.0129,0.9312,neutral
+DRREDDY_Q2FY26,0,5,prepared,Aishwarya Sitharam,18,0.0303,0.0293,0.9404,neutral
+DRREDDY_Q2FY26,0,6,prepared,Aishwarya Sitharam,15,0.0247,0.028,0.9473,neutral
+DRREDDY_Q2FY26,0,7,prepared,Aishwarya Sitharam,9,0.0346,0.018,0.9475,neutral
+DRREDDY_Q2FY26,1,0,prepared,Richa Periwal,3,0.288,0.0138,0.6982,neutral
+DRREDDY_Q2FY26,1,1,prepared,Richa Periwal,10,0.7193,0.0149,0.2658,positive
+DRREDDY_Q2FY26,1,2,prepared,Richa Periwal,14,0.7841,0.0197,0.1962,positive
+DRREDDY_Q2FY26,1,3,prepared,Richa Periwal,7,0.2174,0.0128,0.7698,neutral
+DRREDDY_Q2FY26,1,4,prepared,Richa Periwal,6,0.0312,0.0485,0.9202,neutral
+DRREDDY_Q2FY26,1,5,prepared,Richa Periwal,7,0.3059,0.0126,0.6815,neutral
+DRREDDY_Q2FY26,1,6,prepared,Richa Periwal,10,0.1842,0.0122,0.8037,neutral
+DRREDDY_Q2FY26,1,7,prepared,Richa Periwal,5,0.0547,0.0207,0.9246,neutral
+DRREDDY_Q2FY26,1,8,prepared,Richa Periwal,9,0.0455,0.0143,0.9402,neutral
+DRREDDY_Q2FY26,1,9,prepared,Richa Periwal,8,0.0293,0.0559,0.9148,neutral
+DRREDDY_Q2FY26,1,10,prepared,Richa Periwal,10,0.0295,0.0195,0.9511,neutral
+DRREDDY_Q2FY26,1,11,prepared,Richa Periwal,17,0.0594,0.0161,0.9245,neutral
+DRREDDY_Q2FY26,1,12,prepared,Richa Periwal,15,0.1932,0.008,0.7988,neutral
+DRREDDY_Q2FY26,1,13,prepared,Richa Periwal,8,0.0321,0.0235,0.9444,neutral
+DRREDDY_Q2FY26,1,14,prepared,Richa Periwal,14,0.0276,0.0196,0.9527,neutral
+DRREDDY_Q2FY26,1,15,prepared,Richa Periwal,22,0.0179,0.0392,0.9429,neutral
+DRREDDY_Q2FY26,1,16,prepared,Richa Periwal,20,0.0279,0.0186,0.9535,neutral
+DRREDDY_Q2FY26,1,17,prepared,Richa Periwal,15,0.0251,0.0257,0.9493,neutral
+DRREDDY_Q2FY26,1,18,prepared,Richa Periwal,11,0.0504,0.0132,0.9364,neutral
+DRREDDY_Q2FY26,1,19,prepared,Richa Periwal,12,0.0307,0.02,0.9493,neutral
+DRREDDY_Q2FY26,1,20,prepared,Richa Periwal,22,0.0772,0.0141,0.9087,neutral
+DRREDDY_Q2FY26,1,21,prepared,Richa Periwal,18,0.0658,0.0115,0.9226,neutral
+DRREDDY_Q2FY26,1,22,prepared,Richa Periwal,4,0.0707,0.0151,0.9143,neutral
+DRREDDY_Q2FY26,2,0,prepared,M. V. Narasimham,5,0.5172,0.0151,0.4678,positive
+DRREDDY_Q2FY26,2,1,prepared,M. V. Narasimham,8,0.7459,0.0141,0.24,positive
+DRREDDY_Q2FY26,2,2,prepared,M. V. Narasimham,10,0.1826,0.0135,0.8039,neutral
+DRREDDY_Q2FY26,2,3,prepared,M. V. Narasimham,13,0.4437,0.0205,0.5357,neutral
+DRREDDY_Q2FY26,2,4,prepared,M. V. Narasimham,15,0.9563,0.026,0.0177,positive
+DRREDDY_Q2FY26,2,5,prepared,M. V. Narasimham,9,0.9446,0.0127,0.0427,positive
+DRREDDY_Q2FY26,2,6,prepared,M. V. Narasimham,8,0.1245,0.0468,0.8287,neutral
+DRREDDY_Q2FY26,2,7,prepared,M. V. Narasimham,27,0.0286,0.0243,0.9471,neutral
+DRREDDY_Q2FY26,2,8,prepared,M. V. Narasimham,23,0.9453,0.0197,0.035,positive
+DRREDDY_Q2FY26,2,9,prepared,M. V. Narasimham,36,0.9608,0.0169,0.0223,positive
+DRREDDY_Q2FY26,2,10,prepared,M. V. Narasimham,21,0.0421,0.9473,0.0106,negative
+DRREDDY_Q2FY26,2,11,prepared,M. V. Narasimham,43,0.0129,0.97,0.0171,negative
+DRREDDY_Q2FY26,2,12,prepared,M. V. Narasimham,11,0.0927,0.0338,0.8736,neutral
+DRREDDY_Q2FY26,2,13,prepared,M. V. Narasimham,23,0.9473,0.0184,0.0343,positive
+DRREDDY_Q2FY26,2,14,prepared,M. V. Narasimham,27,0.9433,0.0111,0.0456,positive
+DRREDDY_Q2FY26,2,15,prepared,M. V. Narasimham,28,0.0201,0.8872,0.0927,negative
+DRREDDY_Q2FY26,2,16,prepared,M. V. Narasimham,26,0.943,0.0166,0.0404,positive
+DRREDDY_Q2FY26,2,17,prepared,M. V. Narasimham,19,0.027,0.072,0.901,neutral
+DRREDDY_Q2FY26,2,18,prepared,M. V. Narasimham,22,0.0201,0.9718,0.008,negative
+DRREDDY_Q2FY26,2,19,prepared,M. V. Narasimham,22,0.1242,0.8481,0.0277,negative
+DRREDDY_Q2FY26,2,20,prepared,M. V. Narasimham,27,0.8776,0.0078,0.1146,positive
+DRREDDY_Q2FY26,2,21,prepared,M. V. Narasimham,24,0.0117,0.9694,0.0189,negative
+DRREDDY_Q2FY26,2,22,prepared,M. V. Narasimham,19,0.9527,0.0226,0.0247,positive
+DRREDDY_Q2FY26,2,23,prepared,M. V. Narasimham,31,0.0345,0.8819,0.0836,negative
+DRREDDY_Q2FY26,2,24,prepared,M. V. Narasimham,26,0.9507,0.0202,0.0291,positive
+DRREDDY_Q2FY26,2,25,prepared,M. V. Narasimham,15,0.0124,0.9679,0.0197,negative
+DRREDDY_Q2FY26,2,26,prepared,M. V. Narasimham,15,0.1316,0.1229,0.7454,neutral
+DRREDDY_Q2FY26,2,27,prepared,M. V. Narasimham,26,0.0418,0.4983,0.4599,negative
+DRREDDY_Q2FY26,2,28,prepared,M. V. Narasimham,13,0.0224,0.074,0.9035,neutral
+DRREDDY_Q2FY26,2,29,prepared,M. V. Narasimham,24,0.0082,0.9718,0.02,negative
+DRREDDY_Q2FY26,2,30,prepared,M. V. Narasimham,35,0.0142,0.9648,0.0211,negative
+DRREDDY_Q2FY26,2,31,prepared,M. V. Narasimham,17,0.0674,0.0726,0.86,neutral
+DRREDDY_Q2FY26,2,32,prepared,M. V. Narasimham,9,0.0278,0.0577,0.9146,neutral
+DRREDDY_Q2FY26,2,33,prepared,M. V. Narasimham,15,0.0523,0.0427,0.9049,neutral
+DRREDDY_Q2FY26,2,34,prepared,M. V. Narasimham,18,0.0712,0.8991,0.0297,negative
+DRREDDY_Q2FY26,2,35,prepared,M. V. Narasimham,16,0.0992,0.8738,0.027,negative
+DRREDDY_Q2FY26,2,36,prepared,M. V. Narasimham,31,0.9377,0.035,0.0273,positive
+DRREDDY_Q2FY26,2,37,prepared,M. V. Narasimham,8,0.0456,0.0155,0.939,neutral
+DRREDDY_Q2FY26,2,38,prepared,M. V. Narasimham,31,0.9056,0.0643,0.0301,positive
+DRREDDY_Q2FY26,2,39,prepared,M. V. Narasimham,6,0.0666,0.0238,0.9095,neutral
+DRREDDY_Q2FY26,2,40,prepared,M. V. Narasimham,7,0.0192,0.1527,0.8281,neutral
+DRREDDY_Q2FY26,2,41,prepared,M. V. Narasimham,28,0.9459,0.017,0.0371,positive
+DRREDDY_Q2FY26,2,42,prepared,M. V. Narasimham,14,0.0529,0.1158,0.8313,neutral
+DRREDDY_Q2FY26,2,43,prepared,M. V. Narasimham,14,0.0496,0.0288,0.9216,neutral
+DRREDDY_Q2FY26,2,44,prepared,M. V. Narasimham,17,0.0554,0.0169,0.9277,neutral
+DRREDDY_Q2FY26,2,45,prepared,M. V. Narasimham,15,0.0214,0.1134,0.8651,neutral
+DRREDDY_Q2FY26,2,46,prepared,M. V. Narasimham,18,0.0678,0.0099,0.9223,neutral
+DRREDDY_Q2FY26,2,47,prepared,M. V. Narasimham,11,0.0434,0.0219,0.9347,neutral
+DRREDDY_Q2FY26,2,48,prepared,M. V. Narasimham,21,0.0205,0.3114,0.668,neutral
+DRREDDY_Q2FY26,2,49,prepared,M. V. Narasimham,14,0.1167,0.0088,0.8745,neutral
+DRREDDY_Q2FY26,3,0,prepared,Erez Israeli,3,0.6641,0.0104,0.3255,positive
+DRREDDY_Q2FY26,3,1,prepared,Erez Israeli,10,0.5356,0.0177,0.4467,positive
+DRREDDY_Q2FY26,3,2,prepared,Erez Israeli,17,0.9591,0.0205,0.0204,positive
+DRREDDY_Q2FY26,3,3,prepared,Erez Israeli,16,0.943,0.0136,0.0433,positive
+DRREDDY_Q2FY26,3,4,prepared,Erez Israeli,27,0.9446,0.0122,0.0432,positive
+DRREDDY_Q2FY26,3,5,prepared,Erez Israeli,10,0.9024,0.0078,0.0899,positive
+DRREDDY_Q2FY26,3,6,prepared,Erez Israeli,29,0.9369,0.0123,0.0508,positive
+DRREDDY_Q2FY26,3,7,prepared,Erez Israeli,14,0.0898,0.0176,0.8926,neutral
+DRREDDY_Q2FY26,3,8,prepared,Erez Israeli,21,0.9574,0.0139,0.0287,positive
+DRREDDY_Q2FY26,3,9,prepared,Erez Israeli,19,0.8535,0.0952,0.0514,positive
+DRREDDY_Q2FY26,3,10,prepared,Erez Israeli,5,0.168,0.0221,0.8099,neutral
+DRREDDY_Q2FY26,3,11,prepared,Erez Israeli,7,0.0407,0.0531,0.9062,neutral
+DRREDDY_Q2FY26,3,12,prepared,Erez Israeli,23,0.5209,0.0087,0.4704,positive
+DRREDDY_Q2FY26,3,13,prepared,Erez Israeli,19,0.9436,0.0331,0.0233,positive
+DRREDDY_Q2FY26,3,14,prepared,Erez Israeli,10,0.9543,0.0121,0.0335,positive
+DRREDDY_Q2FY26,3,15,prepared,Erez Israeli,23,0.3993,0.0077,0.593,neutral
+DRREDDY_Q2FY26,3,16,prepared,Erez Israeli,31,0.9107,0.0078,0.0814,positive
+DRREDDY_Q2FY26,3,17,prepared,Erez Israeli,29,0.841,0.0074,0.1516,positive
+DRREDDY_Q2FY26,3,18,prepared,Erez Israeli,10,0.9168,0.0103,0.0729,positive
+DRREDDY_Q2FY26,3,19,prepared,Erez Israeli,21,0.8563,0.0116,0.132,positive
+DRREDDY_Q2FY26,3,20,prepared,Erez Israeli,22,0.9301,0.0126,0.0572,positive
+DRREDDY_Q2FY26,3,21,prepared,Erez Israeli,23,0.8995,0.0088,0.0917,positive
+DRREDDY_Q2FY26,3,22,prepared,Erez Israeli,14,0.948,0.0148,0.0372,positive
+DRREDDY_Q2FY26,3,23,prepared,Erez Israeli,19,0.8567,0.0068,0.1365,positive
+DRREDDY_Q2FY26,3,24,prepared,Erez Israeli,10,0.0789,0.0107,0.9104,neutral
+DRREDDY_Q2FY26,3,25,prepared,Erez Israeli,12,0.5493,0.0211,0.4297,positive
+DRREDDY_Q2FY26,3,26,prepared,Erez Israeli,22,0.1944,0.0136,0.792,neutral
+DRREDDY_Q2FY26,3,27,prepared,Erez Israeli,29,0.2477,0.0174,0.7349,neutral
+DRREDDY_Q2FY26,3,28,prepared,Erez Israeli,8,0.2217,0.0096,0.7688,neutral
+DRREDDY_Q2FY26,3,29,prepared,Erez Israeli,25,0.1296,0.1862,0.6843,neutral
+DRREDDY_Q2FY26,3,30,prepared,Erez Israeli,27,0.0874,0.0399,0.8727,neutral
+DRREDDY_Q2FY26,3,31,prepared,Erez Israeli,24,0.0124,0.7694,0.2182,negative
+DRREDDY_Q2FY26,3,32,prepared,Erez Israeli,15,0.0592,0.0222,0.9186,neutral
+DRREDDY_Q2FY26,3,33,prepared,Erez Israeli,11,0.9408,0.0137,0.0454,positive
+DRREDDY_Q2FY26,3,34,prepared,Erez Israeli,13,0.8527,0.0121,0.1352,positive
+DRREDDY_Q2FY26,3,35,prepared,Erez Israeli,18,0.8936,0.0812,0.0252,positive
+DRREDDY_Q2FY26,3,36,prepared,Erez Israeli,18,0.8671,0.0099,0.1231,positive
+DRREDDY_Q2FY26,3,37,prepared,Erez Israeli,33,0.9183,0.0093,0.0724,positive
+DRREDDY_Q2FY26,3,38,prepared,Erez Israeli,12,0.0471,0.023,0.9299,neutral
+DRREDDY_Q2FY26,3,39,prepared,Erez Israeli,14,0.0194,0.0363,0.9442,neutral
+DRREDDY_Q2FY26,3,40,prepared,Erez Israeli,21,0.0304,0.9599,0.0097,negative
+DRREDDY_Q2FY26,3,41,prepared,Erez Israeli,13,0.0087,0.9624,0.029,negative
+DRREDDY_Q2FY26,3,42,prepared,Erez Israeli,22,0.8578,0.0103,0.1319,positive
+DRREDDY_Q2FY26,3,43,prepared,Erez Israeli,23,0.952,0.0143,0.0337,positive
+DRREDDY_Q2FY26,3,44,prepared,Erez Israeli,25,0.9337,0.0113,0.055,positive
+DRREDDY_Q2FY26,3,45,prepared,Erez Israeli,8,0.9199,0.0164,0.0637,positive
+DRREDDY_Q2FY26,3,46,prepared,Erez Israeli,16,0.9544,0.0146,0.0309,positive
+DRREDDY_Q2FY26,3,47,prepared,Erez Israeli,20,0.9451,0.016,0.0389,positive
+DRREDDY_Q2FY26,3,48,prepared,Erez Israeli,15,0.9356,0.0107,0.0537,positive
+DRREDDY_Q2FY26,3,49,prepared,Erez Israeli,22,0.9417,0.0108,0.0475,positive
+DRREDDY_Q2FY26,3,50,prepared,Erez Israeli,24,0.9526,0.0138,0.0336,positive
+DRREDDY_Q2FY26,3,51,prepared,Erez Israeli,22,0.9522,0.0191,0.0287,positive
+DRREDDY_Q2FY26,3,52,prepared,Erez Israeli,15,0.9565,0.0148,0.0286,positive
+DRREDDY_Q2FY26,3,53,prepared,Erez Israeli,45,0.958,0.0202,0.0217,positive
+DRREDDY_Q2FY26,3,54,prepared,Erez Israeli,20,0.9515,0.0131,0.0354,positive
+DRREDDY_Q2FY26,3,55,prepared,Erez Israeli,19,0.9451,0.0149,0.04,positive
+DRREDDY_Q2FY26,3,56,prepared,Erez Israeli,10,0.0648,0.0635,0.8718,neutral
+DRREDDY_Q2FY26,3,57,prepared,Erez Israeli,23,0.9497,0.0152,0.0351,positive
+DRREDDY_Q2FY26,3,58,prepared,Erez Israeli,18,0.0326,0.8854,0.0821,negative
+DRREDDY_Q2FY26,3,59,prepared,Erez Israeli,11,0.0886,0.0086,0.9028,neutral
+DRREDDY_Q2FY26,3,60,prepared,Erez Israeli,26,0.9121,0.0084,0.0794,positive
+DRREDDY_Q2FY26,3,61,prepared,Erez Israeli,9,0.1642,0.0356,0.8002,neutral
+DRREDDY_Q2FY26,3,62,prepared,Erez Israeli,61,0.9338,0.0103,0.0559,positive
+DRREDDY_Q2FY26,3,63,prepared,Erez Israeli,15,0.736,0.0079,0.2561,positive
+DRREDDY_Q2FY26,3,64,prepared,Erez Israeli,16,0.1265,0.0108,0.8627,neutral
+DRREDDY_Q2FY26,4,0,qa,Aishwarya Sitharam,5,0.4667,0.0131,0.5202,neutral
+DRREDDY_Q2FY26,4,1,qa,Aishwarya Sitharam,7,0.0283,0.0257,0.946,neutral
+DRREDDY_Q2FY26,4,2,qa,Aishwarya Sitharam,22,0.0412,0.0261,0.9327,neutral
+DRREDDY_Q2FY26,4,3,qa,Aishwarya Sitharam,16,0.0324,0.0455,0.9221,neutral
+DRREDDY_Q2FY26,4,4,qa,Aishwarya Sitharam,24,0.019,0.0991,0.8819,neutral
+DRREDDY_Q2FY26,4,5,qa,Aishwarya Sitharam,18,0.0256,0.036,0.9385,neutral
+DRREDDY_Q2FY26,4,6,qa,Aishwarya Sitharam,21,0.0942,0.0123,0.8936,neutral
+DRREDDY_Q2FY26,4,7,qa,Aishwarya Sitharam,14,0.0311,0.0211,0.9478,neutral
+DRREDDY_Q2FY26,4,8,qa,Aishwarya Sitharam,4,0.0498,0.0202,0.93,neutral
+DRREDDY_Q2FY26,6,0,qa,Erez Israeli,16,0.5119,0.157,0.3311,positive
+DRREDDY_Q2FY26,6,1,qa,Erez Israeli,21,0.0369,0.1632,0.7999,neutral
+DRREDDY_Q2FY26,6,2,qa,Erez Israeli,11,0.1253,0.1459,0.7289,neutral
+DRREDDY_Q2FY26,6,3,qa,Erez Israeli,10,0.1977,0.0173,0.785,neutral
+DRREDDY_Q2FY26,6,4,qa,Erez Israeli,14,0.2045,0.0239,0.7716,neutral
+DRREDDY_Q2FY26,6,5,qa,Erez Israeli,14,0.0676,0.2674,0.6649,neutral
+DRREDDY_Q2FY26,6,6,qa,Erez Israeli,15,0.04,0.0424,0.9176,neutral
+DRREDDY_Q2FY26,6,7,qa,Erez Israeli,18,0.0702,0.0091,0.9207,neutral
+DRREDDY_Q2FY26,6,8,qa,Erez Israeli,17,0.3398,0.0074,0.6528,neutral
+DRREDDY_Q2FY26,6,9,qa,Erez Israeli,17,0.212,0.0107,0.7773,neutral
+DRREDDY_Q2FY26,6,10,qa,Erez Israeli,12,0.1138,0.0635,0.8226,neutral
+DRREDDY_Q2FY26,6,11,qa,Erez Israeli,35,0.0485,0.0187,0.9328,neutral
+DRREDDY_Q2FY26,6,12,qa,Erez Israeli,16,0.0323,0.047,0.9207,neutral
+DRREDDY_Q2FY26,6,13,qa,Erez Israeli,5,0.136,0.0331,0.8309,neutral
+DRREDDY_Q2FY26,6,14,qa,Erez Israeli,33,0.5935,0.0109,0.3956,positive
+DRREDDY_Q2FY26,8,0,qa,Erez Israeli,11,0.053,0.0203,0.9267,neutral
+DRREDDY_Q2FY26,8,1,qa,Erez Israeli,25,0.1415,0.0131,0.8454,neutral
+DRREDDY_Q2FY26,8,2,qa,Erez Israeli,13,0.0374,0.0174,0.9452,neutral
+DRREDDY_Q2FY26,8,3,qa,Erez Israeli,8,0.2942,0.0133,0.6926,neutral
+DRREDDY_Q2FY26,8,4,qa,Erez Israeli,37,0.3197,0.0083,0.672,neutral
+DRREDDY_Q2FY26,8,5,qa,Erez Israeli,32,0.7886,0.0069,0.2045,positive
+DRREDDY_Q2FY26,8,6,qa,Erez Israeli,23,0.1255,0.022,0.8524,neutral
+DRREDDY_Q2FY26,8,7,qa,Erez Israeli,20,0.0473,0.0899,0.8627,neutral
+DRREDDY_Q2FY26,8,8,qa,Erez Israeli,17,0.2208,0.0329,0.7463,neutral
+DRREDDY_Q2FY26,8,9,qa,Erez Israeli,9,0.0502,0.0197,0.9302,neutral
+DRREDDY_Q2FY26,8,10,qa,Erez Israeli,18,0.075,0.0138,0.9112,neutral
+DRREDDY_Q2FY26,8,11,qa,Erez Israeli,37,0.6938,0.0141,0.2921,positive
+DRREDDY_Q2FY26,8,12,qa,Erez Israeli,15,0.0822,0.0153,0.9025,neutral
+DRREDDY_Q2FY26,8,13,qa,Erez Israeli,14,0.0217,0.0696,0.9087,neutral
+DRREDDY_Q2FY26,8,14,qa,Erez Israeli,11,0.0492,0.0519,0.8989,neutral
+DRREDDY_Q2FY26,8,15,qa,Erez Israeli,18,0.1548,0.0089,0.8364,neutral
+DRREDDY_Q2FY26,8,16,qa,Erez Israeli,21,0.064,0.0152,0.9208,neutral
+DRREDDY_Q2FY26,8,17,qa,Erez Israeli,21,0.0693,0.0207,0.91,neutral
+DRREDDY_Q2FY26,8,18,qa,Erez Israeli,9,0.8252,0.0083,0.1665,positive
+DRREDDY_Q2FY26,8,19,qa,Erez Israeli,9,0.0278,0.0408,0.9313,neutral
+DRREDDY_Q2FY26,8,20,qa,Erez Israeli,9,0.0763,0.0648,0.8589,neutral
+DRREDDY_Q2FY26,8,21,qa,Erez Israeli,3,0.0425,0.298,0.6596,neutral
+DRREDDY_Q2FY26,10,0,qa,Aishwarya Sitharam,3,0.2596,0.0154,0.725,neutral
+DRREDDY_Q2FY26,10,1,qa,Aishwarya Sitharam,12,0.0279,0.0308,0.9413,neutral
+DRREDDY_Q2FY26,10,2,qa,Aishwarya Sitharam,3,0.0563,0.0157,0.928,neutral
+DRREDDY_Q2FY26,12,0,qa,Erez Israeli,7,0.0778,0.6035,0.3187,negative
+DRREDDY_Q2FY26,12,1,qa,Erez Israeli,9,0.025,0.0448,0.9302,neutral
+DRREDDY_Q2FY26,12,2,qa,Erez Israeli,15,0.0417,0.0302,0.9281,neutral
+DRREDDY_Q2FY26,12,3,qa,Erez Israeli,10,0.0282,0.101,0.8707,neutral
+DRREDDY_Q2FY26,12,4,qa,Erez Israeli,11,0.0449,0.3667,0.5884,neutral
+DRREDDY_Q2FY26,12,5,qa,Erez Israeli,7,0.1256,0.011,0.8634,neutral
+DRREDDY_Q2FY26,12,6,qa,Erez Israeli,21,0.0438,0.036,0.9202,neutral
+DRREDDY_Q2FY26,14,0,qa,Erez Israeli,9,0.0249,0.0703,0.9048,neutral
+DRREDDY_Q2FY26,14,1,qa,Erez Israeli,59,0.0824,0.0238,0.8937,neutral
+DRREDDY_Q2FY26,14,2,qa,Erez Israeli,21,0.0317,0.0155,0.9528,neutral
+DRREDDY_Q2FY26,16,0,qa,Erez Israeli,33,0.8622,0.0118,0.126,positive
+DRREDDY_Q2FY26,16,1,qa,Erez Israeli,26,0.278,0.0099,0.7121,neutral
+DRREDDY_Q2FY26,16,2,qa,Erez Israeli,27,0.0341,0.12,0.8459,neutral
+DRREDDY_Q2FY26,16,3,qa,Erez Israeli,23,0.891,0.0073,0.1017,positive
+DRREDDY_Q2FY26,16,4,qa,Erez Israeli,12,0.1205,0.0105,0.8691,neutral
+DRREDDY_Q2FY26,18,0,qa,Erez Israeli,3,0.0671,0.1171,0.8158,neutral
+DRREDDY_Q2FY26,18,1,qa,Erez Israeli,31,0.0496,0.0159,0.9345,neutral
+DRREDDY_Q2FY26,18,2,qa,Erez Israeli,11,0.2081,0.0096,0.7823,neutral
+DRREDDY_Q2FY26,18,3,qa,Erez Israeli,13,0.0447,0.0185,0.9368,neutral
+DRREDDY_Q2FY26,18,4,qa,Erez Israeli,19,0.1067,0.0256,0.8677,neutral
+DRREDDY_Q2FY26,18,5,qa,Erez Israeli,24,0.9034,0.008,0.0886,positive
+DRREDDY_Q2FY26,18,6,qa,Erez Israeli,5,0.0533,0.0346,0.9121,neutral
+DRREDDY_Q2FY26,18,7,qa,Erez Israeli,21,0.0761,0.0202,0.9037,neutral
+DRREDDY_Q2FY26,18,8,qa,Erez Israeli,10,0.0171,0.06,0.9229,neutral
+DRREDDY_Q2FY26,18,9,qa,Erez Israeli,6,0.0307,0.0542,0.9151,neutral
+DRREDDY_Q2FY26,20,0,qa,Aishwarya Sitharam,9,0.0357,0.0204,0.9439,neutral
+DRREDDY_Q2FY26,20,1,qa,Aishwarya Sitharam,5,0.0423,0.0408,0.9169,neutral
+DRREDDY_Q2FY26,20,2,qa,Aishwarya Sitharam,4,0.0498,0.0191,0.9311,neutral
+DRREDDY_Q2FY26,22,0,qa,Erez Israeli,7,0.9277,0.0205,0.0517,positive
+DRREDDY_Q2FY26,22,1,qa,Erez Israeli,10,0.2167,0.0317,0.7517,neutral
+DRREDDY_Q2FY26,22,2,qa,Erez Israeli,4,0.7971,0.0217,0.1812,positive
+DRREDDY_Q2FY26,22,3,qa,Erez Israeli,11,0.049,0.0289,0.9221,neutral
+DRREDDY_Q2FY26,22,4,qa,Erez Israeli,35,0.5432,0.0084,0.4484,positive
+DRREDDY_Q2FY26,22,5,qa,Erez Israeli,9,0.8441,0.0148,0.1411,positive
+DRREDDY_Q2FY26,22,6,qa,Erez Israeli,16,0.8866,0.0075,0.1059,positive
+DRREDDY_Q2FY26,22,7,qa,Erez Israeli,10,0.4089,0.0114,0.5798,neutral
+DRREDDY_Q2FY26,22,8,qa,Erez Israeli,9,0.0793,0.0355,0.8852,neutral
+DRREDDY_Q2FY26,24,0,qa,Erez Israeli,11,0.0676,0.0185,0.914,neutral
+DRREDDY_Q2FY26,26,0,qa,Erez Israeli,6,0.0439,0.0193,0.9368,neutral
+DRREDDY_Q2FY26,28,0,qa,Richa Periwal,8,0.0691,0.0146,0.9163,neutral
+DRREDDY_Q2FY26,33,0,qa,Erez Israeli,8,0.0401,0.0526,0.9073,neutral
+DRREDDY_Q2FY26,35,0,qa,Erez Israeli,10,0.0663,0.043,0.8906,neutral
+DRREDDY_Q2FY26,35,1,qa,Erez Israeli,4,0.0923,0.0307,0.877,neutral
+DRREDDY_Q2FY26,35,2,qa,Erez Israeli,3,0.043,0.0906,0.8664,neutral
+DRREDDY_Q2FY26,35,3,qa,Erez Israeli,10,0.481,0.0131,0.5058,neutral
+DRREDDY_Q2FY26,35,4,qa,Erez Israeli,4,0.0909,0.1115,0.7976,neutral
+DRREDDY_Q2FY26,35,5,qa,Erez Israeli,9,0.1007,0.0104,0.8889,neutral
+DRREDDY_Q2FY26,35,6,qa,Erez Israeli,9,0.0316,0.0409,0.9275,neutral
+DRREDDY_Q2FY26,35,7,qa,Erez Israeli,7,0.0658,0.0215,0.9126,neutral
+DRREDDY_Q2FY26,35,8,qa,Erez Israeli,24,0.216,0.0091,0.7749,neutral
+DRREDDY_Q2FY26,35,9,qa,Erez Israeli,25,0.6821,0.0118,0.3061,positive
+DRREDDY_Q2FY26,35,10,qa,Erez Israeli,13,0.0304,0.0563,0.9133,neutral
+DRREDDY_Q2FY26,35,11,qa,Erez Israeli,24,0.5575,0.0119,0.4306,positive
+DRREDDY_Q2FY26,35,12,qa,Erez Israeli,9,0.7133,0.0135,0.2732,positive
+DRREDDY_Q2FY26,35,13,qa,Erez Israeli,7,0.354,0.0135,0.6325,neutral
+DRREDDY_Q2FY26,35,14,qa,Erez Israeli,14,0.0279,0.0409,0.9312,neutral
+DRREDDY_Q2FY26,35,15,qa,Erez Israeli,24,0.2652,0.0093,0.7255,neutral
+DRREDDY_Q2FY26,37,0,qa,Aishwarya Sitharam,12,0.0258,0.0566,0.9176,neutral
+DRREDDY_Q2FY26,37,1,qa,Aishwarya Sitharam,4,0.0493,0.0156,0.9351,neutral
+DRREDDY_Q2FY26,39,0,qa,Erez Israeli,10,0.0194,0.9489,0.0317,negative
+DRREDDY_Q2FY26,39,1,qa,Erez Israeli,14,0.1154,0.4218,0.4628,neutral
+DRREDDY_Q2FY26,39,2,qa,Erez Israeli,6,0.1065,0.0535,0.8399,neutral
+DRREDDY_Q2FY26,39,3,qa,Erez Israeli,4,0.1571,0.3771,0.4657,neutral
+DRREDDY_Q2FY26,39,4,qa,Erez Israeli,9,0.0463,0.7341,0.2196,negative
+DRREDDY_Q2FY26,39,5,qa,Erez Israeli,9,0.0489,0.114,0.837,neutral
+DRREDDY_Q2FY26,41,0,qa,Erez Israeli,3,0.0585,0.0474,0.8941,neutral
+DRREDDY_Q2FY26,41,1,qa,Erez Israeli,20,0.9259,0.0221,0.0521,positive
+DRREDDY_Q2FY26,41,2,qa,Erez Israeli,17,0.163,0.1252,0.7117,neutral
+DRREDDY_Q2FY26,41,3,qa,Erez Israeli,15,0.0457,0.0264,0.9279,neutral
+DRREDDY_Q2FY26,41,4,qa,Erez Israeli,17,0.0788,0.4811,0.4401,negative
+DRREDDY_Q2FY26,41,5,qa,Erez Israeli,6,0.0328,0.0628,0.9044,neutral
+DRREDDY_Q2FY26,43,0,qa,Erez Israeli,17,0.126,0.0103,0.8638,neutral
+DRREDDY_Q2FY26,43,1,qa,Erez Israeli,13,0.0262,0.102,0.8718,neutral
+DRREDDY_Q2FY26,43,2,qa,Erez Israeli,10,0.0758,0.0107,0.9134,neutral
+DRREDDY_Q2FY26,43,3,qa,Erez Israeli,25,0.054,0.021,0.925,neutral
+DRREDDY_Q2FY26,43,4,qa,Erez Israeli,26,0.1496,0.0074,0.843,neutral
+DRREDDY_Q2FY26,43,5,qa,Erez Israeli,20,0.2146,0.0086,0.7768,neutral
+DRREDDY_Q2FY26,43,6,qa,Erez Israeli,13,0.0495,0.0184,0.9322,neutral
+DRREDDY_Q2FY26,43,7,qa,Erez Israeli,10,0.0249,0.0181,0.957,neutral
+DRREDDY_Q2FY26,43,8,qa,Erez Israeli,21,0.0289,0.0323,0.9388,neutral
+DRREDDY_Q2FY26,43,9,qa,Erez Israeli,14,0.032,0.0285,0.9395,neutral
+DRREDDY_Q2FY26,43,10,qa,Erez Israeli,35,0.8208,0.0082,0.1709,positive
+DRREDDY_Q2FY26,45,0,qa,Erez Israeli,39,0.889,0.0092,0.1018,positive
+DRREDDY_Q2FY26,45,1,qa,Erez Israeli,9,0.0254,0.0245,0.9502,neutral
+DRREDDY_Q2FY26,45,2,qa,Erez Israeli,6,0.025,0.0691,0.9058,neutral
+DRREDDY_Q2FY26,47,0,qa,Aishwarya Sitharam,13,0.0267,0.0319,0.9413,neutral
+DRREDDY_Q2FY26,47,1,qa,Aishwarya Sitharam,4,0.0447,0.0241,0.9312,neutral
+DRREDDY_Q2FY26,49,0,qa,Erez Israeli,4,0.2203,0.0166,0.7631,neutral
+DRREDDY_Q2FY26,51,0,qa,Erez Israeli,10,0.046,0.0327,0.9213,neutral
+DRREDDY_Q2FY26,51,1,qa,Erez Israeli,14,0.0424,0.0186,0.9389,neutral
+DRREDDY_Q2FY26,51,2,qa,Erez Israeli,40,0.1377,0.0082,0.854,neutral
+DRREDDY_Q2FY26,51,3,qa,Erez Israeli,35,0.1421,0.0128,0.8451,neutral
+DRREDDY_Q2FY26,51,4,qa,Erez Israeli,37,0.652,0.0094,0.3387,positive
+DRREDDY_Q2FY26,51,5,qa,Erez Israeli,4,0.0436,0.03,0.9264,neutral
+DRREDDY_Q2FY26,51,6,qa,Erez Israeli,13,0.4366,0.0504,0.5129,neutral
+DRREDDY_Q2FY26,51,7,qa,Erez Israeli,16,0.1225,0.0117,0.8658,neutral
+DRREDDY_Q2FY26,51,8,qa,Erez Israeli,57,0.142,0.0083,0.8498,neutral
+DRREDDY_Q2FY26,51,9,qa,Erez Israeli,31,0.0464,0.0126,0.941,neutral
+DRREDDY_Q2FY26,51,10,qa,Erez Israeli,23,0.1847,0.0087,0.8066,neutral
+DRREDDY_Q2FY26,51,11,qa,Erez Israeli,9,0.2688,0.0152,0.716,neutral
+DRREDDY_Q2FY26,51,12,qa,Erez Israeli,8,0.0478,0.0721,0.8801,neutral
+DRREDDY_Q2FY26,53,0,qa,Erez Israeli,12,0.8825,0.0125,0.105,positive
+DRREDDY_Q2FY26,55,0,qa,Erez Israeli,4,0.0797,0.0249,0.8954,neutral
+DRREDDY_Q2FY26,57,0,qa,Aishwarya Sitharam,9,0.0357,0.0204,0.9439,neutral
+DRREDDY_Q2FY26,57,1,qa,Aishwarya Sitharam,5,0.0442,0.03,0.9258,neutral
+DRREDDY_Q2FY26,61,0,qa,Erez Israeli,19,0.0623,0.0113,0.9263,neutral
+DRREDDY_Q2FY26,65,0,qa,Erez Israeli,15,0.0621,0.01,0.9279,neutral
+DRREDDY_Q2FY26,67,0,qa,Erez Israeli,28,0.8829,0.011,0.1061,positive
+DRREDDY_Q2FY26,69,0,qa,Erez Israeli,9,0.1482,0.0229,0.8289,neutral
+DRREDDY_Q2FY26,69,1,qa,Erez Israeli,8,0.6624,0.0083,0.3293,positive
+DRREDDY_Q2FY26,69,2,qa,Erez Israeli,5,0.0342,0.04,0.9257,neutral
+DRREDDY_Q2FY26,69,3,qa,Erez Israeli,10,0.0371,0.0267,0.9362,neutral
+DRREDDY_Q2FY26,69,4,qa,Erez Israeli,5,0.0432,0.0368,0.92,neutral
+DRREDDY_Q2FY26,69,5,qa,Erez Israeli,4,0.0479,0.0663,0.8859,neutral
+DRREDDY_Q2FY26,69,6,qa,Erez Israeli,10,0.3358,0.0132,0.651,neutral
+DRREDDY_Q2FY26,69,7,qa,Erez Israeli,27,0.0419,0.02,0.9381,neutral
+DRREDDY_Q2FY26,69,8,qa,Erez Israeli,13,0.0815,0.0213,0.8971,neutral
+DRREDDY_Q2FY26,69,9,qa,Erez Israeli,17,0.7581,0.0101,0.2317,positive
+DRREDDY_Q2FY26,71,0,qa,Erez Israeli,10,0.0448,0.0289,0.9263,neutral
+DRREDDY_Q2FY26,73,0,qa,Erez Israeli,4,0.0266,0.0248,0.9487,neutral
+DRREDDY_Q2FY26,75,0,qa,Aishwarya Sitharam,15,0.0277,0.0359,0.9363,neutral
+DRREDDY_Q2FY26,75,1,qa,Aishwarya Sitharam,4,0.0482,0.0175,0.9343,neutral
+DRREDDY_Q2FY26,77,0,qa,Erez Israeli,23,0.8043,0.0068,0.1889,positive
+DRREDDY_Q2FY26,77,1,qa,Erez Israeli,13,0.5718,0.0109,0.4173,positive
+DRREDDY_Q2FY26,77,2,qa,Erez Israeli,14,0.7658,0.0119,0.2223,positive
+DRREDDY_Q2FY26,77,3,qa,Erez Israeli,14,0.1164,0.0089,0.8747,neutral
+DRREDDY_Q2FY26,77,4,qa,Erez Israeli,5,0.0429,0.021,0.9361,neutral
+DRREDDY_Q2FY26,77,5,qa,Erez Israeli,13,0.1283,0.0079,0.8638,neutral
+DRREDDY_Q2FY26,77,6,qa,Erez Israeli,11,0.1375,0.0105,0.8519,neutral
+DRREDDY_Q2FY26,77,7,qa,Erez Israeli,9,0.0356,0.0307,0.9337,neutral
+DRREDDY_Q2FY26,79,0,qa,Erez Israeli,47,0.5795,0.0093,0.4111,positive
+DRREDDY_Q2FY26,79,1,qa,Erez Israeli,7,0.3969,0.0142,0.5889,neutral
+DRREDDY_Q2FY26,81,0,qa,M. V. Narasimham,16,0.4375,0.0137,0.5488,neutral
+DRREDDY_Q2FY26,83,0,qa,M. V. Narasimham,6,0.0978,0.0702,0.8319,neutral
+DRREDDY_Q2FY26,83,1,qa,M. V. Narasimham,25,0.2413,0.0209,0.7378,neutral
+DRREDDY_Q2FY26,85,0,qa,Erez Israeli,10,0.1987,0.0099,0.7915,neutral
+DRREDDY_Q2FY26,85,1,qa,Erez Israeli,11,0.0599,0.0447,0.8954,neutral
+DRREDDY_Q2FY26,85,2,qa,Erez Israeli,13,0.3313,0.0122,0.6565,neutral
+DRREDDY_Q2FY26,87,0,qa,Aishwarya Sitharam,13,0.0297,0.0346,0.9357,neutral
+DRREDDY_Q2FY26,87,1,qa,Aishwarya Sitharam,4,0.0437,0.0171,0.9393,neutral
+DRREDDY_Q2FY26,89,0,qa,Erez Israeli,11,0.0481,0.0399,0.912,neutral
+DRREDDY_Q2FY26,89,1,qa,Erez Israeli,11,0.0655,0.0167,0.9178,neutral
+DRREDDY_Q2FY26,89,2,qa,Erez Israeli,12,0.4664,0.0084,0.5251,neutral
+DRREDDY_Q2FY26,89,3,qa,Erez Israeli,23,0.1419,0.0126,0.8455,neutral
+DRREDDY_Q2FY26,89,4,qa,Erez Israeli,25,0.0983,0.014,0.8877,neutral
+DRREDDY_Q2FY26,91,0,qa,Erez Israeli,18,0.6036,0.0106,0.3858,positive
+DRREDDY_Q2FY26,91,1,qa,Erez Israeli,17,0.0546,0.0444,0.901,neutral
+DRREDDY_Q2FY26,91,2,qa,Erez Israeli,16,0.0398,0.0451,0.9151,neutral
+DRREDDY_Q2FY26,91,3,qa,Erez Israeli,23,0.8363,0.0096,0.1541,positive
+DRREDDY_Q2FY26,93,0,qa,Erez Israeli,4,0.0333,0.0758,0.8908,neutral
+DRREDDY_Q2FY26,93,1,qa,Erez Israeli,4,0.0552,0.0962,0.8486,neutral
+DRREDDY_Q2FY26,95,0,qa,Aishwarya Sitharam,26,0.0313,0.0311,0.9376,neutral
+DRREDDY_Q2FY26,95,1,qa,Aishwarya Sitharam,12,0.0272,0.0403,0.9325,neutral
+DRREDDY_Q2FY26,95,2,qa,Aishwarya Sitharam,4,0.0565,0.0213,0.9222,neutral
+DRREDDY_Q2FY26,97,0,qa,Erez Israeli,13,0.0743,0.0291,0.8966,neutral
+DRREDDY_Q2FY26,97,1,qa,Erez Israeli,10,0.4573,0.014,0.5287,neutral
+DRREDDY_Q2FY26,97,2,qa,Erez Israeli,25,0.0587,0.0167,0.9246,neutral
+DRREDDY_Q2FY26,97,3,qa,Erez Israeli,14,0.1588,0.0158,0.8253,neutral
+DRREDDY_Q2FY26,97,4,qa,Erez Israeli,20,0.9198,0.0234,0.0568,positive
+DRREDDY_Q2FY26,97,5,qa,Erez Israeli,21,0.0405,0.0175,0.942,neutral
+DRREDDY_Q2FY26,97,6,qa,Erez Israeli,8,0.0345,0.6323,0.3332,negative
+DRREDDY_Q2FY26,97,7,qa,Erez Israeli,7,0.0893,0.1029,0.8078,neutral
+DRREDDY_Q2FY26,97,8,qa,Erez Israeli,23,0.9383,0.0202,0.0415,positive
+DRREDDY_Q2FY26,97,9,qa,Erez Israeli,16,0.8827,0.0087,0.1086,positive
+DRREDDY_Q2FY26,97,10,qa,Erez Israeli,12,0.593,0.0155,0.3915,positive
+DRREDDY_Q2FY26,99,0,qa,M. V. Narasimham,20,0.1162,0.0475,0.8362,neutral
+DRREDDY_Q2FY26,99,1,qa,M. V. Narasimham,16,0.0634,0.0299,0.9067,neutral
+DRREDDY_Q2FY26,101,0,qa,Aishwarya Sitharam,9,0.0357,0.0204,0.9439,neutral
+DRREDDY_Q2FY26,101,1,qa,Aishwarya Sitharam,5,0.0509,0.0238,0.9253,neutral
+DRREDDY_Q2FY26,101,2,qa,Aishwarya Sitharam,4,0.0446,0.0215,0.9339,neutral
+DRREDDY_Q2FY26,103,0,qa,Erez Israeli,6,0.0298,0.0237,0.9464,neutral
+DRREDDY_Q2FY26,103,1,qa,Erez Israeli,18,0.0608,0.0458,0.8934,neutral
+DRREDDY_Q2FY26,103,2,qa,Erez Israeli,4,0.142,0.0112,0.8468,neutral
+DRREDDY_Q2FY26,103,3,qa,Erez Israeli,23,0.0412,0.0196,0.9391,neutral
+DRREDDY_Q2FY26,103,4,qa,Erez Israeli,9,0.0272,0.0189,0.9539,neutral
+DRREDDY_Q2FY26,103,5,qa,Erez Israeli,26,0.1075,0.1587,0.7338,neutral
+DRREDDY_Q2FY26,103,6,qa,Erez Israeli,12,0.0448,0.0179,0.9373,neutral
+DRREDDY_Q2FY26,103,7,qa,Erez Israeli,13,0.3485,0.0324,0.6192,neutral
+DRREDDY_Q2FY26,103,8,qa,Erez Israeli,16,0.0928,0.0202,0.887,neutral
+DRREDDY_Q2FY26,103,9,qa,Erez Israeli,13,0.1878,0.0162,0.796,neutral
+DRREDDY_Q2FY26,103,10,qa,Erez Israeli,50,0.2062,0.0159,0.7779,neutral
+DRREDDY_Q2FY26,105,0,qa,Erez Israeli,11,0.0571,0.0121,0.9308,neutral
+DRREDDY_Q2FY26,107,0,qa,Erez Israeli,7,0.0599,0.0112,0.9289,neutral
+DRREDDY_Q2FY26,109,0,qa,Erez Israeli,4,0.324,0.0184,0.6576,neutral
+DRREDDY_Q2FY26,109,1,qa,Erez Israeli,18,0.1692,0.6365,0.1942,negative
+DRREDDY_Q2FY26,109,2,qa,Erez Israeli,8,0.0811,0.0271,0.8919,neutral
+DRREDDY_Q2FY26,109,3,qa,Erez Israeli,13,0.0796,0.0167,0.9037,neutral
+DRREDDY_Q2FY26,109,4,qa,Erez Israeli,41,0.5181,0.0109,0.4711,positive
+DRREDDY_Q2FY26,109,5,qa,Erez Israeli,9,0.082,0.0218,0.8962,neutral
+DRREDDY_Q2FY26,109,6,qa,Erez Israeli,16,0.2194,0.0141,0.7665,neutral
+DRREDDY_Q2FY26,111,0,qa,Aishwarya Sitharam,15,0.0226,0.0344,0.943,neutral
+DRREDDY_Q2FY26,111,1,qa,Aishwarya Sitharam,7,0.0326,0.0278,0.9396,neutral
+DRREDDY_Q2FY26,111,2,qa,Aishwarya Sitharam,4,0.0519,0.0161,0.932,neutral
+DRREDDY_Q2FY26,113,0,qa,Erez Israeli,7,0.0402,0.0176,0.9422,neutral
+DRREDDY_Q2FY26,113,1,qa,Erez Israeli,30,0.1467,0.3026,0.5507,neutral
+DRREDDY_Q2FY26,113,2,qa,Erez Israeli,4,0.0536,0.0236,0.9228,neutral
+DRREDDY_Q2FY26,113,3,qa,Erez Israeli,39,0.22,0.0082,0.7717,neutral
+DRREDDY_Q2FY26,113,4,qa,Erez Israeli,34,0.2274,0.0102,0.7624,neutral
+DRREDDY_Q2FY26,113,5,qa,Erez Israeli,18,0.111,0.0094,0.8796,neutral
+DRREDDY_Q2FY26,113,6,qa,Erez Israeli,6,0.0754,0.0116,0.9129,neutral
+DRREDDY_Q2FY26,113,7,qa,Erez Israeli,13,0.1907,0.0073,0.802,neutral
+DRREDDY_Q2FY26,113,8,qa,Erez Israeli,27,0.3515,0.0081,0.6404,neutral
+DRREDDY_Q2FY26,115,0,qa,Erez Israeli,5,0.0869,0.0224,0.8906,neutral
+DRREDDY_Q2FY26,115,1,qa,Erez Israeli,10,0.1703,0.0076,0.8221,neutral
+DRREDDY_Q2FY26,115,2,qa,Erez Israeli,11,0.0676,0.0159,0.9166,neutral
+DRREDDY_Q2FY26,115,3,qa,Erez Israeli,12,0.0345,0.0715,0.8939,neutral
+DRREDDY_Q2FY26,115,4,qa,Erez Israeli,16,0.2238,0.0188,0.7574,neutral
+DRREDDY_Q2FY26,115,5,qa,Erez Israeli,7,0.0316,0.0286,0.9399,neutral
+DRREDDY_Q2FY26,117,0,qa,Aishwarya Sitharam,3,0.2916,0.0138,0.6946,neutral
+DRREDDY_Q2FY26,117,1,qa,Aishwarya Sitharam,15,0.0231,0.0353,0.9416,neutral
+DRREDDY_Q2FY26,117,2,qa,Aishwarya Sitharam,4,0.0401,0.0163,0.9437,neutral
+DRREDDY_Q2FY26,119,0,qa,M. V. Narasimham,24,0.0844,0.0124,0.9032,neutral
+DRREDDY_Q2FY26,121,0,qa,Erez Israeli,5,0.1461,0.0103,0.8436,neutral
+DRREDDY_Q2FY26,121,1,qa,Erez Israeli,19,0.1242,0.0107,0.8651,neutral
+DRREDDY_Q2FY26,123,0,qa,Aishwarya Sitharam,7,0.0664,0.0991,0.8345,neutral
+DRREDDY_Q2FY26,123,1,qa,Aishwarya Sitharam,12,0.053,0.0125,0.9345,neutral
+DRREDDY_Q2FY26,124,0,qa,Richa Periwal,7,0.5009,0.0151,0.484,positive
+DRREDDY_Q2FY26,124,1,qa,Richa Periwal,8,0.5189,0.0145,0.4666,positive
+DRREDDY_Q2FY26,124,2,qa,Richa Periwal,15,0.203,0.0083,0.7886,neutral
+DRREDDY_Q2FY26,124,3,qa,Richa Periwal,21,0.035,0.0267,0.9382,neutral
+DRREDDY_Q2FY26,124,4,qa,Richa Periwal,9,0.1086,0.0278,0.8636,neutral

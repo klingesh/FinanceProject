@@ -1,0 +1,101 @@
+company,industry,symbol,series,isin,index,excluded
+Adani Enterprises Ltd.,Metals & Mining,ADANIENT,EQ,INE423A01024,NIFTY 50,False
+Adani Ports and Special Economic Zone Ltd.,Services,ADANIPORTS,EQ,INE742F01042,NIFTY 50,False
+Apollo Hospitals Enterprise Ltd.,Healthcare,APOLLOHOSP,EQ,INE437A01024,NIFTY 50,False
+Asian Paints Ltd.,Consumer Durables,ASIANPAINT,EQ,INE021A01026,NIFTY 50,True
+Axis Bank Ltd.,Financial Services,AXISBANK,EQ,INE238A01034,NIFTY 50,False
+BSE Ltd.,Financial Services,BSE,EQ,INE118H01025,NIFTY 50,False
+Bajaj Auto Ltd.,Automobile and Auto Components,BAJAJ-AUTO,EQ,INE917I01010,NIFTY 50,True
+Bajaj Finance Ltd.,Financial Services,BAJFINANCE,EQ,INE296A01032,NIFTY 50,False
+Bajaj Finserv Ltd.,Financial Services,BAJAJFINSV,EQ,INE918I01026,NIFTY 50,False
+Bharat Electronics Ltd.,Capital Goods,BEL,EQ,INE263A01024,NIFTY 50,False
+Bharti Airtel Ltd.,Telecommunication,BHARTIARTL,EQ,INE397D01024,NIFTY 50,True
+Cipla Ltd.,Healthcare,CIPLA,EQ,INE059A01026,NIFTY 50,False
+Coal India Ltd.,Oil Gas & Consumable Fuels,COALINDIA,EQ,INE522F01014,NIFTY 50,False
+Dr. Reddy's Laboratories Ltd.,Healthcare,DRREDDY,EQ,INE089A01031,NIFTY 50,False
+Eicher Motors Ltd.,Automobile and Auto Components,EICHERMOT,EQ,INE066A01021,NIFTY 50,True
+Eternal Ltd.,Consumer Services,ETERNAL,EQ,INE758T01015,NIFTY 50,False
+Grasim Industries Ltd.,Construction Materials,GRASIM,EQ,INE047A01021,NIFTY 50,False
+HCL Technologies Ltd.,Information Technology,HCLTECH,EQ,INE860A01027,NIFTY 50,False
+HDFC Bank Ltd.,Financial Services,HDFCBANK,EQ,INE040A01034,NIFTY 50,True
+HDFC Life Insurance Company Ltd.,Financial Services,HDFCLIFE,EQ,INE795G01014,NIFTY 50,False
+Hindalco Industries Ltd.,Metals & Mining,HINDALCO,EQ,INE038A01020,NIFTY 50,False
+Hindustan Unilever Ltd.,Fast Moving Consumer Goods,HINDUNILVR,EQ,INE030A01027,NIFTY 50,False
+ICICI Bank Ltd.,Financial Services,ICICIBANK,EQ,INE090A01021,NIFTY 50,True
+ITC Ltd.,Fast Moving Consumer Goods,ITC,EQ,INE154A01025,NIFTY 50,True
+Infosys Ltd.,Information Technology,INFY,EQ,INE009A01021,NIFTY 50,True
+InterGlobe Aviation Ltd.,Services,INDIGO,EQ,INE646L01027,NIFTY 50,False
+JSW Steel Ltd.,Metals & Mining,JSWSTEEL,EQ,INE019A01038,NIFTY 50,False
+Jio Financial Services Ltd.,Financial Services,JIOFIN,EQ,INE758E01017,NIFTY 50,False
+Kotak Mahindra Bank Ltd.,Financial Services,KOTAKBANK,EQ,INE237A01036,NIFTY 50,False
+Larsen & Toubro Ltd.,Construction,LT,EQ,INE018A01030,NIFTY 50,True
+Mahindra & Mahindra Ltd.,Automobile and Auto Components,M&M,EQ,INE101A01026,NIFTY 50,False
+Maruti Suzuki India Ltd.,Automobile and Auto Components,MARUTI,EQ,INE585B01010,NIFTY 50,True
+Max Healthcare Institute Ltd.,Healthcare,MAXHEALTH,EQ,INE027H01010,NIFTY 50,False
+NTPC Ltd.,Power,NTPC,EQ,INE733E01010,NIFTY 50,False
+Nestle India Ltd.,Fast Moving Consumer Goods,NESTLEIND,EQ,INE239A01024,NIFTY 50,False
+Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,ONGC,EQ,INE213A01029,NIFTY 50,False
+Power Grid Corporation of India Ltd.,Power,POWERGRID,EQ,INE752E01010,NIFTY 50,False
+Reliance Industries Ltd.,Oil Gas & Consumable Fuels,RELIANCE,EQ,INE002A01018,NIFTY 50,True
+SBI Life Insurance Company Ltd.,Financial Services,SBILIFE,EQ,INE123W01016,NIFTY 50,False
+Shriram Finance Ltd.,Financial Services,SHRIRAMFIN,EQ,INE721A01047,NIFTY 50,False
+State Bank of India,Financial Services,SBIN,EQ,INE062A01020,NIFTY 50,False
+Sun Pharmaceutical Industries Ltd.,Healthcare,SUNPHARMA,EQ,INE044A01036,NIFTY 50,True
+Tata Consultancy Services Ltd.,Information Technology,TCS,EQ,INE467B01029,NIFTY 50,True
+Tata Consumer Products Ltd.,Fast Moving Consumer Goods,TATACONSUM,EQ,INE192A01025,NIFTY 50,False
+Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,TMPV,EQ,INE155A01022,NIFTY 50,False
+Tata Steel Ltd.,Metals & Mining,TATASTEEL,EQ,INE081A01020,NIFTY 50,False
+Tech Mahindra Ltd.,Information Technology,TECHM,EQ,INE669C01036,NIFTY 50,False
+Titan Company Ltd.,Consumer Durables,TITAN,EQ,INE280A01028,NIFTY 50,True
+Trent Ltd.,Consumer Services,TRENT,EQ,INE849A01020,NIFTY 50,False
+UltraTech Cement Ltd.,Construction Materials,ULTRACEMCO,EQ,INE481G01011,NIFTY 50,True
+ABB India Ltd.,Capital Goods,ABB,EQ,INE117A01022,NIFTY Next 50,False
+Adani Energy Solutions Ltd.,Power,ADANIENSOL,EQ,INE931S01010,NIFTY Next 50,False
+Adani Green Energy Ltd.,Power,ADANIGREEN,EQ,INE364U01010,NIFTY Next 50,False
+Adani Power Ltd.,Power,ADANIPOWER,EQ,INE814H01029,NIFTY Next 50,False
+Ambuja Cements Ltd.,Construction Materials,AMBUJACEM,EQ,INE079A01024,NIFTY Next 50,False
+Avenue Supermarts Ltd.,Consumer Services,DMART,EQ,INE192R01011,NIFTY Next 50,False
+Bajaj Holdings & Investment Ltd.,Financial Services,BAJAJHLDNG,EQ,INE118A01012,NIFTY Next 50,False
+Bank of Baroda,Financial Services,BANKBARODA,EQ,INE028A01039,NIFTY Next 50,False
+Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,BPCL,EQ,INE029A01011,NIFTY Next 50,False
+Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,NIFTY Next 50,False
+Britannia Industries Ltd.,Fast Moving Consumer Goods,BRITANNIA,EQ,INE216A01030,NIFTY Next 50,False
+CG Power and Industrial Solutions Ltd.,Capital Goods,CGPOWER,EQ,INE067A01029,NIFTY Next 50,False
+Canara Bank,Financial Services,CANBK,EQ,INE476A01022,NIFTY Next 50,False
+Cholamandalam Investment and Finance Company Ltd.,Financial Services,CHOLAFIN,EQ,INE121A01024,NIFTY Next 50,False
+Cummins India Ltd.,Capital Goods,CUMMINSIND,EQ,INE298A01020,NIFTY Next 50,False
+DLF Ltd.,Realty,DLF,EQ,INE271C01023,NIFTY Next 50,False
+Divi's Laboratories Ltd.,Healthcare,DIVISLAB,EQ,INE361B01024,NIFTY Next 50,False
+GAIL (India) Ltd.,Oil Gas & Consumable Fuels,GAIL,EQ,INE129A01019,NIFTY Next 50,False
+Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,GODREJCP,EQ,INE102D01028,NIFTY Next 50,False
+HDFC Asset Management Company Ltd.,Financial Services,HDFCAMC,EQ,INE127D01025,NIFTY Next 50,False
+Hindustan Aeronautics Ltd.,Capital Goods,HAL,EQ,INE066F01020,NIFTY Next 50,False
+Hindustan Zinc Ltd.,Metals & Mining,HINDZINC,EQ,INE267A01025,NIFTY Next 50,False
+Hitachi Energy India Ltd.,Capital Goods,POWERINDIA,EQ,INE07Y701011,NIFTY Next 50,False
+Hyundai Motor India Ltd.,Automobile and Auto Components,HYUNDAI,EQ,INE0V6F01027,NIFTY Next 50,False
+Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,IOC,EQ,INE242A01010,NIFTY Next 50,False
+Indian Railway Finance Corporation Ltd.,Financial Services,IRFC,EQ,INE053F01010,NIFTY Next 50,False
+Jindal Steel Ltd.,Metals & Mining,JINDALSTEL,EQ,INE749A01030,NIFTY Next 50,False
+LTM Ltd.,Information Technology,LTM,EQ,INE214T01019,NIFTY Next 50,False
+Mazagoan Dock Shipbuilders Ltd.,Capital Goods,MAZDOCK,EQ,INE249Z01020,NIFTY Next 50,False
+Muthoot Finance Ltd.,Financial Services,MUTHOOTFIN,EQ,INE414G01012,NIFTY Next 50,False
+Pidilite Industries Ltd.,Chemicals,PIDILITIND,EQ,INE318A01026,NIFTY Next 50,False
+Polycab India Ltd.,Capital Goods,POLYCAB,EQ,INE455K01017,NIFTY Next 50,False
+Power Finance Corporation Ltd.,Financial Services,PFC,EQ,INE134E01011,NIFTY Next 50,False
+Punjab National Bank,Financial Services,PNB,EQ,INE160A01022,NIFTY Next 50,False
+Samvardhana Motherson International Ltd.,Automobile and Auto Components,MOTHERSON,EQ,INE775A01035,NIFTY Next 50,False
+Siemens Energy India Ltd.,Capital Goods,ENRIN,EQ,INE1NPP01017,NIFTY Next 50,False
+Siemens Ltd.,Capital Goods,SIEMENS,EQ,INE003A01024,NIFTY Next 50,False
+Solar Industries India Ltd.,Chemicals,SOLARINDS,EQ,INE343H01029,NIFTY Next 50,False
+TVS Motor Company Ltd.,Automobile and Auto Components,TVSMOTOR,EQ,INE494B01023,NIFTY Next 50,True
+Tata Capital Ltd.,Financial Services,TATACAP,EQ,INE976I01016,NIFTY Next 50,False
+Tata Motors Ltd.,Capital Goods,TMCV,EQ,INE1TAE01010,NIFTY Next 50,False
+Tata Power Co. Ltd.,Power,TATAPOWER,EQ,INE245A01021,NIFTY Next 50,False
+Torrent Pharmaceuticals Ltd.,Healthcare,TORNTPHARM,EQ,INE685A01028,NIFTY Next 50,False
+Union Bank of India,Financial Services,UNIONBANK,EQ,INE692A01016,NIFTY Next 50,False
+Varun Beverages Ltd.,Fast Moving Consumer Goods,VBL,EQ,INE200M01039,NIFTY Next 50,False
+Vedanta Aluminium Metal Ltd.,Metals & Mining,VAML,EQ,INE1CDF01017,NIFTY Next 50,False
+Vedanta Ltd.,Metals & Mining,VEDL,EQ,INE205A01025,NIFTY Next 50,False
+Vodafone Idea Ltd.,Telecommunication,IDEA,EQ,INE669E01016,NIFTY Next 50,False
+Wipro Ltd.,Information Technology,WIPRO,EQ,INE075A01022,NIFTY Next 50,False
+Zydus Lifesciences Ltd.,Healthcare,ZYDUSLIFE,EQ,INE010B01027,NIFTY Next 50,False

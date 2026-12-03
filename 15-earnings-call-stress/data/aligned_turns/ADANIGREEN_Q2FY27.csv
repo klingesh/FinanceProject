@@ -1,0 +1,108 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Sabri Hazarika,host,,prepared,False,97,99,92,1.94,81.53,198
+1,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,prepared,True,678,696,640,83.48,479.27,698
+2,Moderator,moderator,,qa,False,8,8,8,480.05,482.23,8
+3,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,2,2,0,,,0
+4,Moderator,moderator,,qa,False,20,20,20,484.87,517.1,85
+5,Mohit Kumar,analyst,,qa,False,57,57,51,520.32,542.6,58
+6,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,107,106,106,543.34,584.58,109
+7,Mohit Kumar,analyst,,qa,False,32,33,28,590.28,598.78,29
+8,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,197,197,190,601.9,684.33,198
+9,Mohit Kumar,analyst,,qa,False,47,48,39,689.34,706.8,55
+10,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,208,212,200,708.44,792.34,212
+11,Mohit Kumar,analyst,,qa,False,18,18,13,794.34,798.84,14
+12,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,18,20,19,803.82,811.46,19
+13,Mohit Kumar,analyst,,qa,False,1,1,0,,,0
+14,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,26,26,21,817.87,826.25,23
+15,Mohit Kumar,analyst,,qa,False,5,5,5,827.67,829.23,5
+16,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,8,8,7,830.14,831.66,8
+17,Moderator,moderator,,qa,False,12,12,11,839.33,842.83,12
+18,Nirav Shah,analyst,,qa,False,89,90,82,848.87,881.58,98
+19,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,458,462,425,885.35,1092.38,530
+20,Nirav Shah,analyst,,qa,False,76,76,64,1093.14,1120.31,71
+21,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,250,249,237,1122.55,1223.41,252
+22,Moderator,moderator,,qa,False,13,13,13,1234.65,1238.85,13
+23,Aniket Mittal,analyst,,qa,False,83,88,77,1242.7,1273.8,90
+24,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,293,300,281,1277.27,1409.33,332
+25,Aniket Mittal,analyst,,qa,False,24,25,22,1411.5,1416.72,23
+26,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,5,5,3,1418.8,1419.6,3
+27,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,82,82,78,1421.46,1445.33,79
+28,Aniket Mittal,analyst,,qa,False,71,73,67,1447.48,1469.07,74
+29,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,396,401,372,1472.99,1619.48,395
+30,Moderator,moderator,,qa,False,12,12,11,1630.67,1634.33,12
+31,Amit Bhinde,analyst,,qa,False,91,91,82,1637.32,1669.27,89
+32,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,150,150,133,1677.43,1748.82,152
+33,Rajat Seksaria,management,Chief Executive Officer – Battery Storage,qa,True,228,228,212,1749.2,1826.36,235
+34,Amit Bhinde,analyst,,qa,False,62,62,54,1831.34,1851.16,56
+35,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,251,252,243,1851.98,1954.73,265
+36,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,67,66,63,1958.19,1986.25,65
+37,Amit Bhinde,analyst,,qa,False,82,83,81,1987.25,2011.91,85
+38,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,215,215,198,2013.06,2095.51,220
+39,Amit Bhinde,analyst,,qa,False,14,15,15,2095.94,2101.76,15
+40,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,156,159,146,2102.87,2173.53,176
+41,Amit Bhinde,analyst,,qa,False,30,30,28,2174.78,2183.18,29
+42,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,8,8,7,2184.55,2186.63,7
+43,Amit Bhinde,analyst,,qa,False,14,14,13,2186.87,2190.49,14
+44,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,98,96,86,2191.73,2226.71,96
+45,Amit Bhinde,analyst,,qa,False,2,2,2,,,0
+46,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,13,13,13,2233.05,2235.53,13
+47,Amit Bhinde,analyst,,qa,False,15,15,11,2237.05,2241.93,15
+48,Moderator,moderator,,qa,False,12,12,9,2249.94,2253.2,10
+49,Dhruv Muchhal,analyst,,qa,False,126,132,121,2256.73,2302.38,141
+50,Rajat Seksaria,management,Chief Executive Officer – Battery Storage,qa,True,21,21,18,2302.94,2310.32,23
+51,Dhruv Muchhal,analyst,,qa,False,2,2,0,,,0
+52,Rajat Seksaria,management,Chief Executive Officer – Battery Storage,qa,True,65,66,60,2312.17,2335.05,66
+53,Dhruv Muchhal,analyst,,qa,False,12,12,10,2336.95,2347.23,38
+54,Dhruv Muchhal,analyst,,qa,False,19,19,19,2349.54,2357.52,19
+55,Rajat Seksaria,management,Chief Executive Officer – Battery Storage,qa,True,10,10,9,2359.52,2361.9,9
+56,Dhruv Muchhal,analyst,,qa,False,51,53,48,2362.36,2379.67,52
+57,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,54,54,49,2381.86,2406.24,62
+58,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,154,156,147,2407.32,2491.23,214
+59,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,99,99,93,2492.13,2536.16,102
+60,Dhruv Muchhal,analyst,,qa,False,37,36,24,2538.99,2546.43,24
+61,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,10,10,10,2548.22,2550.94,10
+62,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,54,53,48,2558.15,2593.73,53
+63,Dhruv Muchhal,analyst,,qa,False,14,14,14,2594.13,2599.43,15
+64,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,34,34,29,2602.05,2620.09,37
+65,Moderator,moderator,,qa,False,10,10,10,2629.62,2632.96,10
+66,Puneet,analyst,,qa,False,42,43,42,2637.64,2650.64,43
+67,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,253,252,238,2653.35,2742.25,267
+68,Puneet,analyst,,qa,False,23,23,22,2747.01,2759.67,22
+69,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,220,219,211,2761.29,2835.33,225
+70,Puneet,analyst,,qa,False,32,32,32,2835.33,2849.0,37
+71,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,1,1,1,,,0
+72,Puneet,analyst,,qa,False,2,2,1,,,0
+73,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,18,19,13,2852.42,2860.2,14
+74,Puneet,analyst,,qa,False,16,16,15,2861.92,2867.32,16
+75,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,1,1,1,,,0
+76,Puneet,analyst,,qa,False,11,11,8,2869.59,2874.74,10
+77,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,20,21,16,2875.22,2881.14,18
+78,Puneet,analyst,,qa,False,44,44,41,2882.5,2897.38,42
+79,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,55,55,48,2898.0,2919.06,58
+80,Puneet,analyst,,qa,False,10,10,9,2919.9,2923.12,11
+81,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,1,1,1,,,0
+82,Puneet,analyst,,qa,False,14,14,13,2924.6,2928.04,14
+83,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,325,326,253,2928.42,3051.13,290
+84,Puneet,analyst,,qa,False,9,9,5,3056.02,3057.86,5
+85,Moderator,moderator,,qa,False,26,26,24,3061.4,3083.54,70
+86,Vishal Biraia,analyst,,qa,False,35,35,34,3088.36,3097.84,35
+87,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,45,45,32,3100.1,3113.18,35
+88,Vishal Biraia,analyst,,qa,False,36,36,28,3114.59,3122.69,28
+89,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,150,150,130,3124.11,3187.04,171
+90,Vishal Biraia,analyst,,qa,False,58,58,27,3200.03,3207.53,28
+91,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,64,64,63,3207.53,3239.52,80
+92,Vishal Biraia,analyst,,qa,False,10,9,0,,,0
+93,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,121,121,111,3243.3,3286.21,120
+94,Moderator,moderator,,qa,False,12,12,11,3292.97,3305.02,11
+95,Swetha Rakhecha,analyst,,qa,False,13,13,12,3311.32,3315.34,13
+96,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,11,11,7,3316.76,3322.51,12
+97,Swetha Rakhecha,analyst,,qa,False,81,80,67,3324.9,3355.35,75
+98,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,178,178,171,3356.65,3427.89,173
+99,Swetha Rakhecha,analyst,,qa,False,90,90,83,3432.15,3470.53,92
+100,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,325,326,301,3472.24,3603.02,344
+101,Swetha Rakhecha,analyst,,qa,False,8,8,0,,,0
+102,Moderator,moderator,,qa,False,41,41,41,3615.64,3627.71,41
+103,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,49,49,45,3628.86,3648.13,48
+104,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,19,19,17,3648.41,3655.37,19
+105,Ashish Khanna,management,Chief Executive Officer – Adani Green Energy Limited,qa,True,5,5,5,3655.41,3656.61,5
+106,Moderator,moderator,,qa,False,30,30,29,3659.36,3668.59,30

@@ -1,0 +1,116 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,96,97,96,0.56,39.0,97
+1,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",prepared,True,205,207,191,40.48,135.91,212
+2,Aman Mehta,management,MANAGING DIRECTOR,prepared,True,875,887,861,136.9,469.44,893
+3,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",prepared,False,220,226,155,493.94,554.47,164
+4,Moderator,moderator,,qa,False,23,25,24,557.73,590.17,79
+5,Kunal Dhamesha,analyst,,qa,False,85,86,85,591.04,626.65,86
+6,Aman Mehta,management,MANAGING DIRECTOR,qa,True,123,123,118,629.34,671.96,121
+7,Kunal Dhamesha,analyst,,qa,False,35,36,32,674.59,687.82,34
+8,Aman Mehta,management,MANAGING DIRECTOR,qa,True,86,86,86,690.76,713.23,86
+9,Kunal Dhamesha,analyst,,qa,False,60,60,59,714.94,736.1,60
+10,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,44,45,41,737.33,755.89,44
+11,Kunal Dhamesha,analyst,,qa,False,20,20,19,756.98,765.88,21
+12,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,53,53,52,767.09,786.93,52
+13,Kunal Dhamesha,analyst,,qa,False,14,14,13,787.6,792.2,15
+14,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,58,58,51,793.74,811.2,53
+15,Kunal Dhamesha,analyst,,qa,False,7,7,7,812.68,814.62,7
+16,Moderator,moderator,,qa,False,16,16,16,817.27,825.33,16
+17,Neha Manpuria,analyst,,qa,False,92,92,86,826.38,853.01,89
+18,Aman Mehta,management,MANAGING DIRECTOR,qa,True,118,119,112,855.69,897.05,113
+19,Neha Manpuria,analyst,,qa,False,23,23,23,897.8,904.64,23
+20,Aman Mehta,management,MANAGING DIRECTOR,qa,True,57,57,57,905.93,923.38,57
+21,Neha Manpuria,analyst,,qa,False,73,74,71,924.58,947.28,75
+22,Aman Mehta,management,MANAGING DIRECTOR,qa,True,93,94,93,948.63,978.52,93
+23,Neha Manpuria,analyst,,qa,False,92,93,89,980.28,1012.93,93
+24,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,53,54,54,1014.3,1035.24,54
+25,Neha Manpuria,analyst,,qa,False,30,30,30,1036.7,1043.84,30
+26,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,34,34,34,1046.06,1055.2,34
+27,Neha Manpuria,analyst,,qa,False,10,10,9,1056.07,1058.23,9
+28,Moderator,moderator,,qa,False,14,14,13,1060.45,1067.01,15
+29,Damayanti Kerai,analyst,,qa,False,78,78,76,1068.47,1097.61,77
+30,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,134,135,130,1099.24,1145.0,132
+31,Aman Mehta,management,MANAGING DIRECTOR,qa,True,53,53,53,1146.2,1165.66,53
+32,Damayanti Kerai,analyst,,qa,False,86,86,82,1167.78,1205.38,82
+33,Aman Mehta,management,MANAGING DIRECTOR,qa,True,201,205,199,1208.79,1284.35,207
+34,Damayanti Kerai,analyst,,qa,False,27,27,25,1285.79,1295.41,26
+35,Aman Mehta,management,MANAGING DIRECTOR,qa,True,23,22,21,1296.36,1307.72,22
+36,Damayanti Kerai,analyst,,qa,False,64,64,63,1309.21,1338.14,64
+37,Aman Mehta,management,MANAGING DIRECTOR,qa,True,116,116,108,1339.55,1392.1,121
+38,Damayanti Kerai,analyst,,qa,False,43,43,40,1393.17,1411.03,42
+39,Aman Mehta,management,MANAGING DIRECTOR,qa,True,38,41,41,1413.01,1425.49,41
+40,Damayanti Kerai,analyst,,qa,False,9,9,6,1427.38,1429.0,6
+41,Moderator,moderator,,qa,False,15,15,14,1432.36,1440.31,16
+42,Abdul Puranwala,analyst,,qa,False,77,77,75,1443.18,1472.51,83
+43,Aman Mehta,management,MANAGING DIRECTOR,qa,True,84,84,82,1474.93,1502.31,83
+44,Abdul Puranwala,analyst,,qa,False,23,23,23,1504.56,1512.4,24
+45,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,3,3,3,1515.67,1516.89,3
+46,Abdul Puranwala,analyst,,qa,False,18,18,18,1518.8,1525.8,18
+47,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,23,23,20,1527.39,1533.85,20
+48,Abdul Puranwala,analyst,,qa,False,9,9,8,1535.54,1537.28,8
+49,Aman Mehta,management,MANAGING DIRECTOR,qa,True,46,46,40,1539.04,1553.56,44
+50,Abdul Puranwala,analyst,,qa,False,35,35,31,1555.42,1565.96,35
+51,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,54,54,54,1566.91,1586.01,54
+52,Abdul Puranwala,analyst,,qa,False,6,6,5,1587.27,1589.13,5
+53,Moderator,moderator,,qa,False,15,15,14,1593.11,1599.17,15
+54,Shyam Srinivasan,analyst,,qa,False,95,95,90,1600.39,1626.58,93
+55,Aman Mehta,management,MANAGING DIRECTOR,qa,True,109,109,102,1630.22,1665.57,108
+56,Shyam Srinivasan,analyst,,qa,False,76,76,72,1668.58,1694.73,74
+57,Aman Mehta,management,MANAGING DIRECTOR,qa,True,71,71,68,1696.58,1726.79,69
+58,Shyam Srinivasan,analyst,,qa,False,98,99,94,1730.26,1761.7,101
+59,Aman Mehta,management,MANAGING DIRECTOR,qa,True,116,116,110,1762.91,1806.59,112
+60,Shyam Srinivasan,analyst,,qa,False,9,9,8,1808.09,1809.63,8
+61,Moderator,moderator,,qa,False,16,16,16,1813.07,1823.07,16
+62,Pankaj Tibrewal,analyst,,qa,False,88,88,84,1825.86,1865.53,90
+63,Moderator,moderator,,qa,False,23,24,23,1865.53,1871.23,24
+64,Pankaj Tibrewal,analyst,,qa,False,12,12,9,1871.83,1875.63,9
+65,Moderator,moderator,,qa,False,6,6,4,1875.75,1876.39,4
+66,Pankaj Tibrewal,analyst,,qa,False,86,86,85,1879.26,1911.08,89
+67,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,390,391,375,1913.58,2047.47,395
+68,Pankaj Tibrewal,analyst,,qa,False,7,7,7,2047.93,2051.86,7
+69,Aman Mehta,management,MANAGING DIRECTOR,qa,True,132,132,121,2053.55,2101.49,131
+70,Pankaj Tibrewal,analyst,,qa,False,17,17,17,2102.92,2108.32,17
+71,Aman Mehta,management,MANAGING DIRECTOR,qa,True,68,69,66,2110.26,2133.23,66
+72,Pankaj Tibrewal,analyst,,qa,False,31,31,31,2135.29,2143.17,31
+73,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,2,2,2,,,0
+74,Moderator,moderator,,qa,False,14,14,14,2147.24,2152.89,14
+75,Vivek Agarwal,analyst,,qa,False,86,86,60,2155.85,2177.83,61
+76,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,110,110,105,2186.29,2235.07,111
+77,Vivek Agarwal,analyst,,qa,False,16,15,14,2236.2,2241.24,14
+78,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,41,41,39,2242.32,2261.7,41
+79,Vivek Agarwal,analyst,,qa,False,60,60,49,2262.88,2284.78,54
+80,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,60,60,57,2286.59,2308.23,62
+81,Vivek Agarwal,analyst,,qa,False,25,25,19,2310.73,2317.43,25
+82,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,40,40,35,2318.87,2331.8,42
+83,Vivek Agarwal,analyst,,qa,False,39,39,36,2334.22,2347.76,36
+84,Aman Mehta,management,MANAGING DIRECTOR,qa,True,32,32,31,2349.49,2358.77,31
+85,Vivek Agarwal,analyst,,qa,False,7,7,7,2360.32,2361.86,7
+86,Moderator,moderator,,qa,False,15,15,14,2365.35,2371.52,15
+87,Rahul Jeewani,analyst,,qa,False,95,95,89,2374.76,2413.31,95
+88,Aman Mehta,management,MANAGING DIRECTOR,qa,True,119,119,112,2415.15,2451.79,119
+89,Rahul Jeewani,analyst,,qa,False,55,55,53,2453.29,2474.47,55
+90,Aman Mehta,management,MANAGING DIRECTOR,qa,True,117,117,113,2475.04,2516.77,114
+91,Rahul Jeewani,analyst,,qa,False,22,22,20,2518.23,2525.31,22
+92,Aman Mehta,management,MANAGING DIRECTOR,qa,True,3,3,3,2526.21,2527.15,3
+93,Rahul Jeewani,analyst,,qa,False,21,21,20,2528.11,2534.67,21
+94,Aman Mehta,management,MANAGING DIRECTOR,qa,True,34,34,33,2536.94,2550.75,34
+95,Rahul Jeewani,analyst,,qa,False,35,35,35,2552.27,2567.59,40
+96,Aman Mehta,management,MANAGING DIRECTOR,qa,True,67,67,66,2568.58,2595.58,68
+97,Rahul Jeewani,analyst,,qa,False,16,16,16,2596.77,2600.85,16
+98,Aman Mehta,management,MANAGING DIRECTOR,qa,True,20,20,20,2602.86,2610.3,20
+99,Rahul Jeewani,analyst,,qa,False,79,79,75,2612.06,2640.85,79
+100,Sudhir Menon,management,"EXECUTIVE DIRECTOR, FINANCE AND CHIEF FINANCIAL OFFICER",qa,True,46,46,45,2644.23,2664.05,45
+101,Rahul Jeewani,analyst,,qa,False,11,11,7,2665.89,2668.35,8
+102,Moderator,moderator,,qa,False,17,17,16,2676.71,2691.81,37
+103,Tushar Manudhane,analyst,,qa,False,52,54,48,2692.88,2714.92,49
+104,Aman Mehta,management,MANAGING DIRECTOR,qa,True,59,59,58,2718.46,2736.76,60
+105,Tushar Manudhane,analyst,,qa,False,56,56,53,2736.76,2760.16,58
+106,Aman Mehta,management,MANAGING DIRECTOR,qa,True,50,50,49,2761.64,2778.96,51
+107,Tushar Manudhane,analyst,,qa,False,72,72,66,2782.29,2804.21,68
+108,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,43,43,42,2805.82,2821.22,44
+109,Tushar Manudhane,analyst,,qa,False,24,24,23,2824.04,2829.44,23
+110,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,21,21,20,2831.42,2838.22,20
+111,Tushar Manudhane,analyst,,qa,False,10,10,4,2842.74,2848.04,4
+112,Moderator,moderator,,qa,False,27,27,25,2848.04,2855.7,25
+113,Sanjay Gupta,management,"EXECUTIVE DIRECTOR, INTERNATIONAL BUSINESS",qa,False,25,25,22,2857.48,2866.1,24
+114,Moderator,moderator,,qa,False,28,28,28,2868.97,2880.53,28

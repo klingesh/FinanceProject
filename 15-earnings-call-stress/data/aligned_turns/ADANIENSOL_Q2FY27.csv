@@ -1,0 +1,121 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,137,138,129,0.0,55.94,135
+1,Prashant Soni,management,HEAD FINANCE,prepared,False,137,139,134,57.34,105.85,139
+2,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,prepared,True,735,743,690,107.51,557.41,751
+3,Moderator,moderator,,qa,False,14,14,13,558.62,589.03,79
+4,Manish Somaiya,analyst,,qa,False,30,30,28,594.29,609.48,31
+5,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,104,104,96,616.27,667.4,110
+6,Manish Somaiya,analyst,,qa,False,73,73,67,670.02,705.79,80
+7,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,211,211,198,708.85,815.09,214
+8,Manish Somaiya,analyst,,qa,False,57,57,53,818.7,842.16,57
+9,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,119,119,107,843.02,910.88,123
+10,Moderator,moderator,,qa,False,12,12,11,915.54,926.64,19
+11,Rohan Mehta,analyst,,qa,False,57,57,54,931.45,957.17,59
+12,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,145,150,143,961.57,1035.68,149
+13,Rohan Mehta,analyst,,qa,False,11,12,12,1041.95,1046.78,12
+14,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,80,80,73,1049.48,1095.59,78
+15,Moderator,moderator,,qa,False,12,12,11,1105.42,1110.62,12
+16,Mahesh Patil,analyst,,qa,False,37,37,34,1114.35,1128.05,39
+17,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,9,9,6,1129.81,1133.03,9
+18,Mahesh Patil,analyst,,qa,False,68,68,60,1139.42,1171.63,70
+19,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,188,191,181,1193.9,1297.1,205
+20,Mahesh Patil,analyst,,qa,False,45,47,44,1299.48,1314.88,50
+21,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,131,132,108,1319.8,1393.66,125
+22,Mahesh Patil,analyst,,qa,False,47,47,44,1399.54,1417.85,47
+23,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,27,26,7,1418.33,1425.57,10
+24,Mahesh Patil,analyst,,qa,False,31,32,28,1430.96,1441.98,30
+25,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,64,65,58,1443.65,1478.89,67
+26,Moderator,moderator,,qa,False,11,11,11,1489.98,1494.52,11
+27,Nikhil Nigania,analyst,,qa,False,53,53,52,1497.47,1513.73,56
+28,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,44,44,41,1515.55,1535.52,43
+29,Nikhil Nigania,analyst,,qa,False,37,38,33,1537.4,1550.17,39
+30,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,99,100,95,1550.66,1593.8,100
+31,Nikhil Nigania,analyst,,qa,False,36,37,34,1596.59,1607.73,36
+32,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,72,74,74,1608.62,1637.16,74
+33,Nikhil Nigania,analyst,,qa,False,27,27,26,1639.86,1648.84,27
+34,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,60,60,56,1650.09,1677.43,65
+35,Nikhil Nigania,analyst,,qa,False,7,7,4,1678.58,1681.8,5
+36,Moderator,moderator,,qa,False,11,11,9,1689.25,1692.99,10
+37,Shirom Kapur,analyst,,qa,False,50,52,50,1697.91,1713.53,53
+38,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,31,31,28,1717.44,1733.6,34
+39,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,92,93,83,1737.97,1791.61,95
+40,Shirom Kapur,analyst,,qa,False,58,58,51,1794.52,1813.82,57
+41,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,0,,,0
+42,Shirom Kapur,analyst,,qa,False,57,57,47,1815.76,1838.58,57
+43,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,207,207,194,1840.3,1935.17,211
+44,Shirom Kapur,analyst,,qa,False,45,45,37,1938.85,1952.95,44
+45,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,34,34,32,1960.13,1982.37,33
+46,Moderator,moderator,,qa,False,12,12,11,1993.29,1997.71,11
+47,Vishal Periwal,analyst,,qa,False,73,74,72,2001.13,2030.19,81
+48,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,130,129,119,2031.52,2085.92,122
+49,Vishal Periwal,analyst,,qa,False,79,79,71,2087.06,2119.26,89
+50,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,126,128,127,2119.94,2174.0,129
+51,Vishal Periwal,analyst,,qa,False,74,73,69,2176.78,2209.12,82
+52,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,67,67,61,2213.0,2243.11,64
+53,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,21,21,20,2244.87,2253.47,20
+54,Moderator,moderator,,qa,False,12,12,12,2266.14,2270.78,12
+55,Vivek Rajamani,analyst,,qa,False,6,6,5,2281.38,2282.52,5
+56,Moderator,moderator,,qa,False,18,18,14,2284.62,2322.54,53
+57,Vivek Rajamani,analyst,,qa,False,102,103,93,2322.54,2359.4,104
+58,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,159,159,152,2362.79,2425.18,159
+59,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,115,118,113,2426.03,2486.89,117
+60,Vivek Rajamani,analyst,,qa,False,8,8,0,,,0
+61,Moderator,moderator,,qa,False,18,18,12,2507.08,2518.14,28
+62,Apoorva Bahadur,analyst,,qa,False,36,36,34,2521.23,2532.89,34
+63,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,84,84,82,2534.57,2564.5,83
+64,Apoorva Bahadur,analyst,,qa,False,18,18,16,2567.56,2574.12,19
+65,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,214,217,203,2575.7,2647.59,214
+66,Moderator,moderator,,qa,False,11,11,7,2656.69,2658.73,7
+67,Vin C.,analyst,,qa,False,45,46,39,2664.63,2680.99,39
+68,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,11,11,11,2683.69,2687.37,11
+69,Vin C.,analyst,,qa,False,49,49,47,2689.25,2702.34,48
+70,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,304,305,298,2703.93,2824.27,303
+71,Vin C.,analyst,,qa,False,61,61,0,,,0
+72,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,61,61,60,2834.65,2876.72,61
+73,Vin C.,analyst,,qa,False,29,29,22,2878.18,2886.96,25
+74,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,134,134,125,2888.51,2959.82,137
+75,Moderator,moderator,,qa,False,11,11,8,2969.88,2972.8,8
+76,Shirom Kapur,analyst,,qa,False,54,53,50,2978.86,2995.88,55
+77,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,114,114,100,2996.02,3038.66,111
+78,Shirom Kapur,analyst,,qa,False,74,74,71,3040.27,3067.34,75
+79,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,23,23,23,3069.0,3082.12,23
+80,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,141,142,133,3084.76,3145.93,142
+81,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,106,106,104,3147.66,3197.21,107
+82,Shirom Kapur,analyst,,qa,False,54,54,50,3199.64,3221.58,60
+83,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,38,38,36,3222.59,3244.79,40
+84,Moderator,moderator,,qa,False,12,12,11,3255.69,3261.23,12
+85,Vishal Biraia,analyst,,qa,False,17,17,15,3276.65,3282.37,16
+86,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,48,48,40,3285.58,3308.03,48
+87,Vishal Biraia,analyst,,qa,False,8,8,8,3310.92,3313.26,8
+88,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,45,45,36,3316.01,3335.47,47
+89,Vishal Biraia,analyst,,qa,False,10,10,9,3336.9,3339.34,11
+90,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,6,6,5,3341.94,3344.77,5
+91,Vishal Biraia,analyst,,qa,False,2,2,1,,,0
+92,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,42,42,32,3353.17,3385.99,38
+93,Vishal Biraia,analyst,,qa,False,21,21,19,3389.12,3397.4,21
+94,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,20,20,19,3402.13,3420.14,22
+95,Vishal Biraia,analyst,,qa,False,33,33,33,3421.04,3433.41,34
+96,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,28,28,26,3434.09,3449.56,29
+97,Moderator,moderator,,qa,False,11,11,11,3464.47,3467.93,11
+98,Anuj Upadhyay,analyst,,qa,False,33,33,29,3471.84,3485.41,40
+99,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,28,29,26,3487.3,3496.24,26
+100,Anuj Upadhyay,analyst,,qa,False,60,60,49,3498.97,3518.09,56
+101,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,12,11,5,3523.28,3527.36,6
+102,Anuj Upadhyay,analyst,,qa,False,109,110,91,3533.81,3570.42,104
+103,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,105,103,97,3571.21,3628.27,114
+104,Anuj Upadhyay,analyst,,qa,False,199,199,172,3633.23,3689.29,195
+105,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,41,41,40,3692.54,3713.02,41
+106,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,20,20,18,3715.52,3728.7,20
+107,Moderator,moderator,,qa,False,10,10,9,3740.76,3743.7,9
+108,Ishan,analyst,,qa,False,40,42,39,3750.57,3762.51,40
+109,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,57,56,52,3763.91,3788.69,54
+110,Ishan,analyst,,qa,False,21,21,14,3792.4,3797.82,14
+111,Raj Kumar Jain,management,"BUSINESS HEAD, ENERGY SOLUTIONS PLATFORM",qa,False,9,9,8,3800.34,3802.1,8
+112,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,74,74,72,3802.59,3837.31,74
+113,Ishan,analyst,,qa,False,61,63,52,3840.4,3863.12,59
+114,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,92,93,91,3864.13,3898.58,95
+115,Ishan,analyst,,qa,False,19,19,19,3901.36,3907.34,19
+116,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,49,49,46,3907.93,3931.12,51
+117,Moderator,moderator,,qa,False,32,34,33,3934.59,3952.24,39
+118,Ashok Jagetiya,management,CHIEF FINANCIAL,qa,True,31,33,32,3954.85,3965.81,35
+119,Moderator,moderator,,qa,False,23,23,21,3968.04,3974.76,21

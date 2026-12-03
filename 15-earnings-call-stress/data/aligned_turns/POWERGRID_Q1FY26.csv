@@ -1,0 +1,17 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Reference,management,,prepared,False,2620,2579,2232,17.3,1715.2,2492
+1,Moderator,moderator,,qa,False,50,49,47,1725.19,1745.78,51
+2,Analyst,analyst,,qa,False,332,327,308,1746.48,1896.94,323
+3,Analyst,analyst,,qa,False,19,17,17,1898.4,1901.72,17
+4,Analyst,analyst,,qa,False,434,429,413,1907.9,2114.03,429
+5,Analyst,analyst,,qa,False,51,46,37,2115.18,2126.72,40
+6,Analyst,analyst,,qa,False,127,122,110,2128.98,2172.84,115
+7,Analyst,analyst,,qa,False,430,426,399,2174.08,2358.31,427
+8,Analyst,analyst,,qa,False,162,157,143,2358.45,2422.61,152
+9,Moderator,moderator,,qa,False,4,2,2,,,0
+10,Analyst,analyst,,qa,False,46,41,32,2426.84,2445.38,34
+11,Analyst,analyst,,qa,False,201,202,184,2445.44,2532.02,202
+12,Analyst,analyst,,qa,False,118,116,92,2532.91,2580.15,116
+13,Analyst,analyst,,qa,False,285,279,263,2581.58,2702.67,279
+14,Analyst,analyst,,qa,False,9,7,7,2703.61,2705.11,7
+15,Moderator,moderator,,qa,False,2997,2822,2312,2705.85,3808.03,2505
