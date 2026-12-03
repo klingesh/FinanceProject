@@ -1,0 +1,9 @@
+check,passed,observed
+unique event identifiers,True,6294.0
+minimum trading history,True,122.0
+clusters have at least three insiders,True,823.0
+single events have one insider,True,4584.0
+available single returns,True,4584.0
+single 63-day independent sum,True,-0.04650003728918817
+available cluster returns,True,823.0
+cluster 63-day independent sum,True,-0.12229963857776849
