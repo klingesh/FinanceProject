@@ -1,0 +1,116 @@
+item_code,item_name,ri_cpiu
+SA0,All items,100.0
+SAF1,Food,13.698
+SAF11,Food at home,8.325
+SAF111,Cereals and bakery products,1.035
+SAF112,"Meats, poultry, fish, and eggs",1.995
+SAF1121,"Meats, poultry, and fish",1.862
+SAF11211,Meats,1.186
+SAF113,Fruits and vegetables,1.269
+SAF1131,Fresh fruits and vegetables,1.008
+SAF114,Nonalcoholic beverages and beverage materials,0.995
+SAF115,Other food at home,2.273
+SEFA,Cereals and cereal products,0.315
+SEFA01,Flour and prepared flour mixes,0.038
+SEFA02,Breakfast cereal,0.136
+SEFA03,"Rice, pasta, cornmeal",0.141
+SEFB,Bakery products,0.721
+SEFB01,Bread,0.175
+SEFB02,"Fresh biscuits, rolls, muffins",0.12
+SEFB03,"Cakes, cupcakes, and cookies",0.21
+SEFB04,Other bakery products,0.217
+SEFC,Beef and veal,0.638
+SEFC01,Uncooked ground beef,0.236
+SEFC02,Uncooked beef roasts,0.087
+SEFC03,Uncooked beef steaks,0.24
+SEFC04,Uncooked other beef and veal,0.076
+SEFD,Pork,0.34
+SEFD01,"Bacon, breakfast sausage, and related products",0.131
+SEFD02,Ham,0.066
+SEFD03,Pork chops,0.046
+SEFD04,"Other pork including roasts, steaks, and ribs",0.097
+SEFE,Other meats,0.207
+SEFF,Poultry,0.363
+SEFF01,Chicken,0.291
+SEFF02,Other uncooked poultry including turkey,0.072
+SEFG,Fish and seafood,0.314
+SEFG01,Fresh fish and seafood,0.165
+SEFG02,Processed fish and seafood,0.149
+SEFH,Eggs,0.133
+SEFJ,Dairy and related products,0.758
+SEFJ01,Milk,0.19
+SEFJ02,Cheese and related products,0.261
+SEFJ03,Ice cream and related products,0.115
+SEFJ04,Other dairy and related products,0.192
+SEFK,Fresh fruits,0.532
+SEFK01,Apples,0.073
+SEFK02,Bananas,0.06
+SEFK03,Citrus fruits,0.077
+SEFK04,Other fresh fruits,0.322
+SEFL,Fresh vegetables,0.476
+SEFL01,Potatoes,0.063
+SEFL02,Lettuce,0.044
+SEFL03,Tomatoes,0.063
+SEFL04,Other fresh vegetables,0.305
+SEFM,Processed fruits and vegetables,0.262
+SEFM01,Canned fruits and vegetables,0.096
+SEFM02,Frozen fruits and vegetables,0.084
+SEFM03,Other processed fruits and vegetables including dried,0.082
+SEFN,Juices and nonalcoholic drinks,0.675
+SEFN01,Carbonated drinks,0.324
+SEFN02,Frozen noncarbonated juices and drinks,0.004
+SEFN03,Nonfrozen noncarbonated juices and drinks,0.346
+SEFP,Beverage materials including coffee and tea,0.32
+SEFP01,Coffee,0.221
+SEFP02,Other beverage materials including tea,0.099
+SEFR,Sugar and sweets,0.328
+SEFR01,Sugar and sugar substitutes,0.032
+SEFR02,Candy and chewing gum,0.241
+SEFR03,Other sweets,0.055
+SEFS,Fats and oils,0.231
+SEFS01,Butter and margarine,0.066
+SEFS02,Salad dressing,0.055
+SEFS03,Other fats and oils including peanut butter,0.11
+SEFT,Other foods,1.714
+SEFT01,Soups,0.085
+SEFT02,Frozen and freeze dried prepared foods,0.305
+SEFT03,Snacks,0.372
+SEFT04,"Spices, seasonings, condiments, sauces",0.317
+SEFT05,Baby food and formula,0.053
+SEFT06,Other miscellaneous foods,0.582
+SS01031,Rice,
+SS02011,White bread,
+SS02021,Bread other than white,
+SS02041,Fresh cakes and cupcakes,
+SS02042,Cookies,
+SS02063,"Fresh sweetrolls, coffeecakes, doughnuts",
+SS0206A,"Crackers, bread, and cracker products",
+SS0206B,"Frozen and refrigerated bakery products, pies, tarts, turnovers",
+SS04011,Bacon and related products,
+SS04012,Breakfast sausage and related products,
+SS04031,"Ham, excluding canned",
+SS05011,Frankfurters,
+SS05014,Lamb and organ meats,
+SS05015,Lamb and mutton,
+SS0501A,Lunchmeats,
+SS06011,Fresh whole chicken,
+SS06021,Fresh and frozen chicken parts,
+SS07011,Shelf stable fish and seafood,
+SS07021,Frozen fish and seafood,
+SS09011,Fresh whole milk,
+SS09021,Fresh milk other than whole,
+SS10011,Butter,
+SS11031,"Oranges, including tangerines",
+SS13031,Canned fruits,
+SS14011,Frozen vegetables,
+SS14021,Canned vegetables,
+SS14022,"Dried beans, peas, and lentils",
+SS16011,Margarine,
+SS16014,Peanut butter,
+SS17031,Roasted coffee,
+SS17032,Instant coffee,
+SS18041,Salt and other seasonings and spices,
+SS18042,"Olives, pickles, relishes",
+SS18043,Sauces and gravies,
+SS1804B,Other condiments,
+SS18064,Prepared salads,

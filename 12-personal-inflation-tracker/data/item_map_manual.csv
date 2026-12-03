@@ -1,0 +1,6 @@
+text_norm,cpi_code,ap_series,reason
+GV 2,SAF11,,"product not printed (Great Value item '2', maybe 2% milk): use the food-at-home index"
+STIR FRY,SAF11211,,"store-packed random-weight meat (price in the code), type of meat not printed: use the meats index"
+PS MULTIGRAIN,SAF11,,"store-brand multigrain product, type not printed: use the food-at-home index"
+JOES HALLOWEEN,SAF11,,"seasonal Trader Joe's item, product not printed: use the food-at-home index"
+GV MUSHROOM,SEFM01,,"0.88 Great Value item next to canned tomatoes: canned mushrooms, not fresh"

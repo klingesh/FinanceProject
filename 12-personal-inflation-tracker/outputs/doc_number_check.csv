@@ -1,0 +1,22 @@
+doc,number,context,in_outputs,allowlisted,matched
+README.md,2.69,timated annual inflation rate of **2.69%**. The US food-at-home ,True,False,True
+README.md,2.50,. The US food-at-home index rose **2.50%**. The gap calculated b,True,False,True
+README.md,0.18,p calculated before rounding was **0.18 percentage points**. Res,True,False,True
+README.md,-0.08,ceipts gives a gap interval from **-0.08 to +0.42 percentage poin,True,False,True
+README.md,+0.42,"ves a gap interval from **-0.08 to +0.42 percentage points**, so ",True,False,True
+README.md,214,"iewing the receipt text, we mapped 214 food lines representing ",True,False,True
+README.md,$563.36,mapped 214 food lines representing $563.36 to food categories. Each,True,False,True
+README.md,5.58,"hree years its estimated cost rose 5.58%, compared with 5.93% fo",True,False,True
+README.md,5.93,"ted cost rose 5.58%, compared with 5.93% for food at home.  ## W",True,False,True
+README.md,0.11,n. The item contributions sum to a 0.11 percentage point differe,True,False,True
+README.md,0.07,nce. The reconstruction itself was 0.07 points above the publish,True,False,True
+README.md,0.871,ategories yielded a correlation of 0.871 and a mean absolute erro,True,False,True
+README.md,0.45,0.871 and a mean absolute error of 0.45 percentage points agains,True,False,True
+README.md,0.963,ements improved the correlation to 0.963 in a subsequent diagnost,True,False,True
+README.md,69.2,ins the benchmark.  RapidOCR found 69.2% of readable item lines.,True,False,True
+README.md,95.7,"e item lines. Among matched lines, 95.7% had the exact amount. T",True,False,True
+explained_simply/README.md,0.75,its weight. Eggs account for about 0.75% of this basket after th,True,False,True
+explained_simply/README.md,15.68,ract one. Egg prices fell by about 15.68%.  Multiply that price c,True,False,True
+explained_simply/README.md,0.12,ed the basket's inflation by about 0.12 percentage points. Repea,True,False,True
+explained_simply/README.md,2.69,y and add the contributions to get 2.69%. Compare with the publi,True,False,True
+explained_simply/README.md,2.50,the published food-at-home rate of 2.50%. Use the underlying num,True,False,True

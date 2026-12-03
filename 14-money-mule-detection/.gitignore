@@ -1,0 +1,7 @@
+data/local/
+source_data/datasets/ibm_amlworld/*.csv
+source_data/datasets/ibm_amlworld/*.txt
+source_data/datasets/ibm_amlworld/*.zip
+__pycache__/
+.ipynb_checkpoints/
+WORK_NOTES.md
