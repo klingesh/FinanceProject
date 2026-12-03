@@ -1,0 +1,134 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,103,105,94,0.37,39.97,99
+1,Shweta Daptardar,host,,prepared,False,140,144,134,41.15,103.82,143
+2,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,prepared,True,455,465,418,105.44,363.13,492
+3,Moderator,moderator,,qa,False,23,25,15,365.51,386.19,41
+4,Raghav,analyst,,qa,False,64,64,58,393.09,417.19,63
+5,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,7,7,3,420.2,422.26,3
+6,Raghav,analyst,,qa,False,55,57,45,424.49,448.37,50
+7,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,13,13,11,448.97,451.45,12
+8,Raghav,analyst,,qa,False,14,14,14,453.95,459.66,14
+9,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,143,142,123,459.7,519.1,139
+10,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,44,44,39,521.28,539.22,39
+11,Raghav,analyst,,qa,False,15,15,14,541.28,545.28,14
+12,Moderator,moderator,,qa,False,36,36,36,546.25,561.61,36
+13,Raghav,analyst,,qa,False,8,8,5,564.47,566.49,5
+14,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,8,8,6,568.65,570.67,6
+15,Raghav,analyst,,qa,False,7,7,5,572.03,574.09,5
+16,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,85,84,76,576.13,606.37,89
+17,Raghav,analyst,,qa,False,55,53,13,615.37,626.08,24
+18,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,7,7,6,628.16,634.12,6
+19,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,10,10,5,634.2,637.58,7
+20,Raghav,analyst,,qa,False,43,45,29,637.74,655.93,32
+21,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,88,87,84,656.71,685.47,85
+22,Moderator,moderator,,qa,False,14,14,12,695.65,700.39,14
+23,Mona Khetan,analyst,,qa,False,10,10,5,704.86,706.8,5
+24,Moderator,moderator,,qa,False,14,14,12,710.82,719.56,13
+25,Mona Khetan,analyst,,qa,False,2,2,2,,,0
+26,Moderator,moderator,,qa,False,2,2,2,,,0
+27,Mona Khetan,analyst,,qa,False,39,39,37,727.75,742.47,37
+28,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,23,23,21,743.73,750.17,21
+29,Mona Khetan,analyst,,qa,False,44,44,41,750.73,770.95,48
+30,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,40,39,33,772.72,792.04,36
+31,Mona Khetan,analyst,,qa,False,1,1,0,,,0
+32,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,74,74,68,792.04,822.01,75
+33,Mona Khetan,analyst,,qa,False,104,105,89,824.37,872.5,94
+34,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,86,86,79,874.2,905.36,88
+35,Mona Khetan,analyst,,qa,False,26,27,25,908.08,919.74,26
+36,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,25,25,24,922.31,929.89,24
+37,Mona Khetan,analyst,,qa,False,24,25,18,931.15,937.77,20
+38,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,5,4,3,941.79,946.83,3
+39,Mona Khetan,analyst,,qa,False,17,17,6,949.76,952.84,8
+40,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,11,11,8,953.02,956.2,12
+41,Mona Khetan,analyst,,qa,False,25,24,23,957.55,964.41,24
+42,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,5,5,5,964.43,965.55,5
+43,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,6,6,6,965.77,967.37,6
+44,Moderator,moderator,,qa,False,13,13,12,977.73,993.13,40
+45,Shreepal Doshi,analyst,,qa,False,54,54,49,999.22,1020.73,54
+46,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,87,86,82,1022.3,1051.41,85
+47,Shreepal Doshi,analyst,,qa,False,68,67,62,1053.33,1078.47,66
+48,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,88,85,17,1105.62,1110.36,17
+49,Shreepal Doshi,analyst,,qa,False,57,58,53,1111.95,1130.57,59
+50,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,105,103,92,1131.53,1162.63,99
+51,Moderator,moderator,,qa,False,13,13,12,1168.95,1181.43,13
+52,Kushagra Goel,analyst,,qa,False,42,42,42,1191.99,1206.61,42
+53,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,99,99,27,1232.49,1242.62,30
+54,Kushagra Goel,analyst,,qa,False,10,10,7,1245.54,1250.57,7
+55,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,33,33,33,1252.52,1263.3,33
+56,Moderator,moderator,,qa,False,14,14,13,1271.72,1276.12,13
+57,Mayank,analyst,,qa,False,87,85,67,1286.13,1316.83,87
+58,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,21,20,17,1317.87,1324.47,21
+59,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,131,130,125,1324.95,1373.57,138
+60,Moderator,moderator,,qa,False,14,14,14,1378.78,1389.76,14
+61,Kushan Parikh,analyst,,qa,False,135,138,126,1395.26,1449.77,132
+62,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,97,95,87,1451.82,1490.9,101
+63,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,100,97,80,1492.61,1531.19,87
+64,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,27,28,24,1531.49,1542.72,29
+65,Kushan Parikh,analyst,,qa,False,12,12,12,1546.72,1551.12,12
+66,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,8,8,3,1551.88,1554.02,7
+67,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,5,5,4,1554.08,1556.16,5
+68,Moderator,moderator,,qa,False,12,12,12,1565.16,1569.26,12
+69,Harshit,analyst,,qa,False,112,116,111,1574.84,1616.28,115
+70,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,56,58,56,1616.44,1642.23,72
+71,Harshit,analyst,,qa,False,34,34,28,1643.32,1656.08,31
+72,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,5,5,1,,,0
+73,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,36,38,31,1657.68,1670.28,35
+74,Harshit,analyst,,qa,False,13,13,8,1672.44,1679.67,19
+75,Moderator,moderator,,qa,False,12,12,11,1685.82,1703.99,46
+76,Abhijit,analyst,,qa,False,96,98,90,1707.19,1742.36,95
+77,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,45,45,38,1743.65,1765.64,46
+78,Abhijit,analyst,,qa,False,87,87,74,1768.95,1801.83,80
+79,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,134,133,123,1802.47,1843.55,132
+80,Abhijit,analyst,,qa,False,152,154,134,1846.82,1902.26,161
+81,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,90,90,79,1905.08,1937.58,88
+82,Abhijit,analyst,,qa,False,4,4,3,1939.6,1940.64,3
+83,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,127,127,103,1943.48,1986.82,113
+84,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,50,50,47,1987.66,2001.22,50
+85,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,5,5,3,2001.22,2001.92,4
+86,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,50,50,49,2006.92,2022.64,49
+87,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,46,45,45,2023.16,2035.0,45
+88,Abhijit,analyst,,qa,False,11,11,11,2037.12,2040.24,11
+89,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,7,7,5,2041.62,2044.87,6
+90,Abhijit,analyst,,qa,False,46,47,40,2046.37,2059.79,47
+91,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,4,4,4,2060.37,2061.53,4
+92,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,4,4,4,2061.59,2062.27,4
+93,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,15,15,14,2064.61,2070.91,22
+94,Abhijit,analyst,,qa,False,8,8,8,2073.09,2074.85,8
+95,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,10,10,7,2076.56,2079.56,7
+96,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,7,7,6,2080.46,2083.26,8
+97,Moderator,moderator,,qa,False,14,14,13,2095.16,2099.24,14
+98,Rajiv Mehta,analyst,,qa,False,66,67,59,2102.84,2124.73,70
+99,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,53,53,46,2126.44,2145.74,54
+100,Rajiv Mehta,analyst,,qa,False,56,56,54,2147.69,2163.63,56
+101,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,76,75,73,2163.88,2191.16,75
+102,Rajiv Mehta,analyst,,qa,False,98,98,93,2192.75,2221.05,101
+103,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,49,49,48,2221.61,2234.99,48
+104,Rajiv Mehta,analyst,,qa,False,23,23,20,2237.65,2243.93,23
+105,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,47,46,13,2245.84,2267.41,15
+106,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,15,15,7,2268.09,2269.79,9
+107,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,2,2,0,,,0
+108,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,1,1,0,,,0
+109,Moderator,moderator,,qa,False,16,16,16,2283.51,2290.19,16
+110,Rushabh Doshi,analyst,,qa,False,76,76,75,2296.22,2323.77,77
+111,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,22,22,20,2324.75,2334.12,23
+112,Rushabh Doshi,analyst,,qa,False,39,40,39,2336.96,2351.3,39
+113,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,6,6,5,2355.14,2356.56,6
+114,Rushabh Doshi,analyst,,qa,False,33,34,29,2357.92,2371.14,31
+115,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,28,28,26,2372.3,2383.74,30
+116,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,8,8,5,2383.98,2385.88,7
+117,Moderator,moderator,,qa,False,13,13,13,2396.46,2401.44,13
+118,Abhijit,analyst,,qa,False,95,96,88,2403.91,2440.73,97
+119,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,27,25,22,2441.33,2455.07,29
+120,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,25,25,20,2456.57,2471.16,33
+121,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,9,10,8,2473.87,2479.85,11
+122,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,1,1,1,,,0
+123,Moderator,moderator,,qa,False,13,13,13,2489.77,2493.77,13
+124,Shreepal Doshi,analyst,,qa,False,76,75,70,2496.7,2525.55,77
+125,Oommen Mammen,management,CHIEF FINANCIAL OFFICER – MUTHOOT FINANCE LIMITED,qa,True,16,16,13,2526.85,2530.65,18
+126,Shreepal Doshi,analyst,,qa,False,6,6,5,2533.34,2535.04,6
+127,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,30,30,24,2536.14,2544.76,27
+128,Shreepal Doshi,analyst,,qa,False,9,8,6,2546.42,2549.54,8
+129,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,22,22,15,2551.17,2556.61,18
+130,Moderator,moderator,,qa,False,28,28,27,2566.77,2574.61,28
+131,George Muthoot,management,MANAGING DIRECTOR – MUTHOOT FINANCE,qa,True,110,110,105,2577.03,2629.63,108
+132,Moderator,moderator,,qa,False,24,24,0,,,0

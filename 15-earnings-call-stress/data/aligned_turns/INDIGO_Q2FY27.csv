@@ -1,0 +1,83 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Operator,moderator,,prepared,False,80,83,77,0.85,44.49,104
+1,Richa Chhabra,management,HEAD OF INVESTOR RELATIONS,prepared,False,134,136,134,49.72,103.31,135
+2,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,prepared,True,599,599,593,105.4,364.79,609
+3,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,prepared,True,857,876,745,368.18,751.09,787
+4,Richa Chhabra,management,HEAD OF INVESTOR RELATIONS,prepared,False,41,43,33,756.36,769.22,37
+5,Moderator,moderator,,qa,False,23,25,22,770.62,796.78,65
+6,Binay Singh,analyst,,qa,False,113,115,110,801.2,842.68,117
+7,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,59,59,55,845.39,873.03,56
+8,Binay Singh,analyst,,qa,False,17,20,1,,,0
+9,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,4,6,0,,,0
+10,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,55,56,41,886.44,907.89,43
+11,Binay Singh,analyst,,qa,False,27,27,26,915.21,923.83,27
+12,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,91,91,83,926.6,964.42,92
+13,Moderator,moderator,,qa,False,11,11,8,972.09,975.11,8
+14,Arvind Sharma,analyst,,qa,False,101,108,98,982.92,1025.66,104
+15,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,112,112,90,1030.18,1082.72,103
+16,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,96,98,94,1085.48,1127.63,97
+17,Arvind Sharma,analyst,,qa,False,26,28,16,1131.72,1141.5,23
+18,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,67,67,64,1141.68,1168.1,72
+19,Arvind Sharma,analyst,,qa,False,14,16,15,1169.24,1174.17,15
+20,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,36,36,31,1180.78,1205.67,56
+21,Arvind Sharma,analyst,,qa,False,24,24,21,1208.77,1218.68,22
+22,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,27,27,23,1222.01,1232.09,23
+23,Moderator,moderator,,qa,False,10,10,4,1241.7,1243.02,4
+24,Krupashankar,analyst,,qa,False,39,43,42,1250.96,1269.91,44
+25,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,219,228,226,1271.92,1362.66,227
+26,Krupashankar,analyst,,qa,False,46,46,40,1362.98,1389.75,44
+27,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,99,99,98,1391.25,1434.63,101
+28,Moderator,moderator,,qa,False,12,12,8,1442.58,1446.12,10
+29,Sabri Hazarika,analyst,,qa,False,41,40,40,1449.03,1466.37,40
+30,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,167,168,163,1468.49,1539.16,167
+31,Sabri Hazarika,analyst,,qa,False,14,14,14,1541.79,1549.23,14
+32,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,82,82,4,1603.11,1607.53,13
+33,Moderator,moderator,,qa,False,12,12,0,,,0
+34,Prateek Kumar,analyst,,qa,False,73,76,58,1620.64,1647.7,62
+35,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,68,68,53,1651.52,1680.42,54
+36,Prateek Kumar,analyst,,qa,False,49,52,46,1684.94,1706.38,48
+37,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,1,1,0,,,0
+38,Prateek Kumar,analyst,,qa,False,2,2,2,,,0
+39,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,13,13,0,,,0
+40,Prateek Kumar,analyst,,qa,False,62,60,44,1713.08,1755.22,45
+41,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,45,46,44,1757.98,1777.63,45
+42,Prateek Kumar,analyst,,qa,False,10,10,0,,,0
+43,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,43,43,38,1785.4,1807.25,43
+44,Moderator,moderator,,qa,False,12,12,5,1818.6,1828.34,18
+45,Pramod Kumar,analyst,,qa,False,78,78,73,1832.56,1859.24,79
+46,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,98,100,99,1862.12,1905.56,99
+47,Pramod Kumar,analyst,,qa,False,47,47,42,1908.07,1923.93,46
+48,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,193,194,184,1926.53,2004.24,195
+49,Moderator,moderator,,qa,False,12,12,8,2008.45,2016.21,9
+50,Jinesh Joshi,analyst,,qa,False,166,168,163,2021.52,2087.61,165
+51,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,206,211,207,2090.38,2181.63,208
+52,Jinesh Joshi,analyst,,qa,False,163,163,155,2185.29,2242.57,161
+53,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,189,190,188,2244.38,2314.41,190
+54,Moderator,moderator,,qa,False,13,13,10,2323.35,2327.87,13
+55,Ankur Periwal,analyst,,qa,False,68,70,70,2332.42,2362.85,74
+56,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,137,139,130,2365.64,2423.88,135
+57,Ankur Periwal,analyst,,qa,False,35,38,37,2426.34,2439.84,37
+58,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,67,67,36,2443.88,2479.63,36
+59,Ankur Periwal,analyst,,qa,False,33,34,30,2485.99,2496.15,31
+60,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,16,18,12,2498.1,2502.0,12
+61,Moderator,moderator,,qa,False,13,13,12,2511.24,2515.72,13
+62,Joseph George,analyst,,qa,False,104,104,98,2518.72,2555.08,104
+63,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,235,235,220,2557.14,2651.63,240
+64,Joseph George,analyst,,qa,False,52,53,44,2658.4,2676.37,52
+65,Kiran Thadimarri,management,CHIEF FINANCIAL OFFICER,qa,True,46,46,14,2676.91,2704.47,19
+66,Moderator,moderator,,qa,False,11,11,8,2713.51,2716.81,8
+67,Achal Kumar,analyst,,qa,False,135,133,129,2722.7,2767.34,137
+68,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,143,142,139,2769.25,2820.22,139
+69,Achal Kumar,analyst,,qa,False,134,134,129,2822.63,2862.39,133
+70,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,246,247,230,2864.57,2970.8,243
+71,Moderator,moderator,,qa,False,13,13,11,2979.29,2984.76,13
+72,Aditya Mongia,analyst,,qa,False,110,112,97,2989.91,3032.76,99
+73,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,292,291,283,3036.43,3151.64,296
+74,Aditya Mongia,analyst,,qa,False,73,72,66,3155.01,3184.51,68
+75,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,121,121,120,3186.09,3226.12,126
+76,Moderator,moderator,,qa,False,12,12,8,3234.3,3240.1,10
+77,Kushagra Bhattar,analyst,,qa,False,103,105,102,3243.31,3282.32,108
+78,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,197,198,196,3284.71,3366.44,206
+79,Kushagra Bhattar,analyst,,qa,False,126,128,123,3368.12,3411.84,127
+80,Willie Walsh,management,CHIEF EXECUTIVE OFFICER,qa,True,99,99,93,3414.1,3457.29,105
+81,Moderator,moderator,,qa,False,68,67,36,3461.29,3477.87,39

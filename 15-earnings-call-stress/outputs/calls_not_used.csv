@@ -1,0 +1,420 @@
+call_id,symbol,quarter,reason
+ADANIENT_Q3FY26,ADANIENT,Q3FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+ADANIENT_Q4FY26,ADANIENT,Q4FY26,download failed: HTTP 404
+ADANIPORTS_Q1FY26,ADANIPORTS,Q1FY26,"link returns a web page, not a media file"
+ADANIPORTS_Q2FY26,ADANIPORTS,Q2FY26,"link returns a web page, not a media file"
+ADANIPORTS_Q3FY26,ADANIPORTS,Q3FY26,"link returns a web page, not a media file"
+ADANIPORTS_Q4FY26,ADANIPORTS,Q4FY26,letter gives no usable recording link
+ADANIPORTS_Q1FY27,ADANIPORTS,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+ADANIPORTS_Q2FY27,ADANIPORTS,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+APOLLOHOSP_Q1FY26,APOLLOHOSP,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+APOLLOHOSP_Q2FY26,APOLLOHOSP,Q2FY26,letter gives no usable recording link
+APOLLOHOSP_Q3FY26,APOLLOHOSP,Q3FY26,"download failed twice (retried): ChunkedEncodingError: ('Connection broken: IncompleteRead(2944947 bytes read, 4072029 more expected)', IncompleteRead(2944947 bytes read, 4072029 more expected))"
+APOLLOHOSP_Q4FY26,APOLLOHOSP,Q4FY26,"download failed twice (retried): ChunkedEncodingError: ('Connection broken: IncompleteRead(3124463 bytes read, 4281313 more expected)', IncompleteRead(3124463 bytes read, 4281313 more expected))"
+APOLLOHOSP_Q1FY27,APOLLOHOSP,Q1FY27,"download failed twice (retried): ChunkedEncodingError: ('Connection broken: IncompleteRead(3143702 bytes read, 3044122 more expected)', IncompleteRead(3143702 bytes read, 3044122 more expected))"
+APOLLOHOSP_Q2FY27,APOLLOHOSP,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+AXISBANK_Q1FY26,AXISBANK,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+AXISBANK_Q2FY26,AXISBANK,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+AXISBANK_Q3FY26,AXISBANK,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+AXISBANK_Q4FY26,AXISBANK,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+AXISBANK_Q1FY27,AXISBANK,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+AXISBANK_Q2FY27,AXISBANK,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+BSE_Q1FY26,BSE,Q1FY26,letter gives no usable recording link
+BSE_Q2FY26,BSE,Q2FY26,letter gives no usable recording link
+BSE_Q3FY26,BSE,Q3FY26,letter gives no usable recording link
+BSE_Q4FY26,BSE,Q4FY26,letter gives no usable recording link
+BSE_Q1FY27,BSE,Q1FY27,letter gives no usable recording link
+BSE_Q2FY27,BSE,Q2FY27,letter gives no usable recording link
+BAJFINANCE_Q1FY26,BAJFINANCE,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJFINANCE_Q2FY26,BAJFINANCE,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJFINANCE_Q3FY26,BAJFINANCE,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJFINANCE_Q4FY26,BAJFINANCE,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJFINANCE_Q1FY27,BAJFINANCE,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+BAJFINANCE_Q2FY27,BAJFINANCE,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q1FY26,BAJAJFINSV,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q2FY26,BAJAJFINSV,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q3FY26,BAJAJFINSV,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q4FY26,BAJAJFINSV,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q1FY27,BAJAJFINSV,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+BAJAJFINSV_Q2FY27,BAJAJFINSV,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q1FY26,BEL,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q2FY26,BEL,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q3FY26,BEL,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q4FY26,BEL,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q1FY27,BEL,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+BEL_Q2FY27,BEL,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q1FY26,CIPLA,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q2FY26,CIPLA,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q3FY26,CIPLA,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q4FY26,CIPLA,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q1FY27,CIPLA,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+CIPLA_Q2FY27,CIPLA,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+COALINDIA_Q1FY26,COALINDIA,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+COALINDIA_Q2FY26,COALINDIA,Q2FY26,no recording letter found in the NSE announcements
+COALINDIA_Q3FY26,COALINDIA,Q3FY26,no recording letter found in the NSE announcements
+COALINDIA_Q4FY26,COALINDIA,Q4FY26,no recording letter found in the NSE announcements
+COALINDIA_Q1FY27,COALINDIA,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+COALINDIA_Q2FY27,COALINDIA,Q2FY27,letter is not about a results call
+ETERNAL_Q1FY26,ETERNAL,Q1FY26,no recording letter found in the NSE announcements
+ETERNAL_Q2FY26,ETERNAL,Q2FY26,no recording letter found in the NSE announcements
+ETERNAL_Q3FY26,ETERNAL,Q3FY26,no recording letter found in the NSE announcements
+ETERNAL_Q4FY26,ETERNAL,Q4FY26,no recording letter found in the NSE announcements
+ETERNAL_Q1FY27,ETERNAL,Q1FY27,no recording letter found in the NSE announcements
+ETERNAL_Q2FY27,ETERNAL,Q2FY27,no recording letter found in the NSE announcements
+GRASIM_Q1FY26,GRASIM,Q1FY26,letter gives no usable recording link
+GRASIM_Q1FY27,GRASIM,Q1FY27,letter gives no usable recording link
+GRASIM_Q2FY27,GRASIM,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+HCLTECH_Q1FY26,HCLTECH,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+HCLTECH_Q2FY26,HCLTECH,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+HCLTECH_Q3FY26,HCLTECH,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+HCLTECH_Q4FY26,HCLTECH,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+HCLTECH_Q1FY27,HCLTECH,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+HCLTECH_Q2FY27,HCLTECH,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q1FY26,HDFCLIFE,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q2FY26,HDFCLIFE,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q3FY26,HDFCLIFE,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q4FY26,HDFCLIFE,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q1FY27,HDFCLIFE,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+HDFCLIFE_Q2FY27,HDFCLIFE,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+HINDALCO_Q1FY26,HINDALCO,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDALCO_Q3FY26,HINDALCO,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q1FY26,HINDUNILVR,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q2FY26,HINDUNILVR,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q3FY26,HINDUNILVR,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q4FY26,HINDUNILVR,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q1FY27,HINDUNILVR,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+HINDUNILVR_Q2FY27,HINDUNILVR,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+INDIGO_Q1FY26,INDIGO,Q1FY26,download failed: HTTP 404
+INDIGO_Q2FY26,INDIGO,Q2FY26,download failed: HTTP 404
+INDIGO_Q3FY26,INDIGO,Q3FY26,download failed: HTTP 404
+INDIGO_Q4FY26,INDIGO,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+INDIGO_Q1FY27,INDIGO,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+INDIGO_Q2FY27,INDIGO,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+JSWSTEEL_Q1FY26,JSWSTEEL,Q1FY26,no recording letter found in the NSE announcements
+JSWSTEEL_Q2FY26,JSWSTEEL,Q2FY26,no recording letter found in the NSE announcements
+JSWSTEEL_Q3FY26,JSWSTEEL,Q3FY26,download failed: HTTP 404
+JSWSTEEL_Q4FY26,JSWSTEEL,Q4FY26,no recording letter found in the NSE announcements
+JSWSTEEL_Q1FY27,JSWSTEEL,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+JSWSTEEL_Q2FY27,JSWSTEEL,Q2FY27,no recording letter found in the NSE announcements
+JIOFIN_Q1FY26,JIOFIN,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+JIOFIN_Q2FY26,JIOFIN,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+JIOFIN_Q3FY26,JIOFIN,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+JIOFIN_Q4FY26,JIOFIN,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+JIOFIN_Q1FY27,JIOFIN,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+JIOFIN_Q2FY27,JIOFIN,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q1FY26,KOTAKBANK,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q2FY26,KOTAKBANK,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q3FY26,KOTAKBANK,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q4FY26,KOTAKBANK,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q1FY27,KOTAKBANK,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+KOTAKBANK_Q2FY27,KOTAKBANK,Q2FY27,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+MandM_Q1FY26,M&M,Q1FY26,no recording letter found in the NSE announcements
+MandM_Q2FY26,M&M,Q2FY26,no recording letter found in the NSE announcements
+MandM_Q3FY26,M&M,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+MandM_Q4FY26,M&M,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+MandM_Q1FY27,M&M,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+MandM_Q2FY27,M&M,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q1FY26,MAXHEALTH,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q2FY26,MAXHEALTH,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q3FY26,MAXHEALTH,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q4FY26,MAXHEALTH,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q1FY27,MAXHEALTH,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+MAXHEALTH_Q2FY27,MAXHEALTH,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+NTPC_Q1FY26,NTPC,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+NTPC_Q2FY26,NTPC,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+NTPC_Q3FY26,NTPC,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+NTPC_Q4FY26,NTPC,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+NTPC_Q1FY27,NTPC,Q1FY27,letter is not about a results call
+NTPC_Q2FY27,NTPC,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+NESTLEIND_Q1FY26,NESTLEIND,Q1FY26,no recording letter found in the NSE announcements
+NESTLEIND_Q2FY26,NESTLEIND,Q2FY26,no recording letter found in the NSE announcements
+NESTLEIND_Q3FY26,NESTLEIND,Q3FY26,letter gives no usable recording link
+NESTLEIND_Q4FY26,NESTLEIND,Q4FY26,no recording letter found in the NSE announcements
+NESTLEIND_Q1FY27,NESTLEIND,Q1FY27,letter gives no usable recording link
+NESTLEIND_Q2FY27,NESTLEIND,Q2FY27,no recording letter found in the NSE announcements
+ONGC_Q1FY26,ONGC,Q1FY26,letter is not about a results call
+ONGC_Q2FY26,ONGC,Q2FY26,letter is not about a results call
+ONGC_Q3FY26,ONGC,Q3FY26,letter is not about a results call
+ONGC_Q4FY26,ONGC,Q4FY26,letter is not about a results call
+ONGC_Q1FY27,ONGC,Q1FY27,letter is not about a results call
+ONGC_Q2FY27,ONGC,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+POWERGRID_Q1FY26,POWERGRID,Q1FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POWERGRID_Q2FY26,POWERGRID,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POWERGRID_Q3FY26,POWERGRID,Q3FY26,download failed: HTTP 403
+POWERGRID_Q4FY26,POWERGRID,Q4FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+POWERGRID_Q1FY27,POWERGRID,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POWERGRID_Q2FY27,POWERGRID,Q2FY27,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+SBILIFE_Q1FY26,SBILIFE,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+SBILIFE_Q2FY26,SBILIFE,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+SBILIFE_Q3FY26,SBILIFE,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+SBILIFE_Q4FY26,SBILIFE,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+SBILIFE_Q1FY27,SBILIFE,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+SBILIFE_Q2FY27,SBILIFE,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q1FY26,SBIN,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q2FY26,SBIN,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q3FY26,SBIN,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q4FY26,SBIN,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q1FY27,SBIN,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+SBIN_Q2FY27,SBIN,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+TATACONSUM_Q4FY26,TATACONSUM,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+TMPV_Q1FY26,TMPV,Q1FY26,no recording letter found in the NSE announcements
+TMPV_Q2FY26,TMPV,Q2FY26,no recording letter found in the NSE announcements
+TMPV_Q3FY26,TMPV,Q3FY26,no recording letter found in the NSE announcements
+TMPV_Q4FY26,TMPV,Q4FY26,letter gives no usable recording link
+TMPV_Q1FY27,TMPV,Q1FY27,no recording letter found in the NSE announcements
+TMPV_Q2FY27,TMPV,Q2FY27,no recording letter found in the NSE announcements
+TATASTEEL_Q1FY26,TATASTEEL,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+TATASTEEL_Q2FY26,TATASTEEL,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+TATASTEEL_Q3FY26,TATASTEEL,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+TATASTEEL_Q4FY26,TATASTEEL,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+TATASTEEL_Q1FY27,TATASTEEL,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+TATASTEEL_Q2FY27,TATASTEEL,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+TECHM_Q4FY26,TECHM,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+TRENT_Q1FY26,TRENT,Q1FY26,no recording letter found in the NSE announcements
+TRENT_Q2FY26,TRENT,Q2FY26,no recording letter found in the NSE announcements
+TRENT_Q3FY26,TRENT,Q3FY26,no recording letter found in the NSE announcements
+TRENT_Q4FY26,TRENT,Q4FY26,no recording letter found in the NSE announcements
+TRENT_Q1FY27,TRENT,Q1FY27,no recording letter found in the NSE announcements
+TRENT_Q2FY27,TRENT,Q2FY27,no recording letter found in the NSE announcements
+ABB_Q1FY26,ABB,Q1FY26,no recording letter found in the NSE announcements
+ABB_Q2FY26,ABB,Q2FY26,no recording letter found in the NSE announcements
+ABB_Q3FY26,ABB,Q3FY26,no recording letter found in the NSE announcements
+ABB_Q4FY26,ABB,Q4FY26,no recording letter found in the NSE announcements
+ABB_Q1FY27,ABB,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+ABB_Q2FY27,ABB,Q2FY27,no recording letter found in the NSE announcements
+ADANIENSOL_Q4FY26,ADANIENSOL,Q4FY26,"link returns a web page, not a media file"
+ADANIGREEN_Q1FY26,ADANIGREEN,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+ADANIGREEN_Q2FY26,ADANIGREEN,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+ADANIGREEN_Q3FY26,ADANIGREEN,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+ADANIGREEN_Q4FY26,ADANIGREEN,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+ADANIGREEN_Q1FY27,ADANIGREEN,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+ADANIGREEN_Q2FY27,ADANIGREEN,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+AMBUJACEM_Q1FY26,AMBUJACEM,Q1FY26,letter gives no usable recording link
+AMBUJACEM_Q2FY26,AMBUJACEM,Q2FY26,letter gives no usable recording link
+AMBUJACEM_Q3FY26,AMBUJACEM,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+AMBUJACEM_Q4FY26,AMBUJACEM,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+AMBUJACEM_Q1FY27,AMBUJACEM,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+AMBUJACEM_Q2FY27,AMBUJACEM,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+DMART_Q1FY26,DMART,Q1FY26,letter is not about a results call
+DMART_Q2FY26,DMART,Q2FY26,no recording letter found in the NSE announcements
+DMART_Q3FY26,DMART,Q3FY26,no recording letter found in the NSE announcements
+DMART_Q4FY26,DMART,Q4FY26,no recording letter found in the NSE announcements
+DMART_Q1FY27,DMART,Q1FY27,letter is not about a results call
+DMART_Q2FY27,DMART,Q2FY27,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q1FY26,BAJAJHLDNG,Q1FY26,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q2FY26,BAJAJHLDNG,Q2FY26,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q3FY26,BAJAJHLDNG,Q3FY26,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q4FY26,BAJAJHLDNG,Q4FY26,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q1FY27,BAJAJHLDNG,Q1FY27,no recording letter found in the NSE announcements
+BAJAJHLDNG_Q2FY27,BAJAJHLDNG,Q2FY27,no recording letter found in the NSE announcements
+BANKBARODA_Q1FY26,BANKBARODA,Q1FY26,no recording letter found in the NSE announcements
+BANKBARODA_Q2FY26,BANKBARODA,Q2FY26,no recording letter found in the NSE announcements
+BANKBARODA_Q3FY26,BANKBARODA,Q3FY26,no recording letter found in the NSE announcements
+BANKBARODA_Q4FY26,BANKBARODA,Q4FY26,no recording letter found in the NSE announcements
+BANKBARODA_Q1FY27,BANKBARODA,Q1FY27,no recording letter found in the NSE announcements
+BANKBARODA_Q2FY27,BANKBARODA,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+BPCL_Q1FY26,BPCL,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+BPCL_Q2FY26,BPCL,Q2FY26,no recording letter found in the NSE announcements
+BPCL_Q3FY26,BPCL,Q3FY26,no recording letter found in the NSE announcements
+BPCL_Q4FY26,BPCL,Q4FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+BPCL_Q1FY27,BPCL,Q1FY27,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+BPCL_Q2FY27,BPCL,Q2FY27,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+BOSCHLTD_Q1FY27,BOSCHLTD,Q1FY27,no recording letter found in the NSE announcements
+BRITANNIA_Q1FY26,BRITANNIA,Q1FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+BRITANNIA_Q2FY26,BRITANNIA,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+CGPOWER_Q1FY26,CGPOWER,Q1FY26,letter is not about a results call
+CGPOWER_Q2FY26,CGPOWER,Q2FY26,letter is not about a results call
+CGPOWER_Q3FY26,CGPOWER,Q3FY26,letter is not about a results call
+CGPOWER_Q4FY26,CGPOWER,Q4FY26,letter is not about a results call
+CGPOWER_Q1FY27,CGPOWER,Q1FY27,letter is not about a results call
+CGPOWER_Q2FY27,CGPOWER,Q2FY27,letter is not about a results call
+CANBK_Q1FY26,CANBK,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+CANBK_Q2FY26,CANBK,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+CANBK_Q3FY26,CANBK,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+CANBK_Q4FY26,CANBK,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+CANBK_Q1FY27,CANBK,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+CANBK_Q2FY27,CANBK,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+CHOLAFIN_Q1FY26,CHOLAFIN,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+CHOLAFIN_Q2FY26,CHOLAFIN,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+CHOLAFIN_Q3FY26,CHOLAFIN,Q3FY26,download failed: HTTP 403
+CHOLAFIN_Q4FY26,CHOLAFIN,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+CHOLAFIN_Q1FY27,CHOLAFIN,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+CHOLAFIN_Q2FY27,CHOLAFIN,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+CUMMINSIND_Q1FY26,CUMMINSIND,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+CUMMINSIND_Q2FY26,CUMMINSIND,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+CUMMINSIND_Q3FY26,CUMMINSIND,Q3FY26,no recording letter found in the NSE announcements
+CUMMINSIND_Q4FY26,CUMMINSIND,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+CUMMINSIND_Q1FY27,CUMMINSIND,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+CUMMINSIND_Q2FY27,CUMMINSIND,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+DIVISLAB_Q1FY26,DIVISLAB,Q1FY26,download failed: HTTP 404
+DIVISLAB_Q2FY27,DIVISLAB,Q2FY27,no recording letter found in the NSE announcements
+GAIL_Q1FY26,GAIL,Q1FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+GAIL_Q2FY26,GAIL,Q2FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+GAIL_Q3FY26,GAIL,Q3FY26,download failed: HTTP 404
+GAIL_Q4FY26,GAIL,Q4FY26,"download failed twice (retried): ChunkedEncodingError: ('Connection broken: IncompleteRead(1543313336 bytes read, 5877277768 more expected)', IncompleteRead(1543313336 bytes read, 5877277768 more expected))"
+GAIL_Q1FY27,GAIL,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+GAIL_Q2FY27,GAIL,Q2FY27,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+GODREJCP_Q1FY26,GODREJCP,Q1FY26,download failed: HTTP 404
+GODREJCP_Q2FY26,GODREJCP,Q2FY26,download failed: HTTP 404
+GODREJCP_Q3FY26,GODREJCP,Q3FY26,download failed: HTTP 404
+GODREJCP_Q4FY26,GODREJCP,Q4FY26,letter is not about a results call
+GODREJCP_Q1FY27,GODREJCP,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+GODREJCP_Q2FY27,GODREJCP,Q2FY27,letter is not about a results call
+HDFCAMC_Q1FY26,HDFCAMC,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCAMC_Q2FY26,HDFCAMC,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCAMC_Q3FY26,HDFCAMC,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCAMC_Q4FY26,HDFCAMC,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+HDFCAMC_Q1FY27,HDFCAMC,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+HDFCAMC_Q2FY27,HDFCAMC,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+HAL_Q1FY26,HAL,Q1FY26,no recording letter found in the NSE announcements
+HAL_Q2FY26,HAL,Q2FY26,no recording letter found in the NSE announcements
+HAL_Q3FY26,HAL,Q3FY26,no recording letter found in the NSE announcements
+HAL_Q4FY26,HAL,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+HAL_Q1FY27,HAL,Q1FY27,no recording letter found in the NSE announcements
+HAL_Q2FY27,HAL,Q2FY27,no recording letter found in the NSE announcements
+HINDZINC_Q1FY26,HINDZINC,Q1FY26,no recording letter found in the NSE announcements
+HINDZINC_Q2FY26,HINDZINC,Q2FY26,no recording letter found in the NSE announcements
+HINDZINC_Q3FY26,HINDZINC,Q3FY26,no recording letter found in the NSE announcements
+HINDZINC_Q4FY26,HINDZINC,Q4FY26,no recording letter found in the NSE announcements
+HINDZINC_Q1FY27,HINDZINC,Q1FY27,no recording letter found in the NSE announcements
+HINDZINC_Q2FY27,HINDZINC,Q2FY27,no recording letter found in the NSE announcements
+POWERINDIA_Q1FY26,POWERINDIA,Q1FY26,letter is not about a results call
+POWERINDIA_Q2FY26,POWERINDIA,Q2FY26,letter is not about a results call
+POWERINDIA_Q3FY26,POWERINDIA,Q3FY26,letter is not about a results call
+POWERINDIA_Q4FY26,POWERINDIA,Q4FY26,letter is not about a results call
+POWERINDIA_Q1FY27,POWERINDIA,Q1FY27,letter is not about a results call
+POWERINDIA_Q2FY27,POWERINDIA,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+HYUNDAI_Q1FY26,HYUNDAI,Q1FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+HYUNDAI_Q2FY26,HYUNDAI,Q2FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+HYUNDAI_Q3FY26,HYUNDAI,Q3FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+HYUNDAI_Q4FY26,HYUNDAI,Q4FY26,"transcript has no speaker turns that could be read (link-only letter, scan or other format)"
+HYUNDAI_Q1FY27,HYUNDAI,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+HYUNDAI_Q2FY27,HYUNDAI,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+IOC_Q1FY26,IOC,Q1FY26,no recording letter found in the NSE announcements
+IOC_Q2FY26,IOC,Q2FY26,no recording letter found in the NSE announcements
+IOC_Q3FY26,IOC,Q3FY26,no recording letter found in the NSE announcements
+IOC_Q4FY26,IOC,Q4FY26,no recording letter found in the NSE announcements
+IOC_Q1FY27,IOC,Q1FY27,no recording letter found in the NSE announcements
+IOC_Q2FY27,IOC,Q2FY27,no recording letter found in the NSE announcements
+IRFC_Q2FY27,IRFC,Q2FY27,no recording letter found in the NSE announcements
+JINDALSTEL_Q1FY26,JINDALSTEL,Q1FY26,letter gives no usable recording link
+JINDALSTEL_Q2FY26,JINDALSTEL,Q2FY26,letter gives no usable recording link
+JINDALSTEL_Q3FY26,JINDALSTEL,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+JINDALSTEL_Q4FY26,JINDALSTEL,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+JINDALSTEL_Q1FY27,JINDALSTEL,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+JINDALSTEL_Q2FY27,JINDALSTEL,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q1FY26,LTM,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q2FY26,LTM,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q3FY26,LTM,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q4FY26,LTM,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q1FY27,LTM,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+LTM_Q2FY27,LTM,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+MAZDOCK_Q1FY26,MAZDOCK,Q1FY26,no recording letter found in the NSE announcements
+MAZDOCK_Q2FY26,MAZDOCK,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+MAZDOCK_Q3FY26,MAZDOCK,Q3FY26,no recording letter found in the NSE announcements
+MAZDOCK_Q4FY26,MAZDOCK,Q4FY26,no recording letter found in the NSE announcements
+MAZDOCK_Q1FY27,MAZDOCK,Q1FY27,no recording letter found in the NSE announcements
+MAZDOCK_Q2FY27,MAZDOCK,Q2FY27,no recording letter found in the NSE announcements
+MUTHOOTFIN_Q1FY26,MUTHOOTFIN,Q1FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+MUTHOOTFIN_Q2FY26,MUTHOOTFIN,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+MUTHOOTFIN_Q3FY26,MUTHOOTFIN,Q3FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+MUTHOOTFIN_Q4FY26,MUTHOOTFIN,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+MUTHOOTFIN_Q1FY27,MUTHOOTFIN,Q1FY27,no transcript filed with NSE within 20 days
+MUTHOOTFIN_Q2FY27,MUTHOOTFIN,Q2FY27,no recording letter found in the NSE announcements
+PIDILITIND_Q1FY26,PIDILITIND,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+PIDILITIND_Q2FY26,PIDILITIND,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+POLYCAB_Q1FY26,POLYCAB,Q1FY26,no recording letter found in the NSE announcements
+POLYCAB_Q2FY26,POLYCAB,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POLYCAB_Q3FY26,POLYCAB,Q3FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POLYCAB_Q4FY26,POLYCAB,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POLYCAB_Q1FY27,POLYCAB,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+POLYCAB_Q2FY27,POLYCAB,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+PFC_Q1FY26,PFC,Q1FY26,no recording letter found in the NSE announcements
+PFC_Q2FY26,PFC,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+PFC_Q3FY26,PFC,Q3FY26,no recording letter found in the NSE announcements
+PFC_Q4FY26,PFC,Q4FY26,letter is not about a results call
+PFC_Q1FY27,PFC,Q1FY27,no recording letter found in the NSE announcements
+PFC_Q2FY27,PFC,Q2FY27,no recording letter found in the NSE announcements
+PNB_Q1FY26,PNB,Q1FY26,letter gives no usable recording link
+PNB_Q2FY26,PNB,Q2FY26,letter gives no usable recording link
+PNB_Q3FY26,PNB,Q3FY26,letter gives no usable recording link
+PNB_Q4FY26,PNB,Q4FY26,letter gives no usable recording link
+PNB_Q1FY27,PNB,Q1FY27,letter gives no usable recording link
+PNB_Q2FY27,PNB,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+MOTHERSON_Q1FY26,MOTHERSON,Q1FY26,letter is not about a results call
+MOTHERSON_Q2FY26,MOTHERSON,Q2FY26,letter gives no usable recording link
+MOTHERSON_Q3FY26,MOTHERSON,Q3FY26,no recording letter found in the NSE announcements
+MOTHERSON_Q4FY26,MOTHERSON,Q4FY26,no recording letter found in the NSE announcements
+MOTHERSON_Q1FY27,MOTHERSON,Q1FY27,letter is not about a results call
+MOTHERSON_Q2FY27,MOTHERSON,Q2FY27,letter gives no usable recording link
+ENRIN_Q1FY26,ENRIN,Q1FY26,no recording letter found in the NSE announcements
+ENRIN_Q2FY26,ENRIN,Q2FY26,letter is not about a results call
+ENRIN_Q3FY26,ENRIN,Q3FY26,no recording letter found in the NSE announcements
+ENRIN_Q4FY26,ENRIN,Q4FY26,letter is not about a results call
+ENRIN_Q1FY27,ENRIN,Q1FY27,no recording letter found in the NSE announcements
+ENRIN_Q2FY27,ENRIN,Q2FY27,no recording letter found in the NSE announcements
+SIEMENS_Q1FY26,SIEMENS,Q1FY26,no recording letter found in the NSE announcements
+SIEMENS_Q2FY26,SIEMENS,Q2FY26,letter is not about a results call
+SIEMENS_Q3FY26,SIEMENS,Q3FY26,no recording letter found in the NSE announcements
+SIEMENS_Q4FY26,SIEMENS,Q4FY26,letter is not about a results call
+SIEMENS_Q1FY27,SIEMENS,Q1FY27,no recording letter found in the NSE announcements
+SIEMENS_Q2FY27,SIEMENS,Q2FY27,no recording letter found in the NSE announcements
+SOLARINDS_Q1FY26,SOLARINDS,Q1FY26,letter gives no usable recording link
+SOLARINDS_Q2FY26,SOLARINDS,Q2FY26,letter gives no usable recording link
+SOLARINDS_Q3FY26,SOLARINDS,Q3FY26,letter gives no usable recording link
+SOLARINDS_Q4FY26,SOLARINDS,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+SOLARINDS_Q1FY27,SOLARINDS,Q1FY27,letter is not about a results call
+SOLARINDS_Q2FY27,SOLARINDS,Q2FY27,letter gives no usable recording link
+TATACAP_Q1FY26,TATACAP,Q1FY26,no recording letter found in the NSE announcements
+TATACAP_Q1FY27,TATACAP,Q1FY27,letter gives no usable recording link
+TATACAP_Q2FY27,TATACAP,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+TMCV_Q1FY26,TMCV,Q1FY26,no recording letter found in the NSE announcements
+TMCV_Q2FY26,TMCV,Q2FY26,no recording letter found in the NSE announcements
+TMCV_Q3FY26,TMCV,Q3FY26,no recording letter found in the NSE announcements
+TMCV_Q4FY26,TMCV,Q4FY26,letter is not about a results call
+TMCV_Q1FY27,TMCV,Q1FY27,no recording letter found in the NSE announcements
+TMCV_Q2FY27,TMCV,Q2FY27,no recording letter found in the NSE announcements
+TATAPOWER_Q1FY26,TATAPOWER,Q1FY26,letter gives no usable recording link
+TATAPOWER_Q2FY26,TATAPOWER,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+TATAPOWER_Q3FY26,TATAPOWER,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+TATAPOWER_Q4FY26,TATAPOWER,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+TATAPOWER_Q1FY27,TATAPOWER,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+TATAPOWER_Q2FY27,TATAPOWER,Q2FY27,letter gives no usable recording link
+UNIONBANK_Q1FY26,UNIONBANK,Q1FY26,"download failed twice (retried): ConnectTimeout: HTTPSConnectionPool(host='www.unionbankofindia.co.in', port=443): Max retries exceeded with url: /pdf/10034168.mp3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.unionbankof"
+UNIONBANK_Q2FY27,UNIONBANK,Q2FY27,no transcript filed with NSE within 20 days
+VBL_Q1FY26,VBL,Q1FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VBL_Q2FY26,VBL,Q2FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VBL_Q3FY26,VBL,Q3FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VBL_Q4FY26,VBL,Q4FY26,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VBL_Q1FY27,VBL,Q1FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VBL_Q2FY27,VBL,Q2FY27,aligned (used for tone and other tests where possible) but not in the primary Q&A regression: no Q&A stress score (no CEO/MD/CFO with 30 s in at least 3 calls) or no return data
+VAML_Q1FY26,VAML,Q1FY26,no recording letter found in the NSE announcements
+VAML_Q2FY26,VAML,Q2FY26,no recording letter found in the NSE announcements
+VAML_Q3FY26,VAML,Q3FY26,no recording letter found in the NSE announcements
+VAML_Q4FY26,VAML,Q4FY26,no recording letter found in the NSE announcements
+VAML_Q1FY27,VAML,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+VAML_Q2FY27,VAML,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q1FY26,VEDL,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q2FY26,VEDL,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q3FY26,VEDL,Q3FY26,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q4FY26,VEDL,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q1FY27,VEDL,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+VEDL_Q2FY27,VEDL,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+IDEA_Q1FY26,IDEA,Q1FY26,linked page has no direct media file for this call (or needs a player/login)
+IDEA_Q2FY26,IDEA,Q2FY26,linked page has no direct media file for this call (or needs a player/login)
+IDEA_Q3FY26,IDEA,Q3FY26,no recording letter found in the NSE announcements
+IDEA_Q4FY26,IDEA,Q4FY26,linked page has no direct media file for this call (or needs a player/login)
+IDEA_Q1FY27,IDEA,Q1FY27,linked page has no direct media file for this call (or needs a player/login)
+IDEA_Q2FY27,IDEA,Q2FY27,linked page has no direct media file for this call (or needs a player/login)
+WIPRO_Q1FY26,WIPRO,Q1FY26,download failed: HTTP 404
+WIPRO_Q2FY26,WIPRO,Q2FY26,download failed: HTTP 404
+WIPRO_Q3FY26,WIPRO,Q3FY26,download failed: HTTP 404
+WIPRO_Q4FY26,WIPRO,Q4FY26,download failed: HTTP 404
+WIPRO_Q1FY27,WIPRO,Q1FY27,download failed: HTTP 404
+WIPRO_Q2FY27,WIPRO,Q2FY27,download failed: HTTP 404
+ZYDUSLIFE_Q1FY26,ZYDUSLIFE,Q1FY26,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /investor/admin/uploads/17/0/Audio.mp3 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_"
+ZYDUSLIFE_Q2FY26,ZYDUSLIFE,Q2FY26,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /investor/admin/uploads/17/0/Recording061125.mp3 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CE"
+ZYDUSLIFE_Q3FY26,ZYDUSLIFE,Q3FY26,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /public/pdf/EditedAudio.mp3 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAIL"
+ZYDUSLIFE_Q4FY26,ZYDUSLIFE,Q4FY26,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /public/pdf/Audio-Transcript-2026.mp3 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V"
+ZYDUSLIFE_Q1FY27,ZYDUSLIFE,Q1FY27,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /public/pdf/Audio-Recording-of-Investor-Call-11-Aug-2026.mp3 (Caused by SSLError(SSLCertVerificationError("
+ZYDUSLIFE_Q2FY27,ZYDUSLIFE,Q2FY27,"download failed: SSLError: HTTPSConnectionPool(host='zyduslife.com', port=443): Max retries exceeded with url: /public/pdf/Audio%20Recording%20of%20Investor%20Call%20%E2%80%9C04-Nov-2026.mp3 (Caused by SSLError(SSLCer"

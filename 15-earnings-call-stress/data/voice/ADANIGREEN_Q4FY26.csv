@@ -1,0 +1,2 @@
+call_id,speaker,section,title,turns,aligned_seconds,eligible,speech_seconds,pause_seconds,voiced_frames,pitch_level_hz,pitch_var_st,pause_share,speech_rate_wps,loudness_sd_db,jitter_local_pct
+ADANIGREEN_Q4FY26,Saurabh Shah,qa,Chief Financial Officer – Adani Green Energy Limited,1,58.29,True,58.29,7.11,2183,174.6783819410625,2.3569324926094577,0.12197632527020073,2.598671355998437,8.9578218460083,2.1883046611027783

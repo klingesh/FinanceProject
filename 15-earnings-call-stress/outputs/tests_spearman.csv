@@ -1,0 +1,13 @@
+measure,window,role,n,rho,p,ci_lo,ci_hi
+stress_qa,car_2_5,test,85,-0.173109,0.113115,-0.373881,0.04316
+stress_qa,car_2_20,test,74,0.011418,0.923082,-0.217656,0.2393
+stress_qa,car_0_1,descriptive,86,0.302646,0.004621,0.092163,0.48724
+tone_qa,car_2_5,test,119,0.076909,0.405773,-0.1048,0.253648
+tone_qa,car_2_20,test,103,-0.052245,0.600197,-0.243436,0.142854
+tone_qa,car_0_1,descriptive,120,0.157734,0.085325,-0.023256,0.328713
+stress_prepared,car_2_5,test,87,-0.068018,0.53133,-0.274958,0.144946
+stress_prepared,car_2_20,test,76,-0.152864,0.187399,-0.366872,0.076511
+stress_prepared,car_0_1,descriptive,88,-0.0115,0.915311,-0.220418,0.198427
+tone_prepared,car_2_5,test,123,0.015636,0.863712,-0.161857,0.192149
+tone_prepared,car_2_20,test,106,-0.004106,0.966678,-0.19471,0.186796
+tone_prepared,car_0_1,descriptive,124,-0.021404,0.813466,-0.196997,0.155519

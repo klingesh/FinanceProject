@@ -1,0 +1,84 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,95,96,94,0.27,34.36,96
+1,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,prepared,True,120,120,118,35.34,90.86,121
+2,Nikhil Jaisinghani,management,JOINT MANAGING DIRECTOR – POLYCAB INDIA LIMITED,prepared,True,210,212,210,92.08,202.42,211
+3,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,prepared,True,857,866,838,203.43,728.05,872
+4,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",prepared,False,1007,1043,1019,730.63,1241.66,1057
+5,Moderator,moderator,,qa,False,25,27,25,1248.57,1286.44,81
+6,Kevin Shah,analyst,,qa,False,66,66,49,1302.75,1325.38,56
+7,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,496,499,472,1330.36,1511.28,502
+8,Kevin Shah,analyst,,qa,False,64,65,1,,,0
+9,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,187,187,171,1539.95,1601.05,190
+10,Kevin Shah,analyst,,qa,False,40,40,35,1603.82,1619.02,41
+11,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,95,95,82,1619.64,1649.65,87
+12,Moderator,moderator,,qa,False,12,12,12,1666.29,1677.78,30
+13,Sonali,analyst,,qa,False,42,42,42,1681.59,1697.75,44
+14,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,96,98,97,1699.56,1733.74,102
+15,Sonali,analyst,,qa,False,14,14,14,1735.06,1738.94,14
+16,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,56,56,54,1739.44,1758.48,64
+17,Sonali,analyst,,qa,False,48,48,47,1760.16,1778.12,48
+18,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,qa,True,57,57,57,1780.0,1804.14,61
+19,Sonali,analyst,,qa,False,3,3,3,1804.14,1808.39,3
+20,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,qa,True,7,7,6,1808.39,1810.91,6
+21,Sonali,analyst,,qa,False,16,16,14,1810.91,1819.3,18
+22,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,qa,True,40,40,39,1821.87,1837.09,44
+23,Moderator,moderator,,qa,False,13,13,13,1841.93,1856.07,32
+24,Umang Mehta,analyst,,qa,False,77,79,73,1860.8,1891.49,77
+25,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,600,601,548,1892.83,2092.76,603
+26,Umang Mehta,analyst,,qa,False,26,27,27,2093.92,2104.14,27
+27,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,4,4,3,2104.38,2105.28,3
+28,Umang Mehta,analyst,,qa,False,2,2,2,,,0
+29,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,7,7,7,2106.54,2108.02,7
+30,Umang Mehta,analyst,,qa,False,49,49,46,2108.84,2127.32,48
+31,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,521,524,491,2128.46,2304.96,527
+32,Moderator,moderator,,qa,False,12,12,11,2309.76,2317.86,15
+33,Ashish Kanodia,analyst,,qa,False,74,75,74,2321.04,2344.88,84
+34,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,199,202,191,2346.77,2409.96,202
+35,Ashish Kanodia,analyst,,qa,False,73,73,62,2411.18,2436.48,76
+36,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,69,69,63,2437.49,2462.9,68
+37,Ashish Kanodia,analyst,,qa,False,75,75,74,2464.63,2491.57,87
+38,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,279,280,269,2492.89,2583.66,285
+39,Moderator,moderator,,qa,False,14,14,13,2587.52,2598.33,16
+40,Achal Lohade,analyst,,qa,False,66,68,64,2603.05,2634.95,71
+41,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,140,142,138,2635.96,2685.05,143
+42,Achal Lohade,analyst,,qa,False,49,50,49,2687.05,2709.42,63
+43,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,63,65,62,2710.14,2725.01,66
+44,Moderator,moderator,,qa,False,11,11,11,2729.17,2735.88,15
+45,Akshay,analyst,,qa,False,102,104,99,2740.52,2775.57,105
+46,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,232,233,220,2777.01,2857.62,256
+47,Akshay,analyst,,qa,False,12,12,11,2860.45,2864.85,13
+48,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,181,183,158,2865.5,2928.57,185
+49,Moderator,moderator,,qa,False,12,12,11,2935.44,2939.68,12
+50,Ashish Jain,analyst,,qa,False,70,71,66,2945.63,2970.39,71
+51,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,313,312,287,2970.59,3070.25,316
+52,Ashish Jain,analyst,,qa,False,38,38,37,3072.75,3086.17,41
+53,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,113,113,106,3086.88,3118.83,115
+54,Moderator,moderator,,qa,False,29,29,26,3124.64,3147.05,30
+55,Rabindra Nath Nayak,analyst,,qa,False,6,6,6,3148.0,3149.5,6
+56,Moderator,moderator,,qa,False,1,1,1,,,0
+57,Rabindra Nath Nayak,analyst,,qa,False,21,21,18,3155.15,3163.43,19
+58,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,16,15,13,3165.4,3170.8,13
+59,Rabindra Nath Nayak,analyst,,qa,False,14,14,11,3172.56,3180.06,14
+60,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,15,16,14,3180.06,3184.43,15
+61,Rabindra Nath Nayak,analyst,,qa,False,2,2,1,,,0
+62,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,5,6,3,3191.6,3194.82,5
+63,Rabindra Nath Nayak,analyst,,qa,False,13,13,12,3195.75,3200.93,13
+64,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,45,45,44,3204.62,3215.82,46
+65,Rabindra Nath Nayak,analyst,,qa,False,19,19,1,,,0
+66,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,6,6,0,,,0
+67,Moderator,moderator,,qa,False,61,61,52,3226.64,3254.75,57
+68,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,57,57,50,3256.53,3281.36,52
+69,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,117,116,107,3281.86,3320.75,116
+70,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,78,78,66,3322.12,3346.65,72
+71,Moderator,moderator,,qa,False,13,13,13,3351.26,3359.6,17
+72,Rahul Agarwal,analyst,,qa,False,144,146,140,3365.49,3420.88,154
+73,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,175,175,159,3421.96,3485.08,186
+74,Rahul Agarwal,analyst,,qa,False,36,36,35,3487.31,3499.11,37
+75,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,42,42,42,3499.81,3509.87,43
+76,Rahul Agarwal,analyst,,qa,False,20,20,19,3511.15,3516.25,22
+77,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,59,58,56,3517.14,3534.52,60
+78,Rahul Agarwal,analyst,,qa,False,116,117,112,3535.95,3580.1,127
+79,Aditya Nathany,management,"HEAD, INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,119,119,111,3581.76,3618.28,122
+80,Moderator,moderator,,qa,False,24,24,20,3622.57,3639.47,42
+81,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,qa,True,50,50,49,3641.13,3661.82,51
+82,Moderator,moderator,,qa,False,36,36,24,3662.57,3675.78,28

@@ -1,0 +1,101 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,35,35,33,0.0,29.82,91
+1,Anoop Poojari,host,,prepared,False,126,129,125,32.28,79.4,128
+2,Ravi Jaipuria,management,,prepared,False,398,405,266,79.62,327.97,298
+3,Raj Gandhi,management,,prepared,False,525,530,376,328.13,624.01,447
+4,Moderator,moderator,,qa,False,24,26,9,624.51,626.71,9
+5,Vivek Maheshwari,analyst,,qa,False,55,55,7,629.33,635.6,24
+6,Ravi Jaipuria,management,,qa,False,160,161,31,641.31,757.87,116
+7,Vivek Maheshwari,analyst,,qa,False,15,15,11,764.27,768.93,11
+8,Ravi Jaipuria,management,,qa,False,43,44,31,769.55,783.1,40
+9,Vivek Maheshwari,analyst,,qa,False,62,62,56,787.69,810.11,57
+10,Ravi Jaipuria,management,,qa,False,74,74,31,810.71,828.19,41
+11,Vivek Maheshwari,analyst,,qa,False,79,81,75,844.56,870.02,84
+12,Ravi Jaipuria,management,,qa,False,17,17,17,870.72,877.82,17
+13,Vivek Maheshwari,analyst,,qa,False,6,6,6,879.28,880.7,6
+14,Ravi Jaipuria,management,,qa,False,1,1,1,,,0
+15,Vivek Maheshwari,analyst,,qa,False,100,100,95,883.12,920.06,116
+16,Ravi Jaipuria,management,,qa,False,121,122,92,920.88,975.35,152
+17,Vivek Maheshwari,analyst,,qa,False,69,69,66,979.26,998.0,72
+18,Raj Gandhi,management,,qa,False,49,49,23,1000.64,1021.72,48
+19,Ravi Jaipuria,management,,qa,False,19,19,11,1024.88,1047.91,57
+20,Moderator,moderator,,qa,False,16,16,14,1057.48,1062.6,16
+21,Abneesh Roy,analyst,,qa,False,74,74,74,1064.58,1090.04,76
+22,Ravi Jaipuria,management,,qa,False,99,99,83,1090.36,1134.8,102
+23,Abneesh Roy,analyst,,qa,False,30,30,29,1137.94,1146.12,29
+24,Ravi Jaipuria,management,,qa,False,21,21,16,1146.32,1155.69,21
+25,Abneesh Roy,analyst,,qa,False,91,92,90,1157.7,1187.31,95
+26,Ravi Jaipuria,management,,qa,False,75,77,64,1187.31,1222.43,82
+27,Abneesh Roy,analyst,,qa,False,59,62,49,1226.33,1242.01,52
+28,Ravi Jaipuria,management,,qa,False,110,112,64,1244.03,1300.49,115
+29,Abneesh Roy,analyst,,qa,False,75,77,73,1302.76,1328.92,76
+30,Ravi Jaipuria,management,,qa,False,94,96,84,1330.02,1376.78,127
+31,Moderator,moderator,,qa,False,16,16,16,1380.0,1395.22,30
+32,Aditya Soman,analyst,,qa,False,110,112,100,1400.27,1444.66,106
+33,Ravi Jaipuria,management,,qa,False,130,132,79,1446.33,1534.61,143
+34,Moderator,moderator,,qa,False,17,17,4,1534.61,1538.39,11
+35,Devanshu Bansal,analyst,,qa,False,48,48,46,1540.71,1558.56,47
+36,Ravi Jaipuria,management,,qa,False,42,42,15,1560.39,1578.28,16
+37,Devanshu Bansal,analyst,,qa,False,49,49,47,1585.46,1607.92,49
+38,Ravi Jaipuria,management,,qa,False,133,134,89,1609.74,1670.94,112
+39,Devanshu Bansal,analyst,,qa,False,9,10,8,1673.08,1676.66,9
+40,Ravi Jaipuria,management,,qa,False,12,13,9,1677.64,1680.56,12
+41,Devanshu Bansal,analyst,,qa,False,42,42,40,1681.8,1699.38,41
+42,Ravi Jaipuria,management,,qa,False,30,28,6,1699.58,1704.02,10
+43,Devanshu Bansal,analyst,,qa,False,25,25,21,1721.67,1728.21,22
+44,Ravi Jaipuria,management,,qa,False,57,56,38,1730.13,1751.13,43
+45,Devanshu Bansal,analyst,,qa,False,15,15,12,1761.87,1766.27,14
+46,Ravi Jaipuria,management,,qa,False,98,99,66,1766.95,1814.31,87
+47,Moderator,moderator,,qa,False,17,17,15,1817.92,1830.21,28
+48,Anand Shah,analyst,,qa,False,56,56,48,1834.22,1851.72,52
+49,Ravi Jaipuria,management,,qa,False,14,14,11,1855.03,1859.17,11
+50,Anand Shah,analyst,,qa,False,37,39,33,1863.33,1873.23,34
+51,Ravi Jaipuria,management,,qa,False,18,18,15,1881.04,1887.72,15
+52,Anand Shah,analyst,,qa,False,12,12,10,1889.26,1891.98,11
+53,Ravi Jaipuria,management,,qa,False,25,25,21,1894.22,1904.04,24
+54,Anand Shah,analyst,,qa,False,66,66,52,1910.85,1931.15,72
+55,Raj Gandhi,management,,qa,False,24,24,22,1936.96,1945.26,24
+56,Anand Shah,analyst,,qa,False,21,22,11,1947.44,1951.64,12
+57,Ravi Jaipuria,management,,qa,False,22,22,14,1952.54,1958.74,14
+58,Moderator,moderator,,qa,False,16,16,11,1973.54,1976.72,11
+59,Harit Kapoor,analyst,,qa,False,98,99,98,1980.92,2010.85,103
+60,Ravi Jaipuria,management,,qa,False,74,74,50,2012.39,2038.1,52
+61,Harit Kapoor,analyst,,qa,False,47,48,43,2041.34,2060.95,49
+62,Ravi Jaipuria,management,,qa,False,57,59,28,2062.75,2088.45,36
+63,Moderator,moderator,,qa,False,17,17,15,2091.75,2099.55,15
+64,Latika Chopra,analyst,,qa,False,95,96,93,2103.71,2142.3,102
+65,Ravi Jaipuria,management,,qa,False,157,158,127,2143.93,2212.81,168
+66,Latika Chopra,analyst,,qa,False,71,71,64,2218.72,2250.49,80
+67,Ravi Jaipuria,management,,qa,False,71,71,54,2250.49,2272.99,62
+68,Moderator,moderator,,qa,False,17,17,17,2281.54,2287.12,17
+69,Percy Panthaki,analyst,,qa,False,186,194,183,2288.81,2363.97,195
+70,Ravi Jaipuria,management,,qa,False,43,45,30,2372.32,2384.38,31
+71,Percy Panthaki,analyst,,qa,False,25,25,24,2387.5,2397.87,25
+72,Ravi Jaipuria,management,,qa,False,125,128,90,2397.87,2448.2,100
+73,Percy Panthaki,analyst,,qa,False,63,65,59,2450.16,2469.92,63
+74,Ravi Jaipuria,management,,qa,False,80,80,57,2473.81,2498.06,63
+75,Percy Panthaki,analyst,,qa,False,118,119,119,2498.06,2549.8,120
+76,Ravi Jaipuria,management,,qa,False,85,85,64,2550.54,2578.14,72
+77,Moderator,moderator,,qa,False,16,16,11,2588.15,2591.65,13
+78,Jay Doshi,analyst,,qa,False,102,101,86,2595.88,2639.53,111
+79,Ravi Jaipuria,management,,qa,False,51,51,4,2642.88,2644.08,4
+80,Jay Doshi,analyst,,qa,False,42,44,41,2661.25,2674.65,46
+81,Ravi Jaipuria,management,,qa,False,39,41,23,2675.92,2686.16,26
+82,Jay Doshi,analyst,,qa,False,65,65,61,2689.39,2722.84,77
+83,Ravi Jaipuria,management,,qa,False,41,41,14,2735.21,2740.5,14
+84,Jay Doshi,analyst,,qa,False,82,84,76,2741.6,2778.4,90
+85,Ravi Jaipuria,management,,qa,False,81,81,42,2781.55,2806.39,53
+86,Moderator,moderator,,qa,False,17,18,18,2826.9,2837.95,18
+87,Robert Marshall-Lee,analyst,,qa,False,65,65,61,2841.4,2862.06,61
+88,Ravi Jaipuria,management,,qa,False,59,59,50,2864.13,2890.81,52
+89,Robert Marshall-Lee,analyst,,qa,False,22,22,16,2895.39,2900.03,16
+90,Ravi Jaipuria,management,,qa,False,77,78,46,2900.41,2934.08,67
+91,Moderator,moderator,,qa,False,17,17,11,2945.96,2949.62,13
+92,Arjav Jain,analyst,,qa,False,39,39,32,2974.27,2988.75,35
+93,Ravi Jaipuria,management,,qa,False,85,85,49,2997.2,3023.49,64
+94,Arjav Jain,analyst,,qa,False,32,32,30,3030.38,3048.41,34
+95,Ravi Jaipuria,management,,qa,False,120,120,90,3048.99,3097.72,111
+96,Arjav Jain,analyst,,qa,False,8,8,1,,,0
+97,Ravi Jaipuria,management,,qa,False,10,11,7,3108.57,3111.19,10
+98,Moderator,moderator,,qa,False,32,34,34,3129.27,3139.98,34
+99,Raj Gandhi,management,,qa,False,107,107,69,3141.85,3166.43,70

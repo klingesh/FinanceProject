@@ -1,0 +1,64 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Annamalai Jayaraj,host,,prepared,False,80,81,61,3.64,26.34,65
+1,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",prepared,True,1468,1504,1450,30.75,826.05,1529
+2,Annamalai Jayaraj,host,,qa,False,25,27,27,827.46,848.03,55
+3,Pramod Amte,analyst,,qa,False,75,78,75,850.69,877.93,75
+4,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,118,121,112,890.52,948.44,123
+5,Pramod Amte,analyst,,qa,False,68,68,64,951.17,975.65,68
+6,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,142,143,140,976.75,1040.98,145
+7,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,28,28,27,1041.59,1054.39,31
+8,Pramod Amte,analyst,,qa,False,6,6,6,1054.68,1056.92,6
+9,Annamalai Jayaraj,host,,qa,False,26,26,23,1060.27,1081.09,30
+10,Sriram,analyst,,qa,False,54,54,53,1088.13,1107.11,54
+11,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,123,123,115,1109.45,1175.08,116
+12,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,112,112,108,1180.26,1227.49,114
+13,Sriram,analyst,,qa,False,18,19,18,1227.49,1235.38,20
+14,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,98,98,96,1238.58,1281.22,99
+15,Sriram,analyst,,qa,False,4,4,4,1283.07,1283.69,4
+16,Annamalai Jayaraj,host,,qa,False,11,11,9,1284.89,1289.35,11
+17,Chandrakant,analyst,,qa,False,6,6,4,1291.95,1293.93,5
+18,Annamalai Jayaraj,host,,qa,False,5,5,4,1294.95,1295.85,4
+19,Chandrakant,analyst,,qa,False,39,39,37,1296.75,1312.13,42
+20,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,137,137,133,1312.13,1382.34,136
+21,Chandrakant,analyst,,qa,False,57,57,55,1383.37,1405.65,56
+22,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,21,21,21,1412.81,1425.02,21
+23,Chandrakant,analyst,,qa,False,3,3,1,,,0
+24,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,80,80,78,1427.72,1456.73,78
+25,Chandrakant,analyst,,qa,False,8,8,6,1457.83,1459.17,6
+26,Annamalai Jayaraj,host,,qa,False,52,52,45,1460.13,1488.55,54
+27,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,106,107,101,1491.45,1546.56,103
+28,Annamalai Jayaraj,host,,qa,False,95,96,86,1549.04,1592.73,105
+29,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,33,33,32,1594.82,1609.32,32
+30,Annamalai Jayaraj,host,,qa,False,30,30,28,1611.55,1622.87,28
+31,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,51,51,47,1625.55,1648.73,48
+32,Annamalai Jayaraj,host,,qa,False,73,78,64,1651.84,1705.72,72
+33,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,7,7,7,1710.45,1713.39,7
+34,Annamalai Jayaraj,host,,qa,False,20,20,20,1716.12,1724.82,20
+35,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,5,5,5,1726.53,1728.33,5
+36,Annamalai Jayaraj,host,,qa,False,19,19,19,1728.79,1734.57,21
+37,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,79,79,78,1734.81,1772.4,81
+38,Annamalai Jayaraj,host,,qa,False,27,27,27,1773.9,1784.12,27
+39,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,200,200,195,1785.37,1879.35,212
+40,Annamalai Jayaraj,host,,qa,False,46,46,45,1881.68,1904.7,46
+41,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,220,220,212,1907.11,2004.69,215
+42,Annamalai Jayaraj,host,,qa,False,49,50,49,2006.36,2023.73,49
+43,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,130,131,125,2026.52,2094.93,125
+44,Annamalai Jayaraj,host,,qa,False,46,46,38,2097.85,2119.52,42
+45,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,78,78,75,2122.27,2161.07,76
+46,Annamalai Jayaraj,host,,qa,False,40,40,40,2161.45,2179.71,40
+47,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,133,133,130,2181.84,2247.96,133
+48,Annamalai Jayaraj,host,,qa,False,12,12,12,2249.92,2254.77,12
+49,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,74,74,74,2254.77,2288.02,76
+50,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,21,21,20,2290.15,2299.09,20
+51,Annamalai Jayaraj,host,,qa,False,12,12,9,2301.07,2304.37,11
+52,Laxminarayan,analyst,,qa,False,156,156,139,2308.74,2376.3,144
+53,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,137,137,136,2376.3,2442.18,142
+54,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,94,94,92,2443.44,2484.55,94
+55,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,64,65,63,2485.55,2512.59,67
+56,Laxminarayan,analyst,,qa,False,13,13,12,2517.47,2523.57,14
+57,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,177,177,167,2534.17,2612.15,172
+58,Annamalai Jayaraj,host,,qa,False,21,21,21,2612.75,2618.93,21
+59,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,98,98,93,2620.97,2668.44,97
+60,Annamalai Jayaraj,host,,qa,False,31,32,28,2669.18,2677.84,31
+61,Karin Gilges,management,"CHIEF FINANCIAL OFFICER,",qa,True,2,2,2,,,0
+62,Guruprasad Mudlapur,management,"MANAGING DIRECTOR AND CHIEF TECHNOLOGY OFFICER, BOSCH LIMITED",qa,True,46,47,4,2679.3,2681.82,4

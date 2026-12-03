@@ -1,0 +1,39 @@
+item,value
+companies in the universe,84.0
+NSE announcements kept (call related),3147.0
+recording letters listed,488.0
+transcript filings listed,477.0
+recording letters parsed,486.0
+recording letters about results calls,397.0
+company-quarters,504.0
+candidates status direct,171.0
+candidates status page_no_media,166.0
+candidates status no_letter,105.0
+candidates status no_link,31.0
+candidates status not_results_call,31.0
+direct links from letters,143.0
+direct links from company pages,28.0
+recordings downloaded ok,138.0
+recording downloads failed,33.0
+recordings GB,8.08
+audio hours transcribed,131.9
+transcription wall hours,3.62
+transcription speed x real time,36.5
+calls transcribed,138.0
+calls aligned,129.0
+calls passing S5,125.0
+median coverage %,90.0
+median WER % (all aligned calls),18.2
+calls with start time found,108.0
+calls with start time unknown,30.0
+sample calls day 0 = call date,35.0
+sample calls day 0 = next day,90.0
+speaker-sections with features,355.0
+speakers with features,76.0
+speaker-sections with z-scores,263.0
+sample calls,125.0
+sample companies,31.0
+calls with Q&A stress,86.0
+calls with prepared stress,88.0
+calls with Q&A tone,120.0
+"calls with CAR[2,20]",107.0

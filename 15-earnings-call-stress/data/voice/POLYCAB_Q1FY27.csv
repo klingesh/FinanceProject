@@ -1,0 +1,3 @@
+call_id,speaker,section,title,turns,aligned_seconds,eligible,speech_seconds,pause_seconds,voiced_frames,pitch_level_hz,pitch_var_st,pause_share,speech_rate_wps,loudness_sd_db,jitter_local_pct
+POLYCAB_Q1FY27,Niyant Maru,prepared,CHIEF FINANCIAL OFFICER POLYCAB INDIA LIMITED,1,217.57,True,217.57,57.21,2164.0,169.7056274847714,5.064743271023288,0.26294985521901,1.396857071588925,10.872213363647461,2.4251703219598078
+POLYCAB_Q1FY27,Niyant Maru,qa,CHIEF FINANCIAL OFFICER POLYCAB INDIA LIMITED,1,13.74,False,,,,,,,,,

@@ -1,0 +1,131 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,98,99,96,0.0,34.91,101
+1,Subir Sen,management,"HEAD, INVESTOR RELATIONS ,",prepared,False,197,199,194,36.85,110.56,198
+2,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",prepared,True,2422,2497,2406,111.02,1266.02,2512
+3,Moderator,moderator,,qa,False,35,37,35,1268.71,1311.16,93
+4,Pinakin,analyst,,qa,False,38,38,36,1312.59,1324.09,38
+5,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,219,219,197,1325.58,1425.03,220
+6,Pinakin,analyst,,qa,False,3,3,0,,,0
+7,Moderator,moderator,,qa,False,22,22,20,1455.41,1461.03,22
+8,Sumangal Nevatia,analyst,,qa,False,101,101,95,1462.59,1502.34,100
+9,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,317,318,292,1503.35,1628.3,321
+10,Sumangal Nevatia,analyst,,qa,False,28,29,28,1630.7,1642.78,28
+11,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,63,63,56,1644.13,1665.45,73
+12,Sumangal Nevatia,analyst,,qa,False,23,23,23,1667.23,1673.63,25
+13,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,31,31,28,1675.32,1689.86,39
+14,Sumangal Nevatia,analyst,,qa,False,81,81,80,1695.54,1727.36,83
+15,Dev Ahuja,management,"CHIEF FINANCIAL OFFICER, NOVELIS INC.",qa,True,281,281,268,1728.9,1834.12,300
+16,Sumangal Nevatia,analyst,,qa,False,9,9,9,1836.28,1839.04,9
+17,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,2,2,2,,,0
+18,Moderator,moderator,,qa,False,17,17,16,1843.34,1848.8,17
+19,Jashandeep Singh Chadha,analyst,,qa,False,45,45,38,1850.95,1868.14,46
+20,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,65,67,64,1870.23,1910.57,80
+21,Jashandeep Singh Chadha,analyst,,qa,False,53,53,50,1913.44,1935.76,59
+22,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,142,143,136,1936.24,1988.37,148
+23,Jashandeep Singh Chadha,analyst,,qa,False,65,65,63,1990.61,2014.67,73
+24,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,120,120,114,2017.95,2068.74,126
+25,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,70,70,61,2074.89,2101.54,70
+26,Jashandeep Singh Chadha,analyst,,qa,False,44,44,38,2103.17,2116.97,47
+27,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,8,8,8,2117.52,2122.9,11
+28,Jashandeep Singh Chadha,analyst,,qa,False,12,12,11,2125.33,2128.71,12
+29,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,104,104,94,2135.68,2171.21,113
+30,Jashandeep Singh Chadha,analyst,,qa,False,12,12,7,2173.18,2174.88,8
+31,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,3,3,3,2175.5,2176.1,3
+32,Moderator,moderator,,qa,False,18,18,17,2177.5,2182.88,18
+33,Pallav Agarwal,analyst,,qa,False,45,47,38,2184.23,2198.77,51
+34,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,72,74,65,2200.08,2227.7,74
+35,Pallav Agarwal,analyst,,qa,False,53,55,55,2229.92,2250.41,63
+36,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,56,58,56,2250.55,2279.25,65
+37,Pallav Agarwal,analyst,,qa,False,49,51,45,2281.81,2298.89,55
+38,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,90,94,88,2300.28,2332.46,94
+39,Pallav Agarwal,analyst,,qa,False,7,7,5,2335.43,2336.97,5
+40,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,3,3,3,2337.45,2338.33,3
+41,Moderator,moderator,,qa,False,16,16,16,2340.84,2346.46,16
+42,Indrajit Agarwal,analyst,,qa,False,27,27,17,2348.38,2357.24,24
+43,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,37,37,30,2358.5,2371.65,34
+44,Indrajit Agarwal,analyst,,qa,False,36,37,36,2373.69,2387.37,37
+45,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,33,34,31,2388.43,2402.13,33
+46,Indrajit Agarwal,analyst,,qa,False,28,28,24,2406.75,2416.29,24
+47,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,43,44,42,2416.65,2429.77,42
+48,Indrajit Agarwal,analyst,,qa,False,41,41,31,2431.74,2445.54,37
+49,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,17,17,15,2452.36,2456.06,16
+50,Indrajit Agarwal,analyst,,qa,False,18,18,10,2457.02,2460.46,13
+51,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,2,2,2,,,0
+52,Moderator,moderator,,qa,False,17,17,17,2463.66,2469.06,17
+53,Satyadeep Jain,analyst,,qa,False,97,97,90,2470.22,2505.49,90
+54,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,171,170,161,2506.33,2569.13,176
+55,Satyadeep Jain,analyst,,qa,False,23,23,19,2570.48,2578.4,23
+56,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,76,76,72,2579.77,2609.68,81
+57,Satyadeep Jain,analyst,,qa,False,28,28,27,2611.79,2622.29,29
+58,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,8,8,6,2624.89,2627.27,6
+59,Satyadeep Jain,analyst,,qa,False,1,1,1,,,0
+60,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,49,49,47,2630.17,2649.77,49
+61,Satyadeep Jain,analyst,,qa,False,58,58,50,2651.7,2668.74,60
+62,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,60,60,49,2672.59,2692.1,55
+63,Satyadeep Jain,analyst,,qa,False,5,5,2,,,0
+64,Moderator,moderator,,qa,False,16,16,14,2699.73,2705.75,14
+65,Ashish Jain,analyst,,qa,False,41,41,41,2708.62,2721.5,41
+66,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,10,10,8,2722.74,2725.48,8
+67,Ashish Jain,analyst,,qa,False,7,7,6,2725.8,2728.31,6
+68,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,37,38,35,2728.99,2739.28,37
+69,Ashish Jain,analyst,,qa,False,29,29,22,2741.74,2751.75,25
+70,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,64,64,57,2753.08,2776.09,67
+71,Ashish Jain,analyst,,qa,False,17,18,16,2777.68,2781.88,17
+72,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,13,13,9,2782.14,2784.66,10
+73,Ashish Jain,analyst,,qa,False,2,2,2,,,0
+74,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,1,1,0,,,0
+75,Ashish Jain,analyst,,qa,False,39,39,38,2787.48,2804.16,39
+76,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,26,26,20,2804.36,2811.97,21
+77,Ashish Jain,analyst,,qa,False,6,6,6,2814.58,2816.72,10
+78,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,50,50,49,2817.26,2832.23,50
+79,Ashish Jain,analyst,,qa,False,10,10,4,2836.58,2837.5,4
+80,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,3,3,2,,,0
+81,Moderator,moderator,,qa,False,15,15,15,2840.32,2845.31,15
+82,Raashi,analyst,,qa,False,24,24,19,2846.76,2853.1,22
+83,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,24,24,21,2853.58,2861.34,21
+84,Raashi,analyst,,qa,False,17,18,13,2861.66,2871.54,17
+85,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,22,23,19,2873.47,2881.61,24
+86,Raashi,analyst,,qa,False,19,19,16,2886.86,2890.56,17
+87,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,10,10,7,2892.26,2894.76,7
+88,Raashi,analyst,,qa,False,2,2,0,,,0
+89,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,5,5,4,2898.7,2900.2,4
+90,Raashi,analyst,,qa,False,5,5,4,2901.48,2902.7,4
+91,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,11,13,10,2903.08,2907.94,13
+92,Raashi,analyst,,qa,False,5,5,5,2909.32,2910.36,5
+93,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,16,15,13,2910.96,2917.01,16
+94,Raashi,analyst,,qa,False,3,3,2,,,0
+95,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,2,2,2,,,0
+96,Moderator,moderator,,qa,False,16,16,15,2924.33,2928.99,16
+97,Ritesh Shah,analyst,,qa,False,26,26,25,2930.67,2937.41,26
+98,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,47,46,37,2939.49,2953.77,40
+99,Ritesh Shah,analyst,,qa,False,11,11,11,2956.68,2958.76,11
+100,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,45,46,44,2959.83,2977.96,49
+101,Ritesh Shah,analyst,,qa,False,25,26,25,2981.96,2991.42,25
+102,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,1,1,0,,,0
+103,Ritesh Shah,analyst,,qa,False,29,29,28,2992.46,3001.38,29
+104,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,60,61,60,3002.73,3026.46,61
+105,Ritesh Shah,analyst,,qa,False,76,76,70,3028.34,3053.77,76
+106,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,96,96,88,3054.68,3090.58,92
+107,Ritesh Shah,analyst,,qa,False,13,13,13,3092.56,3095.12,13
+108,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,3,3,2,,,0
+109,Moderator,moderator,,qa,False,17,17,17,3099.25,3105.65,17
+110,Rahul Gupta,analyst,,qa,False,39,39,34,3108.29,3119.79,35
+111,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,68,68,65,3120.53,3147.24,67
+112,Rahul Gupta,analyst,,qa,False,62,62,58,3147.66,3175.79,63
+113,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,36,37,34,3176.5,3192.61,39
+114,Rahul Gupta,analyst,,qa,False,36,37,31,3199.02,3210.44,32
+115,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,1,1,1,,,0
+116,Rahul Gupta,analyst,,qa,False,13,13,11,3214.65,3217.79,12
+117,Moderator,moderator,,qa,False,17,17,16,3218.73,3226.62,19
+118,Jashandeep Singh Chadha,analyst,,qa,False,42,43,42,3228.09,3245.62,46
+119,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,88,88,73,3248.05,3280.68,90
+120,Jashandeep Singh Chadha,analyst,,qa,False,48,48,43,3282.42,3300.12,50
+121,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,99,100,96,3300.56,3335.21,101
+122,Jashandeep Chadha,analyst,,qa,False,91,91,80,3337.02,3373.14,86
+123,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,141,143,142,3373.74,3429.92,150
+124,Jashandeep Singh Chadha,analyst,,qa,False,44,44,39,3431.78,3443.5,44
+125,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,20,20,18,3445.56,3452.16,21
+126,Jashandeep Singh Chadha,analyst,,qa,False,11,11,4,3453.09,3454.29,4
+127,Moderator,moderator,,qa,False,36,36,35,3454.61,3471.21,36
+128,Satish Pai,management,"MANAGING DIRECTOR, HINDALCO INDUSTRIES LIMITED",qa,True,83,83,81,3471.97,3504.0,85
+129,Moderator,moderator,,qa,False,28,28,28,3506.15,3515.05,28

@@ -1,0 +1,137 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,100,101,97,0.62,34.9,99
+1,Mohit Kumar,host,,prepared,False,79,80,72,35.65,67.18,79
+2,Satyaprakash Dash,management,,prepared,False,128,130,112,71.0,128.52,139
+3,R. K. Tyagi,management,,prepared,False,1799,1814,1572,131.09,1358.9,1855
+4,Moderator,moderator,,qa,False,10,10,10,1363.42,1365.76,10
+5,R.K. Tyagi,analyst,,qa,False,3,3,3,1366.9,1367.7,3
+6,Moderator,moderator,,qa,False,31,31,30,1368.44,1398.46,87
+7,Mahesh Patil,analyst,,qa,False,75,75,71,1400.51,1429.15,73
+8,R.K. Tyagi,analyst,,qa,False,367,369,358,1434.58,1636.02,387
+9,Mahesh Patil,analyst,,qa,False,44,44,40,1637.96,1657.05,44
+10,R.K. Tyagi,analyst,,qa,False,162,162,159,1660.35,1744.32,166
+11,Mahesh Patil,analyst,,qa,False,19,19,17,1744.52,1754.5,28
+12,R.K. Tyagi,analyst,,qa,False,98,99,95,1759.03,1810.32,99
+13,Mahesh Patil,analyst,,qa,False,6,6,6,1812.78,1814.1,6
+14,Moderator,moderator,,qa,False,15,15,14,1816.18,1821.27,15
+15,Puneet,analyst,,qa,False,39,39,34,1823.53,1835.39,39
+16,R.K. Tyagi,analyst,,qa,False,132,132,123,1838.4,1905.88,134
+17,Puneet,analyst,,qa,False,2,2,2,,,0
+18,R.K. Tyagi,analyst,,qa,False,44,44,43,1909.84,1928.02,43
+19,Puneet,analyst,,qa,False,29,29,29,1929.75,1939.79,29
+20,R.K. Tyagi,analyst,,qa,False,6,6,5,1943.62,1945.74,6
+21,G. Ravisankar,analyst,,qa,False,6,6,6,1945.74,1948.26,6
+22,Puneet,analyst,,qa,False,39,40,38,1948.92,1964.66,40
+23,G. Ravisankar,analyst,,qa,False,72,72,65,1966.31,1993.59,72
+24,Puneet,analyst,,qa,False,15,15,13,1995.44,2001.9,15
+25,R.K. Tyagi,analyst,,qa,False,3,3,3,2005.76,2006.56,3
+26,Puneet,analyst,,qa,False,2,2,2,,,0
+27,R.K. Tyagi,analyst,,qa,False,71,71,47,2009.22,2044.19,103
+28,Puneet,analyst,,qa,False,27,27,27,2046.86,2055.59,29
+29,G. Ravisankar,analyst,,qa,False,4,4,4,2060.25,2062.33,4
+30,R.K. Tyagi,analyst,,qa,False,38,38,38,2062.67,2079.59,38
+31,Puneet,analyst,,qa,False,12,12,8,2080.69,2082.85,8
+32,Moderator,moderator,,qa,False,18,18,17,2085.51,2102.6,53
+33,Ketan Jain,analyst,,qa,False,46,47,45,2104.33,2122.9,47
+34,G. Ravisankar,analyst,,qa,False,103,104,99,2126.81,2163.39,102
+35,Ketan Jain,analyst,,qa,False,38,40,39,2164.97,2178.83,40
+36,R.K. Tyagi,analyst,,qa,False,79,81,79,2181.88,2219.08,80
+37,Ketan Jain,analyst,,qa,False,25,27,23,2220.56,2227.28,24
+38,R.K. Tyagi,analyst,,qa,False,2,2,1,,,0
+39,Ketan Jain,analyst,,qa,False,26,26,23,2228.84,2239.88,26
+40,R.K. Tyagi,analyst,,qa,False,135,135,106,2242.81,2300.41,134
+41,Ketan Jain,analyst,,qa,False,10,10,9,2301.85,2305.19,9
+42,Moderator,moderator,,qa,False,19,19,19,2305.41,2309.83,19
+43,Ketan Jain,analyst,,qa,False,1,1,1,,,0
+44,Moderator,moderator,,qa,False,19,19,17,2310.71,2318.88,19
+45,Dhruv Muchhal,analyst,,qa,False,44,44,39,2320.04,2332.42,41
+46,R.K. Tyagi,analyst,,qa,False,8,8,4,2335.91,2337.27,7
+47,Moderator,moderator,,qa,False,12,12,8,2338.63,2341.17,8
+48,Dhruv Muchhal,analyst,,qa,False,44,44,41,2343.39,2355.97,41
+49,G. Ravisankar,analyst,,qa,False,48,49,42,2358.89,2379.86,45
+50,Dhruv Muchhal,analyst,,qa,False,12,12,12,2381.35,2385.53,12
+51,G. Ravisankar,analyst,,qa,False,1,1,1,,,0
+52,Dhruv Muchhal,analyst,,qa,False,93,95,87,2387.26,2425.02,97
+53,R.K. Tyagi,analyst,,qa,False,24,24,22,2433.65,2440.19,22
+54,Dhruv Muchhal,analyst,,qa,False,9,9,9,2442.03,2444.97,9
+55,R.K. Tyagi,analyst,,qa,False,52,52,50,2445.45,2474.64,52
+56,Dhruv Muchhal,analyst,,qa,False,50,50,42,2475.69,2493.07,51
+57,R.K. Tyagi,analyst,,qa,False,16,16,13,2495.71,2501.38,15
+58,Dhruv Muchhal,analyst,,qa,False,15,15,15,2504.08,2508.32,15
+59,R.K. Tyagi,analyst,,qa,False,12,12,6,2510.71,2514.01,7
+60,Dhruv Muchhal,analyst,,qa,False,12,12,8,2516.05,2517.89,8
+61,Moderator,moderator,,qa,False,17,18,16,2519.87,2526.03,17
+62,Atul Tiwari,analyst,,qa,False,83,83,67,2527.31,2559.75,81
+63,R.K. Tyagi,analyst,,qa,False,95,95,83,2563.22,2604.52,95
+64,Atul Tiwari,analyst,,qa,False,20,20,19,2606.16,2614.5,19
+65,R.K. Tyagi,analyst,,qa,False,33,33,25,2618.51,2631.03,29
+66,Atul Tiwari,analyst,,qa,False,10,10,7,2633.84,2638.2,11
+67,Moderator,moderator,,qa,False,8,8,1,,,0
+68,Atul Tiwari,analyst,,qa,False,24,24,16,2640.12,2647.0,20
+69,G. Ravisankar,analyst,,qa,False,2,2,2,,,0
+70,R.K. Tyagi,analyst,,qa,False,2,2,0,,,0
+71,G. Ravisankar,analyst,,qa,False,2,2,0,,,0
+72,Atul Tiwari,analyst,,qa,False,1,1,0,,,0
+73,Moderator,moderator,,qa,False,12,12,12,2656.22,2659.74,12
+74,Sumit Kishore,analyst,,qa,False,69,69,62,2662.8,2687.12,69
+75,G. Ravisankar,analyst,,qa,False,15,15,14,2688.05,2693.15,14
+76,Moderator,moderator,,qa,False,11,11,11,2693.21,2696.31,11
+77,Sumit Kishore,analyst,,qa,False,3,3,3,2697.27,2698.11,3
+78,G. Ravisankar,analyst,,qa,False,1,1,1,,,0
+79,Moderator,moderator,,qa,False,1,1,0,,,0
+80,Sumit Kishore,analyst,,qa,False,61,61,59,2703.73,2729.35,61
+81,R.K. Tyagi,analyst,,qa,False,60,60,54,2739.52,2773.58,57
+82,Sumit Kishore,analyst,,qa,False,16,16,15,2776.71,2783.52,15
+83,R.K. Tyagi,analyst,,qa,False,9,9,9,2791.14,2793.54,9
+84,G. Ravisankar,analyst,,qa,False,4,4,1,,,0
+85,R.K. Tyagi,analyst,,qa,False,24,24,20,2796.28,2804.66,22
+86,G. Ravisankar,analyst,,qa,False,1,1,0,,,0
+87,R.K. Tyagi,analyst,,qa,False,10,10,10,2804.82,2808.54,10
+88,G. Ravisankar,analyst,,qa,False,1,1,0,,,0
+89,R.K. Tyagi,analyst,,qa,False,6,6,5,2808.9,2810.26,6
+90,Sumit Kishore,analyst,,qa,False,8,8,1,,,0
+91,Moderator,moderator,,qa,False,30,30,28,2812.51,2825.11,31
+92,Nikhil Nigania,analyst,,qa,False,45,45,42,2827.4,2841.94,53
+93,R.K. Tyagi,analyst,,qa,False,18,18,16,2845.24,2855.42,17
+94,Nikhil Nigania,analyst,,qa,False,3,3,2,,,0
+95,R.K. Tyagi,analyst,,qa,False,34,34,34,2857.36,2872.34,34
+96,Nikhil Nigania,analyst,,qa,False,13,13,13,2874.52,2878.46,13
+97,R.K. Tyagi,analyst,,qa,False,27,27,27,2881.33,2892.25,27
+98,Nikhil Nigania,analyst,,qa,False,8,8,4,2894.9,2896.56,4
+99,Moderator,moderator,,qa,False,10,10,10,2898.8,2901.72,10
+100,Nikhil Nigania,analyst,,qa,False,1,1,0,,,0
+101,Moderator,moderator,,qa,False,12,12,11,2905.0,2909.0,12
+102,Apoorva Bahadur,analyst,,qa,False,64,64,64,2912.56,2935.76,64
+103,R.K. Tyagi,analyst,,qa,False,88,87,85,2941.02,2984.15,85
+104,Apoorva Bahadur,analyst,,qa,False,8,8,6,2987.67,2989.17,6
+105,R.K. Tyagi,analyst,,qa,False,52,50,49,2989.49,3013.3,50
+106,Apoorva Bahadur,analyst,,qa,False,5,5,4,3014.59,3015.33,4
+107,R.K. Tyagi,analyst,,qa,False,4,4,3,3017.69,3021.29,5
+108,Apoorva Bahadur,analyst,,qa,False,2,2,2,,,0
+109,Moderator,moderator,,qa,False,12,12,11,3031.06,3033.82,11
+110,Bharani,analyst,,qa,False,63,63,57,3040.54,3067.4,65
+111,R.K. Tyagi,analyst,,qa,False,453,453,422,3070.68,3308.39,479
+112,G. Ravisankar,analyst,,qa,False,320,321,296,3315.66,3424.5,314
+113,Bharani,analyst,,qa,False,3,4,3,3426.43,3427.31,3
+114,Moderator,moderator,,qa,False,20,20,20,3429.88,3436.49,20
+115,Anuj Upadhyay,analyst,,qa,False,90,91,79,3439.71,3471.95,96
+116,R.K. Tyagi,analyst,,qa,False,114,115,107,3476.46,3534.13,115
+117,Moderator,moderator,,qa,False,14,14,13,3543.23,3547.49,14
+118,Mahesh Patil,analyst,,qa,False,29,29,19,3551.69,3558.61,23
+119,R.K. Tyagi,analyst,,qa,False,3,3,1,,,0
+120,Mahesh Patil,analyst,,qa,False,4,4,2,,,0
+121,G. Ravisankar,analyst,,qa,False,2,2,0,,,0
+122,R.K. Tyagi,analyst,,qa,False,9,9,4,3572.84,3575.34,4
+123,G. Ravisankar,analyst,,qa,False,3,3,0,,,0
+124,R.K. Tyagi,analyst,,qa,False,12,12,2,,,0
+125,Mahesh Patil,analyst,,qa,False,20,21,18,3586.53,3592.23,19
+126,R.K. Tyagi,analyst,,qa,False,27,27,24,3595.27,3609.17,27
+127,Mahesh Patil,analyst,,qa,False,3,3,3,3610.61,3611.49,3
+128,R.K. Tyagi,analyst,,qa,False,15,15,14,3614.36,3620.34,14
+129,Mahesh Patil,analyst,,qa,False,39,38,32,3623.59,3642.66,36
+130,R.K. Tyagi,analyst,,qa,False,5,5,4,3647.85,3649.05,5
+131,G. Ravisankar,analyst,,qa,False,73,72,62,3667.05,3696.4,66
+132,Mahesh Patil,analyst,,qa,False,2,2,2,,,0
+133,Moderator,moderator,,qa,False,31,31,31,3704.35,3712.61,31
+134,R.K. Tyagi,analyst,,qa,False,189,188,181,3716.28,3825.39,193
+135,Moderator,moderator,,qa,False,28,28,28,3826.22,3835.14,28

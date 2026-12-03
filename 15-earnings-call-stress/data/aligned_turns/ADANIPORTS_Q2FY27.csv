@@ -1,0 +1,105 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,100,101,93,0.0,35.41,100
+1,Pallav Agarwal,host,,prepared,False,91,92,85,37.08,67.9,90
+2,Rahul Agarwal,management,"HEAD, INVESTOR RELATIONS AND ESG",prepared,False,35,36,35,69.53,82.45,35
+3,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,prepared,True,528,546,509,84.61,350.22,556
+4,Pallav Agarwal,host,,prepared,False,13,13,11,352.02,355.6,12
+5,Moderator,moderator,,qa,False,27,29,29,357.3,386.23,84
+6,Alok Deora,analyst,,qa,False,154,154,149,387.64,455.27,155
+7,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,6,6,6,457.35,458.91,6
+8,Alok Deora,analyst,,qa,False,2,2,0,,,0
+9,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,3,3,0,,,0
+10,Alok Deora,analyst,,qa,False,7,7,7,460.33,462.47,7
+11,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,7,7,7,462.47,463.85,7
+12,Alok Deora,analyst,,qa,False,1,1,0,,,0
+13,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,251,254,249,464.37,582.85,260
+14,Alok Deora,analyst,,qa,False,2,2,2,,,0
+15,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,149,149,134,585.97,645.46,148
+16,Alok Deora,analyst,,qa,False,31,30,27,647.2,660.7,27
+17,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,1,1,0,,,0
+18,Alok Deora,analyst,,qa,False,32,32,32,661.59,675.45,32
+19,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,223,221,199,678.12,781.15,202
+20,Alok Deora,analyst,,qa,False,1,1,0,,,0
+21,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,89,89,86,781.15,815.33,88
+22,Alok Deora,analyst,,qa,False,19,19,17,817.84,825.56,17
+23,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,144,143,140,826.75,878.86,140
+24,Alok Deora,analyst,,qa,False,10,10,8,880.58,882.78,9
+25,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+26,Moderator,moderator,,qa,False,18,18,18,886.38,895.15,18
+27,Achal Lohade,analyst,,qa,False,82,82,72,897.63,927.68,79
+28,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,9,9,9,929.15,933.7,9
+29,Achal Lohade,analyst,,qa,False,1,1,0,,,0
+30,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,199,198,196,933.7,1017.78,198
+31,Rahul Agarwal,management,"HEAD, INVESTOR RELATIONS AND ESG",qa,False,82,81,77,1018.64,1046.06,80
+32,Achal Lohade,analyst,,qa,False,57,58,54,1048.79,1069.43,55
+33,Rahul Agarwal,management,"HEAD, INVESTOR RELATIONS AND ESG",qa,False,32,32,31,1071.36,1082.11,31
+34,Achal Lohade,analyst,,qa,False,90,89,85,1083.78,1111.7,88
+35,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,167,166,160,1113.49,1179.77,165
+36,Achal Lohade,analyst,,qa,False,33,33,30,1183.13,1197.45,33
+37,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,95,97,95,1198.61,1236.94,96
+38,Achal Lohade,analyst,,qa,False,13,13,13,1239.14,1241.74,13
+39,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+40,Moderator,moderator,,qa,False,16,16,14,1246.16,1251.04,14
+41,Parash Jain,analyst,,qa,False,78,78,73,1252.9,1288.42,77
+42,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,4,4,3,1290.8,1291.56,3
+43,Parash Jain,analyst,,qa,False,8,8,0,,,0
+44,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,471,474,451,1294.28,1475.0,468
+45,Parash Jain,analyst,,qa,False,73,73,62,1476.54,1505.94,64
+46,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,98,98,90,1508.48,1543.84,96
+47,Parash Jain,analyst,,qa,False,91,91,85,1545.81,1578.2,86
+48,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,810,814,761,1579.78,1900.45,788
+49,Parash Jain,analyst,,qa,False,12,12,11,1902.65,1906.11,11
+50,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+51,Moderator,moderator,,qa,False,16,16,16,1911.23,1918.61,16
+52,Manish Somaiya,analyst,,qa,False,52,52,50,1921.46,1944.6,52
+53,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,50,50,49,1946.64,1968.02,51
+54,Manish Somaiya,analyst,,qa,False,105,106,105,1969.58,2024.25,109
+55,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,501,504,456,2025.79,2226.34,478
+56,Manish Somaiya,analyst,,qa,False,72,71,70,2227.8,2263.11,72
+57,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,270,272,254,2263.45,2365.83,274
+58,Manish Somaiya,analyst,,qa,False,21,21,21,2368.36,2378.73,21
+59,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,8,8,8,2379.56,2381.94,8
+60,Moderator,moderator,,qa,False,16,16,16,2383.46,2390.85,16
+61,Aritra Banerjee,analyst,,qa,False,57,57,12,2413.0,2417.44,15
+62,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,68,67,55,2423.83,2448.87,57
+63,Aritra Banerjee,analyst,,qa,False,53,53,46,2452.36,2470.66,57
+64,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,79,79,53,2472.14,2510.23,56
+65,Aritra Banerjee,analyst,,qa,False,48,48,42,2513.48,2533.05,45
+66,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,74,76,58,2534.7,2560.67,60
+67,Aritra Banerjee,analyst,,qa,False,70,72,2,,,0
+68,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,286,290,132,2587.33,2708.12,144
+69,Aritra Banerjee,analyst,,qa,False,22,22,20,2710.83,2716.93,22
+70,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,7,7,7,2717.62,2719.7,7
+71,Moderator,moderator,,qa,False,17,17,17,2721.37,2728.11,17
+72,Vishal Mehta,analyst,,qa,False,60,60,59,2730.77,2757.08,64
+73,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,392,398,387,2758.06,2946.1,398
+74,Vishal Mehta,analyst,,qa,False,35,35,30,2950.07,2969.91,44
+75,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,11,11,10,2973.27,2976.31,10
+76,Vishal Mehta,analyst,,qa,False,46,46,44,2982.16,3005.21,48
+77,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,9,9,9,3006.0,3008.62,10
+78,Vishal Mehta,analyst,,qa,False,6,6,6,3011.12,3013.99,6
+79,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+80,Moderator,moderator,,qa,False,16,16,14,3017.13,3024.75,17
+81,Koundinya Nimmagadda,analyst,,qa,False,38,40,37,3026.3,3040.1,38
+82,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,70,70,51,3043.52,3070.07,53
+83,Koundinya Nimmagadda,analyst,,qa,False,96,95,84,3073.97,3105.7,90
+84,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,93,93,85,3107.36,3140.26,90
+85,Koundinya Nimmagadda,analyst,,qa,False,92,92,78,3142.81,3174.39,85
+86,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,219,222,201,3175.88,3275.1,210
+87,Koundinya Nimmagadda,analyst,,qa,False,15,15,13,3276.91,3288.85,13
+88,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,41,41,17,3292.93,3298.52,18
+89,Koundinya Nimmagadda,analyst,,qa,False,10,10,10,3305.09,3306.79,10
+90,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+91,Moderator,moderator,,qa,False,16,16,16,3309.76,3316.16,16
+92,Baiju Joshi,analyst,,qa,False,61,65,60,3318.69,3338.78,63
+93,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,208,208,204,3339.82,3421.1,209
+94,Baiju Joshi,analyst,,qa,False,50,51,49,3424.14,3441.58,52
+95,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,73,72,69,3442.5,3468.16,70
+96,Baiju Joshi,analyst,,qa,False,8,8,5,3470.18,3472.2,5
+97,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,9,9,7,3473.62,3475.86,7
+98,Baiju Joshi,analyst,,qa,False,6,6,6,3477.15,3478.27,6
+99,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,42,42,39,3478.63,3493.0,45
+100,Baiju Joshi,analyst,,qa,False,6,6,5,3494.34,3498.82,5
+101,Moderator,moderator,,qa,False,5,5,0,,,0
+102,Ashwani Gupta,management,WHOLE-TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,120,120,114,3501.64,3554.98,123
+103,Moderator,moderator,,qa,False,26,26,25,3557.28,3565.7,26

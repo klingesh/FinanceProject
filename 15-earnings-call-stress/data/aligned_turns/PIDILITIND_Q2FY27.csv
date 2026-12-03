@@ -1,0 +1,54 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,90,92,87,2.67,40.73,92
+1,Arun Baid,host,,prepared,False,78,79,11,67.66,71.96,16
+2,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,prepared,True,456,463,422,72.62,326.92,487
+3,Moderator,moderator,,qa,False,23,25,24,330.28,363.97,80
+4,Abneesh Roy,analyst,,qa,False,85,86,75,367.83,399.95,79
+5,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,1131,1136,932,405.31,777.38,1034
+6,Abneesh Roy,analyst,,qa,False,113,115,55,779.78,802.36,60
+7,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,218,219,201,821.01,894.07,228
+8,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,144,144,138,896.71,959.02,140
+9,Abneesh Roy,analyst,,qa,False,73,73,69,961.54,990.17,73
+10,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,448,455,398,991.16,1133.83,457
+11,Moderator,moderator,,qa,False,14,14,0,,,0
+12,Anand Naresh Shah,analyst,,qa,False,54,54,11,1153.7,1180.37,21
+13,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,165,166,162,1183.52,1259.98,167
+14,Anand Naresh Shah,analyst,,qa,False,31,31,20,1260.68,1266.32,22
+15,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,104,103,84,1270.71,1305.1,110
+16,Anand Naresh Shah,analyst,,qa,False,47,48,44,1308.02,1322.98,49
+17,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,4,4,3,1323.71,1324.73,3
+18,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,3,3,2,,,0
+19,Moderator,moderator,,qa,False,12,12,1,,,0
+20,Sonali Salgaonkar,analyst,,qa,False,83,84,4,1335.12,1336.46,6
+21,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,657,658,541,1372.6,1593.24,602
+22,Sonali Salgaonkar,analyst,,qa,False,58,58,44,1598.66,1619.48,50
+23,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,110,110,101,1620.73,1662.82,101
+24,Moderator,moderator,,qa,False,13,13,12,1667.76,1683.52,30
+25,Jay Doshi,analyst,,qa,False,72,73,60,1688.02,1719.45,77
+26,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,529,534,380,1722.38,1887.66,413
+27,Kavinder Singh,management,JOINT MANAGING DIRECTOR –,qa,True,280,279,237,1891.07,2000.26,250
+28,Moderator,moderator,,qa,False,12,12,10,2002.39,2015.23,27
+29,Pratik Gothi,analyst,,qa,False,23,24,24,2024.58,2033.8,24
+30,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,136,138,118,2037.42,2087.74,133
+31,Pratik Gothi,analyst,,qa,False,29,29,24,2090.0,2104.4,27
+32,Kavinder Singh,management,JOINT MANAGING DIRECTOR –,qa,True,390,392,377,2106.36,2282.74,409
+33,Moderator,moderator,,qa,False,17,17,16,2286.0,2299.68,24
+34,Keyur Pandya,analyst,,qa,False,105,105,29,2303.96,2338.51,34
+35,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,704,710,660,2357.89,2581.83,715
+36,Keyur Pandya,analyst,,qa,False,94,98,71,2583.29,2619.23,92
+37,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,156,157,72,2621.91,2666.14,87
+38,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,88,88,80,2666.4,2700.36,89
+39,Moderator,moderator,,qa,False,15,15,13,2712.48,2717.42,15
+40,Tejash Shah,analyst,,qa,False,120,120,106,2731.39,2772.23,119
+41,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,271,273,198,2774.67,2869.14,224
+42,Tejash Shah,analyst,,qa,False,136,136,119,2871.73,2921.47,127
+43,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,202,204,183,2924.86,2990.92,201
+44,Moderator,moderator,,qa,False,13,13,12,2994.96,3004.56,22
+45,Siddhi Soni,analyst,,qa,False,113,113,93,3008.02,3050.24,116
+46,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,459,459,409,3053.13,3212.53,431
+47,Kavinder Singh,management,JOINT MANAGING DIRECTOR –,qa,True,391,393,380,3214.77,3391.61,406
+48,Moderator,moderator,,qa,False,16,16,16,3391.99,3413.37,16
+49,Sandeep Batra,management,EXECUTIVE DIRECTOR AND CHIEF FINANCIAL OFFICER,qa,True,33,33,33,3414.79,3424.51,35
+50,Sudhanshu Vats,management,MANAGING DIRECTOR,qa,True,9,9,7,3428.06,3429.42,7
+51,Kavinder Singh,management,JOINT MANAGING DIRECTOR –,qa,True,2,2,2,,,0
+52,Moderator,moderator,,qa,False,30,30,22,3434.45,3441.15,22

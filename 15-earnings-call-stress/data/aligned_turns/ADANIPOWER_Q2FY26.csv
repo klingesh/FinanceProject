@@ -1,0 +1,84 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,95,95,92,0.59,35.43,95
+1,Mohit Kumar,host,,prepared,False,63,61,54,36.65,66.6,61
+2,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",prepared,True,953,963,882,67.0,515.0,973
+3,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",prepared,True,607,608,534,516.06,832.07,624
+4,Moderator,moderator,,qa,False,30,31,31,832.41,879.99,102
+5,Manish Somaiya,analyst,,qa,False,62,62,62,881.77,936.66,74
+6,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,135,137,119,940.68,1014.98,151
+7,Manish Somaiya,analyst,,qa,False,38,38,35,1017.7,1037.54,37
+8,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,108,108,84,1039.94,1102.06,116
+9,Manish Somaiya,analyst,,qa,False,71,72,66,1104.23,1140.16,70
+10,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,102,103,51,1153.11,1187.77,74
+11,Manish Somaiya,analyst,,qa,False,11,11,11,1192.22,1196.24,11
+12,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,3,3,2,,,0
+13,Moderator,moderator,,qa,False,17,17,17,1200.23,1206.16,17
+14,Abhinav Nalawade,analyst,,qa,False,30,30,25,1207.76,1216.97,32
+15,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,50,50,47,1227.13,1253.28,52
+16,Abhinav,analyst,,qa,False,25,25,23,1255.08,1265.42,25
+17,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,106,106,65,1305.03,1349.52,82
+18,Abhinav,analyst,,qa,False,5,5,5,1350.16,1351.12,5
+19,Moderator,moderator,,qa,False,17,17,15,1353.33,1359.81,17
+20,Shirom Kapur,analyst,,qa,False,38,39,37,1365.53,1380.33,40
+21,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,107,107,79,1388.34,1445.71,112
+22,Shirom Kapur,analyst,,qa,False,70,70,63,1446.7,1470.34,75
+23,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,65,65,47,1472.72,1524.47,81
+24,Shirom Kapur,analyst,,qa,False,69,69,57,1527.66,1547.14,63
+25,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,41,41,33,1581.15,1600.2,43
+26,Shirom Kapur,analyst,,qa,False,112,112,106,1603.9,1640.72,112
+27,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,127,129,98,1643.86,1716.94,140
+28,Shirom Kapur,analyst,,qa,False,3,3,2,,,0
+29,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,14,15,12,1723.06,1728.56,12
+30,Shirom Kapur,analyst,,qa,False,55,56,46,1732.05,1751.92,53
+31,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,22,23,15,1754.66,1771.04,24
+32,Shirom Kapur,analyst,,qa,False,14,14,14,1773.86,1776.7,14
+33,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,2,2,2,,,0
+34,Moderator,moderator,,qa,False,19,19,19,1780.23,1787.1,19
+35,Aniket Mittal,analyst,,qa,False,80,80,75,1788.45,1818.94,84
+36,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,140,140,126,1825.79,1893.34,151
+37,Aniket Mittal,analyst,,qa,False,37,37,34,1894.79,1906.65,35
+38,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,85,88,75,1929.92,1971.35,87
+39,Aniket Mittal,analyst,,qa,False,47,47,44,1977.66,1995.44,50
+40,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,56,56,46,2001.05,2029.1,50
+41,Aniket Mittal,analyst,,qa,False,37,37,33,2033.77,2046.43,35
+42,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,36,36,24,2054.29,2077.06,47
+43,Aniket Mittal,analyst,,qa,False,11,11,10,2078.4,2080.98,10
+44,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,2,2,2,,,0
+45,Moderator,moderator,,qa,False,17,17,16,2089.04,2099.36,25
+46,Vipul Aggarwal,analyst,,qa,False,38,38,36,2101.47,2114.75,39
+47,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,7,7,0,,,0
+48,Vipul Aggarwal,analyst,,qa,False,41,41,38,2126.56,2151.04,46
+49,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,46,46,39,2153.06,2171.51,45
+50,Vipul Aggarwal,analyst,,qa,False,46,46,40,2173.57,2189.42,48
+51,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,132,132,107,2191.44,2240.99,121
+52,Vipul Aggarwal,analyst,,qa,False,45,45,37,2243.44,2258.62,44
+53,Nishit Dave,management,"HEAD, INVESTOR RELATIONS, ADANI POWER LIMITED",qa,False,48,48,41,2267.44,2286.48,43
+54,Vipul Aggarwal,analyst,,qa,False,9,9,9,2295.75,2297.87,12
+55,Moderator,moderator,,qa,False,21,21,21,2301.63,2310.81,22
+56,Mahesh Somaiya,analyst,,qa,False,83,86,77,2315.25,2355.04,78
+57,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,57,57,52,2358.87,2399.13,66
+58,Manish Somaiya,analyst,,qa,False,46,46,43,2399.73,2423.46,45
+59,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,89,89,83,2425.65,2467.06,89
+60,Manish Somaiya,analyst,,qa,False,4,4,4,2469.96,2471.02,4
+61,Moderator,moderator,,qa,False,18,18,17,2475.21,2489.95,38
+62,Nirav Shah,analyst,,qa,False,57,57,54,2492.12,2512.27,56
+63,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,82,82,61,2519.24,2552.16,90
+64,Nirav Shah,analyst,,qa,False,31,31,29,2553.39,2562.65,33
+65,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,25,25,21,2564.52,2572.96,28
+66,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,22,22,21,2577.29,2589.39,24
+67,Nirav Shah,analyst,,qa,False,9,9,5,2592.52,2594.46,6
+68,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,39,39,37,2597.5,2616.44,39
+69,Nirav Shah,analyst,,qa,False,12,12,9,2617.16,2619.6,12
+70,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,2,2,2,,,0
+71,Moderator,moderator,,qa,False,17,17,17,2621.59,2646.55,31
+72,Nikhil Nigania,analyst,,qa,False,156,156,149,2647.61,2712.6,170
+73,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,159,159,144,2712.76,2794.67,169
+74,Nikhil Nigania,analyst,,qa,False,45,45,26,2798.67,2805.85,27
+75,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,260,262,251,2811.85,2929.22,260
+76,Nikhil Nigania,analyst,,qa,False,63,64,58,2930.22,2949.5,62
+77,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,113,113,109,2953.68,2998.32,115
+78,Nikhil Nigania,analyst,,qa,False,12,12,10,3000.88,3002.74,10
+79,S. B. Khyalia,management,"CHIEF EXECUTIVE OFFICER, ADANI POWER LIMITED",qa,True,2,2,2,,,0
+80,Moderator,moderator,,qa,False,24,24,22,3010.02,3035.22,33
+81,Dilip Jha,management,"CHIEF FINANCIAL OFFICER, ADANI POWER LIMITED",qa,True,32,32,28,3037.88,3050.84,35
+82,Moderator,moderator,,qa,False,25,25,24,3052.77,3061.91,26

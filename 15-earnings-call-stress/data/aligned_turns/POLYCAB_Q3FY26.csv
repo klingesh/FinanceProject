@@ -1,0 +1,98 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,96,98,90,0.56,40.82,96
+1,Niyant Maru,management,CHIEF FINANCIAL OFFICER – POLYCAB INDIA LIMITED,prepared,True,790,796,743,44.52,496.69,798
+2,Shashank Yagnick,management,HEAD STRATEGY –,prepared,False,1095,1095,694,498.25,1075.48,903
+3,Moderator,moderator,,qa,False,19,19,1,,,0
+4,Sonali Salgaonkar,analyst,,qa,False,34,35,3,1093.47,1094.79,3
+5,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,12,12,0,,,0
+6,Sonali Salgaonkar,analyst,,qa,False,23,24,21,1095.67,1105.69,24
+7,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,71,72,18,1109.7,1133.37,60
+8,Sonali Salgaonkar,analyst,,qa,False,85,89,78,1136.72,1170.71,90
+9,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,110,110,57,1176.76,1220.29,104
+10,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,488,493,396,1222.96,1381.7,468
+11,Sonali Salgaonkar,analyst,,qa,False,25,24,22,1386.95,1394.33,24
+12,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,24,24,19,1396.38,1415.04,39
+13,Sonali Salgaonkar,analyst,,qa,False,40,40,37,1416.66,1430.98,39
+14,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,80,82,47,1432.97,1460.56,74
+15,Sonali Salgaonkar,analyst,,qa,False,13,14,12,1461.61,1465.87,13
+16,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,29,29,21,1468.08,1480.52,33
+17,Moderator,moderator,,qa,False,12,12,12,1482.86,1492.24,16
+18,Akshay Gattani,analyst,,qa,False,38,38,37,1497.1,1509.7,39
+19,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,88,88,38,1511.68,1534.46,88
+20,Akshay Gattani,analyst,,qa,False,47,47,46,1535.63,1551.15,48
+21,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,61,61,34,1553.41,1578.33,80
+22,Moderator,moderator,,qa,False,12,12,12,1584.88,1588.88,12
+23,Puneet Gulati,analyst,,qa,False,21,21,19,1592.82,1599.77,21
+24,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,58,59,23,1604.94,1619.39,44
+25,Puneet Gulati,analyst,,qa,False,48,48,45,1629.36,1644.37,51
+26,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,35,35,30,1645.73,1659.81,33
+27,Puneet Gulati,analyst,,qa,False,14,14,13,1660.97,1664.77,14
+28,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,14,14,11,1665.95,1670.31,12
+29,Puneet Gulati,analyst,,qa,False,36,36,35,1673.15,1686.08,36
+30,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,211,212,190,1690.31,1757.67,220
+31,Puneet Gulati,analyst,,qa,False,19,19,19,1759.46,1764.52,19
+32,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,13,13,6,1767.72,1770.98,10
+33,Moderator,moderator,,qa,False,13,13,13,1777.94,1786.52,17
+34,Praveen Sahay,analyst,,qa,False,33,33,25,1798.86,1810.56,26
+35,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,37,38,26,1818.99,1830.81,33
+36,Praveen Sahay,analyst,,qa,False,50,50,3,1834.75,1853.45,3
+37,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,75,75,55,1853.45,1884.82,75
+38,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,175,175,154,1887.47,1934.33,172
+39,Praveen Sahay,analyst,,qa,False,33,34,28,1943.78,1967.52,61
+40,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,81,83,70,1969.76,1995.43,80
+41,Moderator,moderator,,qa,False,13,13,11,2005.61,2009.07,11
+42,Ravi Swaminathan,analyst,,qa,False,87,88,82,2013.82,2043.76,87
+43,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,69,69,65,2045.75,2080.88,82
+44,Ravi Swaminathan,analyst,,qa,False,20,21,16,2083.1,2087.34,17
+45,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,4,4,1,,,0
+46,Ravi Swaminathan,analyst,,qa,False,12,12,11,2096.34,2102.14,12
+47,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,182,184,163,2122.11,2182.95,183
+48,Moderator,moderator,,qa,False,13,13,13,2194.98,2213.81,53
+49,Pulkit Patni,analyst,,qa,False,93,94,93,2218.66,2249.97,94
+50,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,73,73,45,2252.55,2284.89,101
+51,Pulkit Patni,analyst,,qa,False,22,22,21,2287.41,2294.65,22
+52,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,133,133,123,2296.28,2337.33,133
+53,Pulkit Patni,analyst,,qa,False,48,49,47,2338.15,2356.93,53
+54,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,53,53,30,2359.19,2378.34,55
+55,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,184,193,163,2395.57,2450.73,186
+56,Moderator,moderator,,qa,False,20,20,19,2453.79,2467.32,24
+57,Keyur Pandya,analyst,,qa,False,36,38,33,2470.88,2489.97,36
+58,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,8,8,0,,,0
+59,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,78,78,71,2504.62,2524.57,76
+60,Keyur Pandya,analyst,,qa,False,62,63,59,2528.7,2555.3,62
+61,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,40,41,16,2557.59,2567.08,17
+62,Keyur Pandya,analyst,,qa,False,19,19,17,2569.75,2577.68,19
+63,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,9,9,3,2578.37,2579.11,3
+64,Moderator,moderator,,qa,False,13,13,11,2583.73,2593.49,17
+65,Ashish Jain,analyst,,qa,False,33,34,34,2597.59,2609.25,39
+66,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,9,9,0,,,0
+67,Ashish Jain,analyst,,qa,False,84,83,74,2615.9,2656.16,87
+68,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,80,81,48,2658.96,2696.17,79
+69,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,74,76,64,2697.07,2720.18,73
+70,Moderator,moderator,,qa,False,13,13,12,2730.74,2744.73,34
+71,Umang Mehta,analyst,,qa,False,106,106,102,2749.61,2791.48,106
+72,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,192,192,113,2819.2,2859.38,120
+73,Umang Mehta,analyst,,qa,False,22,22,18,2860.32,2869.2,22
+74,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,132,132,126,2870.11,2907.12,131
+75,Moderator,moderator,,qa,False,15,15,13,2915.52,2920.88,15
+76,Achal Lohade,analyst,,qa,False,76,78,72,2927.39,2961.21,75
+77,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,72,72,24,2980.61,2992.58,31
+78,Achal Lohade,analyst,,qa,False,28,28,25,2995.18,3004.48,26
+79,Shashank Yagnick,management,HEAD STRATEGY –,qa,False,3,3,2,,,0
+80,Achal Lohade,analyst,,qa,False,97,96,94,3008.42,3048.69,102
+81,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,169,169,164,3050.36,3101.48,173
+82,Moderator,moderator,,qa,False,14,14,14,3112.61,3117.33,14
+83,Vidit Trivedi,analyst,,qa,False,36,36,32,3124.27,3134.75,33
+84,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,111,111,88,3147.3,3173.72,88
+85,Vidit Trivedi,analyst,,qa,False,48,48,44,3178.8,3195.04,50
+86,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,38,39,31,3198.52,3208.73,32
+87,Moderator,moderator,,qa,False,13,13,11,3219.6,3224.38,13
+88,Aniruddha Joshi,analyst,,qa,False,88,90,84,3229.84,3267.17,85
+89,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,525,528,471,3270.59,3448.0,540
+90,Aniruddha Joshi,analyst,,qa,False,52,53,47,3453.93,3476.21,52
+91,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,152,152,134,3480.7,3520.84,149
+92,Aniruddha Joshi,analyst,,qa,False,34,34,32,3521.97,3534.49,34
+93,Chirayu Upadhyaya,management,HEAD OF INVESTOR RELATIONS – POLYCAB INDIA LIMITED,qa,False,186,186,174,3535.33,3593.49,187
+94,Moderator,moderator,,qa,False,31,31,31,3606.75,3614.99,31
+95,Niyant Maru,management,CHIEF FINANCIAL OFFICER – POLYCAB INDIA LIMITED,qa,True,8,8,8,3616.4,3620.98,8
+96,Moderator,moderator,,qa,False,28,28,28,3622.82,3631.82,28

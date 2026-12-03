@@ -1,0 +1,128 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,prepared,False,315,318,312,23.15,150.4,318
+1,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,prepared,True,925,970,872,150.74,625.87,1026
+2,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,prepared,True,1378,1420,1310,626.37,1337.25,1417
+3,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,130,132,132,1338.38,1383.52,132
+4,Neha Manpuria,analyst,,qa,False,71,71,71,1385.09,1409.19,71
+5,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,27,27,24,1410.32,1421.84,26
+6,Neha Manpuria,analyst,,qa,False,67,69,63,1423.56,1449.27,68
+7,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,159,159,150,1450.58,1516.53,165
+8,Neha Manpuria,analyst,,qa,False,27,27,25,1518.79,1526.63,25
+9,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,11,11,10,1537.66,1540.28,10
+10,Neha Manpuria,analyst,,qa,False,60,61,58,1541.52,1560.8,69
+11,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,102,102,100,1561.83,1602.38,103
+12,Neha Manpuria,analyst,,qa,False,5,5,4,1603.71,1604.57,4
+13,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,18,18,18,1606.57,1613.67,18
+14,Damayanti Kerai,analyst,,qa,False,68,68,67,1614.6,1645.35,76
+15,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,32,32,31,1646.92,1667.66,32
+16,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,13,13,13,1667.8,1673.52,13
+17,Damayanti Kerai,analyst,,qa,False,70,70,69,1674.7,1705.37,72
+18,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,109,109,107,1707.52,1760.18,111
+19,Damayanti Kerai,analyst,,qa,False,35,35,35,1761.55,1778.79,35
+20,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,89,89,84,1779.91,1815.96,87
+21,Damayanti Kerai,analyst,,qa,False,14,14,14,1816.91,1821.77,14
+22,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,11,11,11,1822.51,1826.77,13
+23,Damayanti Kerai,analyst,,qa,False,9,9,9,1828.08,1830.12,9
+24,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,20,20,18,1831.04,1841.48,20
+25,Dr. Bino Pathiparampil,analyst,,qa,False,48,48,46,1844.55,1868.01,48
+26,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,85,85,82,1870.05,1903.93,84
+27,Dr. Bino Pathiparampil,analyst,,qa,False,13,13,12,1905.63,1910.41,14
+28,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,1,,,0
+29,Dr. Bino Pathiparampil,analyst,,qa,False,19,19,17,1914.05,1925.83,19
+30,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,97,97,88,1928.26,1976.13,103
+31,Dr. Bino Pathiparampil,analyst,,qa,False,2,2,0,,,0
+32,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,155,158,150,1989.51,2055.8,157
+33,Dr. Bino Pathiparampil,analyst,,qa,False,8,8,6,2057.53,2059.39,6
+34,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,20,20,19,2062.13,2072.95,21
+35,Abdulkader Puranwala,analyst,,qa,False,69,69,64,2074.87,2112.64,93
+36,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,250,253,242,2114.51,2218.55,257
+37,Abdulkader Puranwala,analyst,,qa,False,54,54,51,2223.26,2255.09,63
+38,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,269,269,257,2257.53,2374.28,276
+39,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,21,21,20,2387.5,2396.84,20
+40,Dr. Kunal Dhamesha,analyst,,qa,False,39,39,38,2414.27,2433.49,40
+41,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,31,31,31,2435.15,2450.65,31
+42,Dr. Kunal Dhamesha,analyst,,qa,False,16,16,15,2451.45,2456.57,17
+43,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,3,3,3,2457.17,2458.39,5
+44,Dr. Kunal Dhamesha,analyst,,qa,False,66,66,66,2459.41,2492.11,81
+45,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,89,89,85,2493.78,2538.58,90
+46,Dr. Kunal Dhamesha,analyst,,qa,False,73,74,70,2540.18,2567.55,71
+47,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,80,81,69,2569.21,2604.43,90
+48,Dr. Kunal Dhamesha,analyst,,qa,False,7,7,7,2606.19,2607.91,7
+49,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,19,19,19,2609.92,2618.62,19
+50,Madhav Marda,analyst,,qa,False,52,52,51,2620.42,2636.32,52
+51,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,65,65,64,2639.78,2669.5,68
+52,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,12,12,9,2676.7,2682.54,10
+53,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,16,16,14,2683.26,2689.24,14
+54,Madhav Marda,analyst,,qa,False,12,12,10,2690.32,2698.25,14
+55,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,8,9,8,2698.54,2701.04,8
+56,Madhav Marda,analyst,,qa,False,54,54,52,2703.87,2719.95,55
+57,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,60,60,58,2720.57,2745.02,61
+58,Madhav Marda,analyst,,qa,False,7,7,6,2746.46,2748.2,6
+59,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,19,19,19,2749.5,2758.0,19
+60,Shyam Srinivasan,analyst,,qa,False,76,77,66,2759.58,2788.62,83
+61,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,8,10,6,2789.53,2794.39,10
+62,Shyam Srinivasan,analyst,,qa,False,11,11,9,2796.77,2799.43,9
+63,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,1,1,0,,,0
+64,Shyam Srinivasan,analyst,,qa,False,38,40,37,2801.31,2812.91,37
+65,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,106,106,103,2814.17,2863.23,108
+66,Shyam Srinivasan,analyst,,qa,False,29,30,27,2865.34,2876.34,31
+67,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,40,41,39,2879.02,2897.1,49
+68,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,22,22,20,2902.14,2908.86,20
+69,Shyam Srinivasan,analyst,,qa,False,69,70,69,2910.22,2937.21,78
+70,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,102,102,96,2937.84,2981.19,108
+71,Shyam Srinivasan,analyst,,qa,False,5,5,5,2982.16,2983.3,5
+72,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,19,19,18,2985.48,2993.28,19
+73,Tushar Manudhane,analyst,,qa,False,30,30,30,3017.52,3031.22,30
+74,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,48,48,47,3032.43,3059.48,48
+75,Tushar Manudhane,analyst,,qa,False,30,30,27,3061.57,3069.97,29
+76,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,24,24,21,3070.59,3079.61,21
+77,Tushar Manudhane,analyst,,qa,False,13,13,13,3081.26,3087.98,22
+78,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,43,43,37,3091.56,3111.09,45
+79,Tushar Manudhane,analyst,,qa,False,41,42,41,3112.64,3129.43,44
+80,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,38,39,38,3130.75,3146.66,39
+81,Tushar Manudhane,analyst,,qa,False,21,21,17,3149.04,3156.22,18
+82,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,22,22,20,3164.02,3175.5,25
+83,Tushar Manudhane,analyst,,qa,False,16,17,17,3176.9,3181.98,18
+84,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,15,16,12,3187.92,3193.96,14
+85,Tushar Manudhane,analyst,,qa,False,31,31,26,3195.36,3204.18,32
+86,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,28,28,26,3205.96,3216.54,33
+87,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,52,53,49,3217.48,3236.36,54
+88,Tushar Manudhane,analyst,,qa,False,9,9,9,3237.72,3240.84,10
+89,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,18,18,18,3242.02,3251.47,18
+90,Vivek Agrawal,analyst,,qa,False,69,71,63,3252.35,3278.31,75
+91,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,107,111,87,3281.95,3336.94,145
+92,Vivek Agrawal,analyst,,qa,False,39,39,38,3339.27,3350.59,40
+93,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,121,123,122,3350.59,3403.22,134
+94,Vivek Agrawal,analyst,,qa,False,9,9,7,3404.34,3407.4,8
+95,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,18,18,18,3410.11,3418.46,18
+96,Kunal Lakhan,analyst,,qa,False,62,62,62,3435.0,3454.01,63
+97,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,41,41,36,3454.51,3479.14,42
+98,Kunal Lakhan,analyst,,qa,False,43,43,42,3481.23,3495.87,43
+99,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,25,25,24,3496.84,3511.34,26
+100,Kunal Lakhan,analyst,,qa,False,7,7,7,3513.94,3516.02,7
+101,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,19,19,17,3517.11,3525.27,20
+102,Shashank Krishnakumar,analyst,,qa,False,54,55,52,3527.87,3549.09,60
+103,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,8,8,8,3549.57,3551.55,8
+104,Shashank Krishnakumar,analyst,,qa,False,26,27,25,3553.55,3564.0,27
+105,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,1,,,0
+106,Shashank Krishnakumar,analyst,,qa,False,10,10,5,3565.98,3568.48,5
+107,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,18,18,17,3570.82,3579.4,19
+108,Surya Patra,analyst,,qa,False,63,63,60,3582.53,3614.93,66
+109,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,128,128,121,3615.7,3686.7,141
+110,Surya Patra,analyst,,qa,False,45,45,41,3687.7,3711.4,45
+111,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,78,78,74,3713.74,3749.16,80
+112,Surya Patra,analyst,,qa,False,69,69,68,3750.83,3776.69,70
+113,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,59,61,56,3779.78,3803.46,69
+114,Surya Patra,analyst,,qa,False,5,5,5,3805.02,3807.38,5
+115,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,4,4,4,3816.46,3817.52,4
+116,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,27,27,25,3817.7,3829.02,26
+117,Surya Patra,analyst,,qa,False,8,8,6,3831.37,3832.43,6
+118,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,26,26,25,3835.05,3845.93,26
+119,Foram Parekh,analyst,,qa,False,61,61,60,3847.02,3871.8,61
+120,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,65,66,62,3880.78,3914.36,69
+121,Foram Parekh,analyst,,qa,False,64,64,62,3915.44,3945.09,64
+122,Erez Israeli,management,CHIEF EXECUTIVE OFFICER,qa,True,167,167,161,3949.33,4012.12,165
+123,Foram Parekh,analyst,,qa,False,43,43,39,4013.42,4033.92,45
+124,M. V. Narasimham,management,CHIEF FINANCIAL OFFICER,qa,True,41,43,37,4034.87,4054.55,52
+125,Foram Parekh,analyst,,qa,False,6,6,6,4056.76,4059.16,6
+126,Aishwarya Sitharam,management,HEAD – INVESTOR RELATIONS,qa,False,76,76,54,4062.02,4081.12,55

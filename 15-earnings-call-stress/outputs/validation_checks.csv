@@ -1,0 +1,21 @@
+check,expected,actual,result
+Whisper model chosen by the pre-registered rule (lowest WER that fits 6 h),large-v3-turbo,large-v3-turbo,PASS
+WER of the chosen model on the 2 test calls (vs edited official transcript),below 30% on each call,18.4%; 25.8%,PASS
+Total transcription time within the budget,<= 6 h,3.62 h,PASS
+Whisper language detection,English on every call (probability > 0.9),min 1.000,PASS
+Alignment coverage of calls kept (rule S5),>= 50% on every kept call,"min 51.0%, median 90.0%",PASS
+Every call in the sample passed alignment,all sample calls in the S5 pass list,125 of 125,PASS
+Every downloaded recording has a SHA-256 checksum and a duration of at least 5 minutes,all ok rows,"138 of 138 with checksum, min 29.6 min",PASS
+Pitch level in the human range,"all median F0 within 60-400 Hz, 1st-99th pct within 75-300 Hz","84-227 Hz (p1 97, p99 205)",PASS
+Speech rate in the human range,1.5-4.5 words per second for 98% of speaker-sections,"p1 1.55, median 2.77, p99 3.69",PASS
+Pause share between 0 and 0.6,"all values in [0, 0.6]",0.004-0.366,PASS
+FinBERT labels the 10 hand-written sentences as expected,10 of 10,10 of 10,PASS
+Call date from the exchange letter is printed on the transcript,>= 90% of sample calls,97.6% (122 of 125),PASS
+Day 0 is never before the call (and after the call date when the call ended after 15:30 or time unknown),0 violations,0,PASS
+No test window starts on or before the call date,0 violations,0,PASS
+"Every CAR[+2,+20] window ends by the last close (20-Nov-2026, rule S7)",0 windows after 20-Nov-2026,0,PASS
+Holm-adjusted p-values are not below the raw p-values,p_holm >= p for the 8 coefficients,8,PASS
+Regression sample sizes are positive and clusters <= calls,n >= clusters >= 10,"n 74-87, clusters 55-63",PASS
+"Own cluster-robust OLS matches statsmodels (primary Q&A regression, CAR[+2,+5])",same coefficients and standard errors (difference < 1e-8),max difference 5.6e-16,PASS
+No published file above 20 MB,max <= 20 MB,2.48 MB,PASS
+Published folder size,<= 60 MB,19.2 MB in 713 files,PASS

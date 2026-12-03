@@ -1,0 +1,105 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,90,91,88,0.0,32.87,91
+1,Mohit Kumar,host,,prepared,False,62,63,57,33.85,63.07,60
+2,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,prepared,True,1404,1439,1247,76.33,808.1,1421
+3,Moderator,moderator,,qa,False,26,26,25,809.47,841.63,82
+4,Abhinav Nalawade,analyst,,qa,False,28,29,29,845.85,857.19,29
+5,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,22,22,11,866.88,876.24,16
+6,Abhinav Nalawade,analyst,,qa,False,10,10,3,878.04,890.93,4
+7,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,9,9,2,,,0
+8,Abhinav Nalawade,analyst,,qa,False,6,6,6,901.3,902.78,6
+9,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,1,1,0,,,0
+10,Abhinav Nalawade,analyst,,qa,False,60,60,53,909.71,928.43,57
+11,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,27,26,16,944.44,971.49,38
+12,Abhinav Nalawade,analyst,,qa,False,30,29,29,978.54,987.02,29
+13,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,41,42,35,990.87,1016.17,67
+14,Abhinav Nalawade,analyst,,qa,False,7,7,5,1018.74,1020.3,7
+15,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,33,33,28,1023.16,1034.83,33
+16,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,58,59,55,1036.37,1059.46,71
+17,Abhinav Nalawade,analyst,,qa,False,19,18,16,1063.08,1069.3,16
+18,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,32,32,19,1098.16,1120.05,33
+19,Abhinav Nalawade,analyst,,qa,False,22,22,19,1123.93,1133.89,20
+20,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,78,80,64,1135.99,1180.22,88
+21,Moderator,moderator,,qa,False,14,14,13,1180.74,1196.36,27
+22,Dhruv Muchhal,analyst,,qa,False,18,18,17,1199.97,1204.69,17
+23,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,18,18,11,1219.54,1240.01,19
+24,Moderator,moderator,,qa,False,14,14,13,1242.45,1251.91,23
+25,Aniket Mittal,analyst,,qa,False,40,42,38,1255.86,1271.6,38
+26,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,161,163,127,1320.23,1405.94,207
+27,Aniket Mittal,analyst,,qa,False,29,29,29,1409.26,1420.4,31
+28,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,100,96,68,1421.68,1475.95,111
+29,Aniket Mittal,analyst,,qa,False,53,53,48,1479.11,1492.83,50
+30,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,44,44,26,1495.17,1531.7,43
+31,Aniket Mittal,analyst,,qa,False,13,13,11,1538.15,1542.85,12
+32,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,79,79,52,1568.52,1610.75,76
+33,Aniket Mittal,analyst,,qa,False,22,22,14,1612.88,1618.36,16
+34,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,1,1,0,,,0
+35,Aniket Mittal,analyst,,qa,False,61,61,58,1619.65,1646.64,66
+36,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,207,207,203,1650.94,1742.48,225
+37,Aniket Mittal,analyst,,qa,False,37,37,33,1748.84,1761.04,34
+38,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,91,94,75,1766.38,1810.37,90
+39,Aniket Mittal,analyst,,qa,False,10,10,9,1814.14,1816.28,9
+40,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,10,10,10,1818.13,1825.98,10
+41,Aniket Mittal,analyst,,qa,False,31,31,22,1832.39,1843.65,26
+42,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,73,73,6,1891.93,1919.82,53
+43,Moderator,moderator,,qa,False,12,12,11,1927.06,1930.36,12
+44,Manish Somaiya,analyst,,qa,False,54,54,53,1943.57,1972.53,54
+45,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,272,275,165,2012.28,2116.67,222
+46,Manish Somaiya,analyst,,qa,False,44,44,44,2120.87,2137.8,51
+47,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,149,148,131,2142.05,2211.94,169
+48,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,361,362,355,2216.69,2353.89,366
+49,Manish Somaiya,analyst,,qa,False,58,58,57,2356.16,2383.06,57
+50,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,69,74,28,2407.23,2422.39,37
+51,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,139,139,134,2423.24,2477.87,145
+52,Moderator,moderator,,qa,False,14,14,14,2485.68,2489.84,14
+53,Nikhil Abhyankar,analyst,,qa,False,59,59,58,2494.79,2512.79,61
+54,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,231,233,214,2523.64,2605.45,236
+55,Nikhil Abhyankar,analyst,,qa,False,38,39,32,2609.1,2621.06,34
+56,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,112,112,103,2622.61,2663.86,120
+57,Nikhil Abhyankar,analyst,,qa,False,26,27,20,2665.72,2673.56,24
+58,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,8,9,3,2676.24,2677.82,4
+59,Nikhil Abhyankar,analyst,,qa,False,5,5,4,2690.15,2692.09,4
+60,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,4,5,1,,,0
+61,Nikhil Abhyankar,analyst,,qa,False,5,6,0,,,0
+62,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,2,2,0,,,0
+63,Moderator,moderator,,qa,False,12,12,11,2702.71,2709.49,17
+64,Nikhil Nigania,analyst,,qa,False,71,71,67,2714.32,2736.35,70
+65,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,279,281,222,2739.04,2898.2,276
+66,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,176,179,168,2906.2,2979.65,179
+67,Nikhil Nigania,analyst,,qa,False,63,63,60,2985.05,3007.27,62
+68,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,43,43,41,3008.36,3026.1,43
+69,Nikhil Nigania,analyst,,qa,False,14,14,12,3030.9,3035.36,14
+70,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,78,78,78,3036.51,3063.41,85
+71,Moderator,moderator,,qa,False,14,14,12,3072.57,3076.43,14
+72,Ishan Verma,analyst,,qa,False,8,8,8,3081.04,3082.72,8
+73,Moderator,moderator,,qa,False,12,12,11,3087.64,3091.16,12
+74,Shirom Kapur,analyst,,qa,False,61,62,56,3095.74,3122.25,63
+75,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,67,68,68,3123.18,3146.43,68
+76,Shirom Kapur,analyst,,qa,False,32,30,19,3148.25,3157.41,22
+77,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,2,2,1,,,0
+78,Shirom Kapur,analyst,,qa,False,51,52,48,3161.72,3181.26,50
+79,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,42,42,34,3199.68,3216.9,35
+80,Shirom Kapur,analyst,,qa,False,74,75,69,3218.65,3245.77,74
+81,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,40,43,41,3246.21,3260.75,41
+82,Shirom Kapur,analyst,,qa,False,26,27,23,3262.41,3271.27,28
+83,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,30,32,31,3271.27,3281.23,34
+84,Shirom Kapur,analyst,,qa,False,57,61,51,3282.64,3303.97,59
+85,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,28,29,29,3307.2,3319.58,29
+86,Shirom Kapur,analyst,,qa,False,24,24,21,3320.71,3327.62,21
+87,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,28,28,23,3328.3,3340.0,31
+88,Moderator,moderator,,qa,False,14,14,14,3344.2,3349.46,14
+89,Kalpit Sabhaya,analyst,,qa,False,35,35,30,3354.44,3369.03,34
+90,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,96,97,47,3394.06,3416.37,58
+91,Kalpit Sabhaya,analyst,,qa,False,54,54,50,3420.1,3445.52,57
+92,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,78,77,17,3447.53,3458.72,24
+93,Kalpit Sabhaya,analyst,,qa,False,55,55,48,3484.69,3506.73,50
+94,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,33,33,17,3507.05,3519.83,20
+95,Moderator,moderator,,qa,False,15,15,14,3527.47,3544.97,44
+96,Sucrit Patil,analyst,,qa,False,63,65,62,3548.74,3585.1,64
+97,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,357,362,356,3588.03,3723.23,365
+98,Sucrit Patil,analyst,,qa,False,71,73,72,3733.7,3776.15,74
+99,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,330,327,268,3791.69,3916.61,329
+100,Nishit Dave,management,"HEAD, INVESTOR RELATIONS --",qa,False,23,23,20,3921.2,3930.76,25
+101,Moderator,moderator,,qa,False,13,13,13,3932.65,3936.47,13
+102,Dilip Jha,management,CHIEF FINANCIAL OFFICER – ADANI POWER LIMITED,qa,True,93,93,88,3938.6,3982.5,101
+103,Moderator,moderator,,qa,False,27,27,26,3983.79,3993.29,27

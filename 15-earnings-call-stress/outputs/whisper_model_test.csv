@@ -1,0 +1,7 @@
+model,call_id,audio_minutes,wall_minutes,speed_x_realtime,ref_words,hyp_words,wer_pct
+small.en,ADANIENSOL_Q2FY27,66.26,0.8,82.9,7782,8159,19.84
+small.en,ADANIENT_Q2FY27,55.74,0.69,81.1,7051,7624,28.9
+distil-large-v3,ADANIENSOL_Q2FY27,66.26,1.18,56.2,7782,8313,19.97
+distil-large-v3,ADANIENT_Q2FY27,55.74,1.04,53.7,7051,7717,28.62
+large-v3-turbo,ADANIENSOL_Q2FY27,66.26,1.29,51.6,7782,8141,18.45
+large-v3-turbo,ADANIENT_Q2FY27,55.74,1.22,45.8,7051,7616,25.78

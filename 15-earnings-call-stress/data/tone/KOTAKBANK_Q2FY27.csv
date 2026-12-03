@@ -1,0 +1,6 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+KOTAKBANK_Q2FY27,0,0,prepared,Telephone,11,0.0248,0.0316,0.9436,neutral
+KOTAKBANK_Q2FY27,0,1,prepared,Telephone,8,0.0226,0.2503,0.7272,neutral
+KOTAKBANK_Q2FY27,0,2,prepared,Telephone,99,0.0208,0.0326,0.9466,neutral
+KOTAKBANK_Q2FY27,0,3,prepared,Telephone,57,0.0237,0.0242,0.952,neutral
+KOTAKBANK_Q2FY27,0,4,prepared,Telephone,28,0.0481,0.0186,0.9332,neutral

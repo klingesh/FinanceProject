@@ -1,0 +1,59 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,89,91,86,0.0,29.32,91
+1,Ankit Panchmatia,host,,prepared,False,154,154,146,31.35,94.82,155
+2,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",prepared,True,3021,3075,2153,96.5,1475.06,2326
+3,Hemant Kadel,management,,prepared,False,1025,1044,992,1550.33,2099.17,1053
+4,Moderator,moderator,,qa,False,28,28,26,2101.63,2131.68,83
+5,Mihir Shah,analyst,,qa,False,88,88,88,2133.97,2166.17,88
+6,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,278,283,239,2173.61,2308.72,249
+7,Sachin Sahay,analyst,,qa,False,44,44,38,2310.02,2329.27,40
+8,Mihir Shah,analyst,,qa,False,155,155,147,2335.63,2401.23,152
+9,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,356,356,282,2402.56,2532.78,300
+10,Mihir Shah,analyst,,qa,False,18,18,11,2533.36,2566.69,11
+11,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,2,2,2,,,0
+12,Moderator,moderator,,qa,False,19,19,17,2570.66,2575.86,17
+13,Pathanjali Srinivasan,analyst,,qa,False,72,72,70,2577.9,2602.75,74
+14,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,196,196,166,2604.81,2691.58,188
+15,Pathanjali Srinivasan,analyst,,qa,False,54,54,53,2698.27,2720.23,53
+16,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,7,7,0,,,0
+17,Sachin Sahay,analyst,,qa,False,84,88,80,2730.2,2762.34,80
+18,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,193,195,143,2770.69,2851.72,148
+19,Pathanjali Srinivasan,analyst,,qa,False,122,124,117,2852.84,2899.76,125
+20,Sachin Sahay,analyst,,qa,False,124,127,123,2901.98,2953.66,124
+21,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,90,90,83,2955.05,2990.04,87
+22,Moderator,moderator,,qa,False,16,16,15,2998.82,3101.29,211
+23,Siddharth Mehrotra,analyst,,qa,False,73,73,67,3102.74,3130.01,76
+24,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,81,81,66,3132.81,3179.2,73
+25,Siddharth Mehrotra,analyst,,qa,False,43,43,38,3180.04,3192.24,38
+26,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,126,127,119,3192.24,3245.54,121
+27,Siddharth Mehrotra,analyst,,qa,False,27,28,26,3247.12,3255.54,29
+28,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,10,11,2,,,0
+29,Siddharth Mehrotra,analyst,,qa,False,38,39,37,3262.92,3274.7,39
+30,Hemant Kadel,management,,qa,False,23,23,22,3277.01,3283.33,22
+31,Siddharth Mehrotra,analyst,,qa,False,9,9,7,3284.8,3286.26,7
+32,Moderator,moderator,,qa,False,17,17,16,3288.78,3293.18,17
+33,Prateek Kumar,analyst,,qa,False,70,70,63,3298.01,3323.52,64
+34,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,5,5,5,3326.86,3328.42,5
+35,Sandeep Komaravelly,analyst,,qa,False,173,176,162,3328.82,3393.06,175
+36,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,140,145,139,3394.6,3463.42,144
+37,Prateek Kumar,analyst,,qa,False,58,58,57,3467.03,3493.35,58
+38,Hemant Kadel,management,,qa,False,65,65,57,3496.22,3525.7,62
+39,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,40,41,41,3527.78,3543.26,43
+40,Moderator,moderator,,qa,False,30,30,28,3544.61,3553.79,30
+41,Amit Purohit,analyst,,qa,False,144,146,138,3560.11,3624.42,150
+42,Sachin Sahay,analyst,,qa,False,216,218,206,3626.5,3726.46,210
+43,Moderator,moderator,,qa,False,18,18,18,3733.73,3738.47,18
+44,Rahul Gupta,analyst,,qa,False,89,90,88,3741.0,3772.14,89
+45,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,5,5,3,3773.22,3774.8,4
+46,Rahul Gupta,analyst,,qa,False,63,65,62,3777.37,3798.67,65
+47,Himanshu Kapania,management,"Managing Director And Business Head, Birla Opus Paints Hemant Kadel – Chief Financial Officer Vadiraj Kulkarni – Business Head, Cellulosic Fibres Jayant Dhobley – Business Head, Chemicals, Fashion Yar",qa,True,9,9,9,3800.45,3802.47,9
+48,Rahul Gupta,analyst,,qa,False,10,10,8,3804.02,3805.44,8
+49,Moderator,moderator,,qa,False,18,18,18,3807.48,3812.82,18
+50,Naman Parmar,analyst,,qa,False,86,86,79,3815.87,3847.09,84
+51,Jayant Dhobley,analyst,,qa,False,204,204,191,3852.84,3944.56,198
+52,Naman Parmar,analyst,,qa,False,54,54,45,3944.56,3967.07,51
+53,Jayant Dhobley,analyst,,qa,False,109,109,93,3968.67,4007.23,95
+54,Naman Parmar,analyst,,qa,False,24,24,23,4009.18,4018.18,23
+55,Jayant Dhobley,analyst,,qa,False,28,28,24,4019.74,4029.16,24
+56,Naman Parmar,analyst,,qa,False,10,10,4,4035.59,4072.2,73
+57,Moderator,moderator,,qa,False,23,23,23,4073.02,4079.98,23

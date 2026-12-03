@@ -18,6 +18,7 @@ Data is as of October 2026: Project 1 uses accounts downloaded on 15-Oct-2026, P
 | 8 | [Portfolio analysis](08-portfolio-analysis/) | Ten NIFTY 50 stocks, Nov-2021 to Oct-2026 | Returns, volatility, beta, Sharpe ratio, efficient frontier, out-of-sample test (Python) | Maximum-Sharpe portfolio 1.03 against 0.47 for equal weights; fitted on 2021-24, it lost 4.4% a year in 2024-26 |
 | 9 | [Risk analysis: Value at Risk](09-risk-analysis-var/) | ₹1 crore portfolio of six NSE-listed ETFs | Historical, parametric and Monte Carlo VaR and Expected Shortfall, backtests (Python) | One-day 99% VaR ₹1.56 lakh (historical) against ₹1.29 lakh (normal); the normal model fails the backtest |
 | 10 | [Options pricing](10-options-pricing/) | NIFTY 50 index options, 30-Oct-2026 | Black-Scholes, binomial trees, Greeks, implied volatility, delta hedging (Python) | 23-Nov-2026 at-the-money implied volatility 14.07%; puts struck 5% below the forward trade at 4.41 volatility points more than calls struck 5% above it |
+| 15 | [Earnings call stress and Indian stock returns](15-earnings-call-stress/) | Indian earnings calls | Measure voice and text features against subsequent abnormal returns. | [Results and validation](15-earnings-call-stress/README.md) |
 
 ## Selected charts
 

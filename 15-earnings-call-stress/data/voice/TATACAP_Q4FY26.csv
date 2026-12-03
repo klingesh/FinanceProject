@@ -1,0 +1,2 @@
+call_id,speaker,section,title,turns,aligned_seconds,eligible,speech_seconds,pause_seconds,voiced_frames,pitch_level_hz,pitch_var_st,pause_share,speech_rate_wps,loudness_sd_db,jitter_local_pct
+TATACAP_Q4FY26,Rajiv Sabharwal,qa,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – TATA CAPITAL LIMITED,35,3861.04,True,3861.0400624999997,573.99,10986,96.62941991695526,3.735704932076177,0.14866201611706278,1.808308327217636,8.929686546325684,2.355117522227446

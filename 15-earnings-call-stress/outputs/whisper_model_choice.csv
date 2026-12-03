@@ -1,0 +1,4 @@
+model,wer_pct,audio_min,wall_min,speed_x_realtime,projected_hours,fits_budget,chosen,sample_audio_hours
+distil-large-v3,24.295,122.0,2.22,54.955,3.032,True,False,166.64
+large-v3-turbo,22.115,122.0,2.51,48.606,3.428,True,True,166.64
+small.en,24.37,122.0,1.49,81.879,2.035,True,False,166.64

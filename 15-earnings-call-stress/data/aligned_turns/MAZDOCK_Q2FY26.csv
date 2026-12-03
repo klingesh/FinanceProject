@@ -1,0 +1,170 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,94,96,87,0.0,40.36,91
+1,Jyoti Gupta,host,,prepared,False,107,107,92,41.93,83.8,108
+2,Capt. Jagmohan,management,Chairman and Managing Director,prepared,True,318,318,285,85.13,219.85,300
+3,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),prepared,True,356,360,117,253.23,423.71,219
+4,Moderator,moderator,,qa,False,13,14,11,432.1,440.45,15
+5,Atul Tiwari,analyst,,qa,False,44,44,42,444.26,459.24,46
+6,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,61,61,55,462.02,490.13,62
+7,Atul Tiwari,analyst,,qa,False,29,29,25,491.92,501.52,27
+8,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,49,49,48,502.85,520.31,50
+9,Moderator,moderator,,qa,False,14,14,14,529.01,535.01,14
+10,Krishna Doshi,analyst,,qa,False,63,63,61,541.27,563.94,65
+11,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,54,54,50,565.46,588.07,53
+12,Krishna Doshi,analyst,,qa,False,43,43,41,590.25,604.29,43
+13,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,102,103,100,606.05,647.52,103
+14,Moderator,moderator,,qa,False,13,13,12,657.05,661.91,14
+15,Nehal Mehta,analyst,,qa,False,54,54,52,669.47,689.89,55
+16,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,158,158,152,692.21,755.88,156
+17,Nehal Mehta,analyst,,qa,False,23,23,21,757.98,769.23,23
+18,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,86,87,77,771.83,799.7,82
+19,Moderator,moderator,,qa,False,12,12,12,808.46,812.7,12
+20,Rupam Jaiswal,analyst,,qa,False,64,63,61,823.1,845.82,63
+21,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,184,183,180,846.54,926.37,182
+22,Rupam Jaiswal,analyst,,qa,False,121,119,115,927.5,961.68,120
+23,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,55,56,53,962.48,986.13,55
+24,Moderator,moderator,,qa,False,13,13,10,992.92,998.52,13
+25,Kriti Tripathi,analyst,,qa,False,25,25,23,1005.36,1016.73,27
+26,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,1,1,1,,,0
+27,Moderator,moderator,,qa,False,13,13,13,1021.58,1026.7,13
+28,Anupam Goswami,analyst,,qa,False,29,29,26,1029.77,1041.09,26
+29,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,2,2,2,,,0
+30,Anupam Goswami,analyst,,qa,False,19,19,19,1046.84,1053.78,19
+31,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,52,52,12,1054.47,1061.05,12
+32,Anupam Goswami,analyst,,qa,False,40,40,30,1087.79,1102.68,32
+33,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,71,72,13,1103.46,1108.52,13
+34,Anupam Goswami,analyst,,qa,False,17,17,13,1138.71,1144.51,16
+35,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,123,124,103,1147.1,1196.78,119
+36,Moderator,moderator,,qa,False,13,14,11,1204.4,1207.96,11
+37,Atul Tiwari,analyst,,qa,False,47,47,46,1214.51,1230.77,46
+38,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,89,89,15,1231.78,1276.56,15
+39,Atul Tiwari,analyst,,qa,False,22,22,15,1276.56,1280.14,15
+40,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,124,125,116,1281.38,1339.22,118
+41,Atul Tiwari,analyst,,qa,False,19,19,16,1341.87,1345.35,16
+42,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,49,49,40,1347.56,1365.02,41
+43,Moderator,moderator,,qa,False,13,13,13,1372.6,1378.72,13
+44,Harshit Kapadia,analyst,,qa,False,32,32,32,1383.82,1394.88,33
+45,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,34,34,8,1396.61,1414.1,12
+46,Harshit Kapadia,analyst,,qa,False,41,41,34,1414.1,1425.96,36
+47,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,20,20,20,1427.45,1433.63,21
+48,Harshit Kapadia,analyst,,qa,False,63,64,63,1434.81,1453.81,63
+49,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,27,27,25,1454.53,1465.78,25
+50,Harshit Kapadia,analyst,,qa,False,19,19,19,1467.79,1472.49,19
+51,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,45,43,38,1474.82,1490.86,43
+52,Harshit Kapadia,analyst,,qa,False,24,25,23,1492.27,1500.13,24
+53,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,43,44,2,,,0
+54,Harshit Kapadia,analyst,,qa,False,44,44,43,1532.21,1549.39,43
+55,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,49,49,4,1550.05,1551.89,4
+56,Harshit Kapadia,analyst,,qa,False,62,65,63,1575.05,1592.63,63
+57,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,69,69,2,,,0
+58,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,105,107,34,1659.53,1672.5,34
+59,Harshit Kapadia,analyst,,qa,False,19,20,15,1673.98,1679.68,15
+60,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,32,32,30,1681.39,1692.98,32
+61,Harshit Kapadia,analyst,,qa,False,34,34,32,1694.04,1704.1,34
+62,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,117,117,116,1706.51,1758.64,121
+63,Moderator,moderator,,qa,False,13,13,13,1764.74,1775.82,26
+64,Sagar,analyst,,qa,False,47,48,47,1779.98,1797.76,52
+65,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,86,86,73,1799.96,1836.25,80
+66,Sagar,analyst,,qa,False,18,18,18,1837.86,1842.3,18
+67,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,57,57,50,1842.68,1863.4,53
+68,Sagar,analyst,,qa,False,21,21,15,1869.16,1873.8,15
+69,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,50,50,46,1873.8,1900.89,49
+70,Moderator,moderator,,qa,False,13,13,13,1909.94,1915.0,13
+71,Amit Dixit,analyst,,qa,False,52,52,52,1921.97,1942.9,52
+72,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,10,10,8,1944.97,1952.74,8
+73,Amit Dixit,analyst,,qa,False,7,7,7,1956.63,1958.97,7
+74,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,8,8,8,1959.47,1965.05,8
+75,Amit Dixit,analyst,,qa,False,31,30,26,1965.85,1976.72,26
+76,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,41,40,34,1978.82,1994.02,38
+77,Amit Dixit,analyst,,qa,False,8,9,8,1996.18,1998.3,8
+78,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,1,1,1,,,0
+79,Amit Dixit,analyst,,qa,False,7,8,7,1999.72,2001.74,7
+80,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,5,5,4,2002.05,2003.77,4
+81,Amit Dixit,analyst,,qa,False,54,54,52,2005.16,2024.56,54
+82,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,112,112,93,2025.4,2067.91,94
+83,Amit Dixit,analyst,,qa,False,8,8,8,2070.51,2073.27,8
+84,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,45,45,44,2074.59,2092.53,45
+85,Amit Dixit,analyst,,qa,False,70,70,66,2094.11,2117.59,68
+86,Ruchir Agrawal,management,Director (Finance) & CFO Cmde. S B Jamgaonkar (Retd.) – Director (Submarine and Heavy Engineering) (Mazagon Dock Shipbuilders Limited),qa,True,76,76,75,2118.8,2153.59,76
+87,Moderator,moderator,,qa,False,14,14,14,2159.67,2168.65,18
+88,Sanjeev Zarbade,analyst,,qa,False,40,40,38,2174.98,2193.04,40
+89,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,82,84,81,2195.29,2228.45,84
+90,Sanjeev Zarbade,analyst,,qa,False,54,55,52,2229.67,2255.8,57
+91,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,91,90,86,2256.72,2298.8,91
+92,Sanjeev Zarbade,analyst,,qa,False,44,43,35,2300.99,2315.81,40
+93,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,39,39,30,2316.4,2330.68,34
+94,Sanjeev Zarbade,analyst,,qa,False,32,32,24,2332.3,2343.7,27
+95,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,10,10,6,2346.85,2348.51,6
+96,Sanjeev Zarbade,analyst,,qa,False,4,4,0,,,0
+97,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,11,10,0,,,0
+98,Moderator,moderator,,qa,False,13,13,12,2366.8,2372.16,13
+99,Dipen Vakil,analyst,,qa,False,286,284,264,2376.37,2487.58,274
+100,Dipen Vakil,analyst,,qa,False,53,53,46,2494.94,2508.66,49
+101,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,93,92,87,2510.02,2538.93,89
+102,Dipen Vakil,analyst,,qa,False,61,60,57,2540.76,2556.11,61
+103,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,10,10,8,2556.99,2560.03,9
+104,Moderator,moderator,,qa,False,13,13,12,2566.81,2575.95,17
+105,Harshit Kapadia,analyst,,qa,False,45,45,43,2583.51,2598.97,47
+106,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,135,131,122,2599.55,2645.92,125
+107,Moderator,moderator,,qa,False,12,12,12,2654.9,2659.88,12
+108,Anirudh Murarka,analyst,,qa,False,29,29,29,2661.84,2679.99,35
+109,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,11,11,6,2683.26,2684.88,6
+110,Moderator,moderator,,qa,False,12,12,0,,,0
+111,Anirudh Murarka,analyst,,qa,False,5,5,5,2685.97,2696.28,5
+112,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,21,20,18,2697.21,2707.01,19
+113,Moderator,moderator,,qa,False,20,19,13,2707.41,2716.81,13
+114,Anirudh Murarka,analyst,,qa,False,2,2,2,,,0
+115,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,6,6,0,,,0
+116,Moderator,moderator,,qa,False,8,9,9,2744.93,2747.75,9
+117,Anirudh Murarka,analyst,,qa,False,14,14,12,2748.31,2752.9,13
+118,Moderator,moderator,,qa,False,14,14,14,2756.44,2761.19,14
+119,Santhosh,analyst,,qa,False,38,38,36,2767.45,2783.71,38
+120,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,81,81,81,2784.75,2818.62,81
+121,Moderator,moderator,,qa,False,12,12,12,2827.78,2832.64,12
+122,Naveen Shetty,analyst,,qa,False,47,47,38,2836.59,2849.97,44
+123,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,5,5,5,2851.35,2852.43,5
+124,Naveen Shetty,analyst,,qa,False,1,1,0,,,0
+125,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,7,7,6,2855.19,2856.71,6
+126,Naveen Shetty,analyst,,qa,False,4,4,4,2858.88,2860.0,4
+127,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,6,7,7,2860.69,2862.83,7
+128,Naveen Shetty,analyst,,qa,False,8,8,6,2864.58,2867.48,8
+129,Moderator,moderator,,qa,False,13,13,13,2871.53,2876.65,13
+130,Rakesh Roy,analyst,,qa,False,45,45,42,2879.4,2892.88,45
+131,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,178,179,168,2894.57,2967.24,180
+132,Rakesh Roy,analyst,,qa,False,41,39,24,2968.03,2980.79,33
+133,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,103,103,100,2982.61,3026.35,106
+134,Rakesh Roy,analyst,,qa,False,24,24,16,3026.99,3038.95,29
+135,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,23,23,5,3045.47,3048.65,6
+136,Rakesh Roy,analyst,,qa,False,9,8,6,3053.76,3055.4,7
+137,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,2,2,1,,,0
+138,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,5,5,2,,,0
+139,Rakesh Roy,analyst,,qa,False,3,3,2,,,0
+140,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,9,9,1,,,0
+141,Rakesh Roy,analyst,,qa,False,14,14,2,,,0
+142,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,10,10,0,,,0
+143,Rakesh Roy,analyst,,qa,False,7,7,0,,,0
+144,Moderator,moderator,,qa,False,15,15,1,,,0
+145,Shivam Parikh,analyst,,qa,False,52,52,49,3103.5,3120.96,51
+146,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,7,7,3,3122.44,3124.04,3
+147,Shivam Parikh,analyst,,qa,False,46,45,37,3128.26,3147.36,39
+148,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,40,40,35,3149.87,3162.64,35
+149,Moderator,moderator,,qa,False,12,12,12,3169.94,3174.66,12
+150,Rupam Jaiswal,analyst,,qa,False,166,165,149,3181.56,3241.53,164
+151,Rupam Jaiswal,analyst,,qa,False,19,19,19,3242.76,3248.94,19
+152,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,50,49,46,3248.94,3267.0,50
+153,Rupam Jaiswal,analyst,,qa,False,30,29,26,3268.53,3279.58,26
+154,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,109,109,107,3280.27,3322.2,107
+155,Rupam Jaiswal,analyst,,qa,False,76,76,69,3322.86,3347.18,74
+156,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,33,33,1,,,0
+157,Moderator,moderator,,qa,False,15,15,15,3366.59,3371.85,15
+158,Praveen Desai,analyst,,qa,False,10,10,1,,,0
+159,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,15,15,2,,,0
+160,Moderator,moderator,,qa,False,10,10,8,3390.1,3393.6,8
+161,Biju George,management,"Director (Shipbuilding) Cdr. Vasudev Puranik, IN (Retd.) – Director (Corporate Planning and Personnel)",qa,False,71,71,4,3397.87,3398.87,4
+162,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,60,60,27,3443.93,3456.27,29
+163,Moderator,moderator,,qa,False,7,8,6,3456.27,3465.37,7
+164,Praveen Desai,analyst,,qa,False,9,9,8,3474.65,3477.51,10
+165,Moderator,moderator,,qa,False,23,23,23,3482.73,3492.15,23
+166,Jyoti,host,,qa,False,50,50,45,3494.56,3507.94,49
+167,Capt. Jagmohan,management,Chairman and Managing Director,qa,True,2,2,2,,,0
+168,Moderator,moderator,,qa,False,24,24,23,3510.75,3518.53,24
