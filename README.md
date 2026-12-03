@@ -19,6 +19,7 @@ Data is as of October 2026: Project 1 uses accounts downloaded on 15-Oct-2026, P
 | 9 | [Risk analysis: Value at Risk](09-risk-analysis-var/) | ₹1 crore portfolio of six NSE-listed ETFs | Historical, parametric and Monte Carlo VaR and Expected Shortfall, backtests (Python) | One-day 99% VaR ₹1.56 lakh (historical) against ₹1.29 lakh (normal); the normal model fails the backtest |
 | 10 | [Options pricing](10-options-pricing/) | NIFTY 50 index options, 30-Oct-2026 | Black-Scholes, binomial trees, Greeks, implied volatility, delta hedging (Python) | 23-Nov-2026 at-the-money implied volatility 14.07%; puts struck 5% below the forward trade at 4.41 volatility points more than calls struck 5% above it |
 | 12 | [Personal inflation tracker](12-personal-inflation-tracker/) | Public US grocery receipts and BLS prices | Reweight food price changes by receipt spending, benchmark OCR and track the gap | Basket inflation of 2.69% against official food-at-home inflation of 2.50% in October 2026 |
+| 14 | [Money mule detection on synthetic bank transfers](14-money-mule-detection/) | IBM HI-Small | Compare four detectors and their recovery of labelled laundering attempts. | The graph model found 68 of 86 labelled laundering attempts (79.1%) |
 
 ## Selected charts
 
