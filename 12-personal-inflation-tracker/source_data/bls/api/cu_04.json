@@ -1,0 +1,15989 @@
+{
+"request": {
+"seriesid": [
+"CUUR0000SS16014",
+"CUUR0000SEFT",
+"CUUR0000SEFT01",
+"CUUR0000SEFT02",
+"CUUR0000SEFT03",
+"CUUR0000SEFT04",
+"CUUR0000SS18041",
+"CUUR0000SS18042",
+"CUUR0000SS18043",
+"CUUR0000SS1804B",
+"CUUR0000SEFT05",
+"CUUR0000SEFT06",
+"CUUR0000SS18064",
+"CUUR0000SAF1",
+"CUUR0000SA0"
+],
+"startyear": "2017",
+"endyear": "2026"
+},
+"response": {
+"status": "REQUEST_SUCCEEDED",
+"responseTime": 177,
+"message": [],
+"Results": {
+"series": [
+{
+"seriesID": "CUUR0000SS16014",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "200.800",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "197.435",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "195.191",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "193.031",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "192.969",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "189.346",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "193.580",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "195.867",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "191.704",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "188.258",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "192.582",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "184.712",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "190.288",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "186.408",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "189.574",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "194.585",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "190.400",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "183.405",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "186.096",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "185.771",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "190.830",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "189.917",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "193.651",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "193.802",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "192.581",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "189.740",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "191.471",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "191.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "193.219",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "188.346",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "190.492",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "195.218",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "194.059",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "193.985",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "189.144",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "193.171",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "190.364",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "189.187",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "186.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "186.378",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "187.344",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "188.993",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "187.431",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "191.894",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "187.269",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "188.290",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "184.910",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "187.943",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "186.661",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "187.805",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "189.680",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "183.299",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "187.065",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "181.100",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "181.644",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "184.416",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "180.815",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "175.392",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "174.905",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "173.364",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "167.854",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "163.036",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "167.774",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "167.359",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "166.882",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "169.015",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "163.721",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "163.536",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "158.114",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "162.316",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "160.678",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "164.662",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "152.257",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "152.586",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "146.492",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "151.943",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "152.233",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "150.416",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "146.200",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "150.341",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "155.000",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "157.529",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "152.620",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "153.091",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "155.218",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "156.855",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "155.843",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "159.866",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "157.808",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "160.706",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "155.436",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "158.600",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "153.710",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "158.277",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "158.316",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "158.215",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "156.709",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "158.126",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "152.969",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "150.528",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "156.816",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "158.108",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "157.522",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "151.861",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "156.669",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "156.390",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "157.740",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "156.482",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "155.154",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "153.651",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "152.853",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "296.503",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "294.600",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "295.777",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "296.703",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "297.458",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "295.607",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "295.602",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "295.685",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "293.803",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "291.391",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "292.281",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "287.735",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "290.522",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "289.689",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "290.739",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "291.243",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "290.341",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "289.271",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "288.647",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "285.624",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "286.303",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "285.926",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "285.531",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "286.552",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "286.208",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "286.372",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "287.750",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "288.695",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "286.978",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "287.747",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "286.990",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "286.597",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "285.627",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "284.666",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "285.150",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "287.266",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "286.826",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "286.995",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "286.826",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "285.382",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "285.912",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "285.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "284.346",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "281.225",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "279.029",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "277.978",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "276.837",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "277.766",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "275.682",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "276.318",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "273.916",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "268.568",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "263.252",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "260.199",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "257.224",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "252.102",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "248.709",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "246.133",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "245.111",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "242.853",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "239.401",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "236.881",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "236.318",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "234.343",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "233.438",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "234.685",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "233.756",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "233.516",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "231.763",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "233.624",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "232.288",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "233.772",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "233.326",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "235.469",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "235.174",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "235.070",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "234.238",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "234.825",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "228.741",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "227.332",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "223.574",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "224.916",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "225.287",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "225.067",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "225.139",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "225.131",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "225.144",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "226.512",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "225.006",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "226.096",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "225.417",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "225.412",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "223.868",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "224.596",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "225.314",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "224.656",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "224.795",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "224.865",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "225.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "224.880",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "224.660",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "225.182",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "224.164",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "223.989",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "223.355",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "223.920",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "224.303",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "223.598",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "224.299",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "223.981",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "224.695",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "224.590",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "225.484",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "225.880",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "224.746",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "223.505",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "223.347",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT01",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "320.558",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "329.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "334.711",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "336.804",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "336.618",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "334.879",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "327.594",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "320.996",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "313.949",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "317.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "313.127",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "307.545",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "320.533",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "331.339",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "327.682",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "330.598",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "325.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "321.499",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "314.467",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "308.666",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "306.785",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "306.049",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "302.084",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "310.212",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "313.961",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "320.344",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "325.348",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "324.996",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "324.254",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "317.487",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "312.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "311.404",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "306.698",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "303.199",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "303.465",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "305.878",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "312.019",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "323.235",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "320.836",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "322.954",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "321.022",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "316.550",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "312.678",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "308.897",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "304.929",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "301.463",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "296.570",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "306.115",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "314.742",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "310.710",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "309.488",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "301.106",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "295.237",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "290.324",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "281.133",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "275.822",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "261.730",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "260.641",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "257.910",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "261.713",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "261.290",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "262.246",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "259.799",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "259.660",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "259.186",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "256.757",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "254.956",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "250.762",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "246.905",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "254.156",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "249.037",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "253.517",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "259.159",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "261.041",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "260.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "258.646",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "256.798",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "259.710",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "250.847",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "246.051",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "240.203",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "238.148",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "237.823",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "238.563",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "243.986",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "247.704",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "251.256",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "252.637",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "251.975",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "245.588",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "243.139",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "241.267",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "238.488",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "237.742",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "233.887",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "238.408",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "239.649",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "249.618",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "251.155",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "251.893",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "251.057",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "246.257",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "241.826",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "242.638",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "240.426",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "241.186",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "242.409",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "242.356",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "249.212",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "248.632",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "253.673",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "253.329",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "254.128",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "247.590",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "246.728",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "240.471",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "240.672",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT02",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "213.543",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "211.179",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "211.665",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "214.685",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "214.902",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "211.081",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "212.732",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "211.909",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "211.845",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "209.819",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "214.827",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "212.556",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "212.828",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "211.519",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "215.557",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "215.374",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "214.247",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "212.975",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "210.686",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "208.782",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "212.035",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "214.095",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "213.013",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "212.243",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "210.422",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "210.668",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "213.166",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "211.395",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "210.703",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "209.890",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "212.892",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "210.301",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "211.474",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "212.981",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "210.543",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "213.197",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "214.354",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "215.661",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "216.530",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "214.324",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "215.438",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "215.210",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "213.796",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "210.625",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "209.115",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "211.492",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "209.340",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "210.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "208.384",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "210.195",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "208.497",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "204.582",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "198.787",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "197.666",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "195.322",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "190.449",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "187.512",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "183.943",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "183.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "180.914",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "179.325",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "177.439",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "176.741",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "173.802",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "172.850",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "173.015",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "171.334",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "171.443",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "170.840",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "174.222",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "173.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "173.546",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "173.392",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "174.852",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "174.231",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "173.396",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "174.635",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "172.642",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "168.064",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "168.182",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "165.763",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "166.066",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "168.087",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "167.453",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "164.947",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "165.816",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "167.637",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "167.524",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "166.817",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "168.036",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "165.470",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "167.445",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "164.873",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "166.353",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "166.001",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "166.665",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "167.150",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "167.184",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "167.738",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "167.675",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "167.498",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "167.523",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "166.446",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "165.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "165.913",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "168.459",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "168.199",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "167.435",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "166.742",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "167.012",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "169.368",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "168.058",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "169.673",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "169.533",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "166.749",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "167.437",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "166.034",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT03",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "316.391",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "313.908",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "316.813",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "313.707",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "315.268",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "314.594",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "316.607",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "314.564",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "313.478",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "313.987",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "311.921",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "310.647",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "314.818",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "310.588",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "307.905",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "311.349",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "311.673",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "312.188",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "312.695",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "307.273",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "308.357",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "305.149",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "306.984",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "306.131",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "308.768",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "306.727",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "307.989",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "312.857",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "311.568",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "312.532",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "313.274",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "311.209",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "310.667",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "310.956",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "312.105",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "317.664",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "316.589",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "314.032",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "314.181",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "310.783",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "315.683",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "316.614",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "312.833",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "306.191",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "304.771",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "304.987",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "305.464",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "308.003",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "304.036",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "305.205",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "302.864",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "297.641",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "292.451",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "287.636",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "285.590",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "280.691",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "276.331",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "274.765",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "275.042",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "270.643",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "265.007",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "261.638",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "260.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "260.318",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "257.550",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "262.018",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "261.342",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "259.836",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "255.377",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "260.072",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "259.768",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "262.196",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "260.175",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "262.682",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "264.843",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "265.419",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "260.068",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "263.338",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "253.683",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "252.516",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "246.369",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "248.192",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "251.090",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "250.993",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "251.931",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "251.208",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "249.846",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "253.748",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "251.952",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "253.543",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "254.320",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "254.084",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "251.247",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "252.293",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "257.227",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "255.975",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "255.071",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "253.207",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "253.990",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "252.543",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "252.203",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "253.824",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "252.261",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "251.747",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "250.284",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "250.755",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "254.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "252.132",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "250.988",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "252.565",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "248.967",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "250.644",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "252.379",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "254.475",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "253.425",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "249.815",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "250.968",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT04",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "328.158",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "327.891",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "331.591",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "329.695",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "327.784",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "326.488",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "326.377",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "326.363",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "324.919",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "324.785",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "315.203",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "310.529",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "318.044",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "321.500",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "317.838",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "318.887",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "315.636",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "314.800",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "317.700",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "316.009",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "314.336",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "309.834",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "309.735",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "314.148",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "314.199",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "316.095",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "312.581",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "311.227",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "311.299",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "313.901",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "311.519",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "313.344",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "310.732",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "303.103",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "304.465",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "308.614",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "306.169",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "307.903",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "305.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "304.692",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "305.094",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "303.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "303.701",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "302.142",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "296.992",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "291.027",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "289.328",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "292.166",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "290.779",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "291.838",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "287.733",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "281.164",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "278.624",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "274.716",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "274.890",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "267.198",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "265.883",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "260.302",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "260.460",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "258.559",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "255.573",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "252.819",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "251.898",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "250.568",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "252.980",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "253.190",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "251.738",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "253.813",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "251.557",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "247.243",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "248.830",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "251.914",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "251.466",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "252.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "249.663",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "250.476",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "250.637",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "251.238",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "249.685",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "245.756",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "242.536",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "238.479",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "239.777",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "243.518",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "245.026",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "244.210",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "242.717",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "243.693",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "241.744",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "242.041",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "245.227",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "244.427",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "243.805",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "239.480",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "240.595",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "242.472",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "243.616",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "242.136",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "241.753",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "241.829",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "241.403",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "240.715",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "241.506",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "241.150",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "243.367",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "237.141",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "236.714",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "238.813",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "241.697",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "240.519",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "239.717",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "238.641",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "239.119",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "240.292",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "240.737",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "240.415",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "241.006",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SS18041",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "193.437",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "195.400",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "198.894",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "198.307",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "198.640",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "194.472",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "195.074",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "194.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "194.988",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "194.007",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "187.739",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "187.112",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "189.097",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "189.652",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "188.121",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "189.691",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "187.026",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "182.225",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "187.549",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "189.803",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "188.335",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "183.959",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "182.035",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "188.137",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "187.639",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "189.361",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "190.609",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "186.477",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "188.787",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "191.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "191.308",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "193.569",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "188.461",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "183.647",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "186.556",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "188.199",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "186.494",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "189.360",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "186.765",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "187.271",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "187.003",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "185.177",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "189.390",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "185.828",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "182.566",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "177.628",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "178.359",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "180.849",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "180.402",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "183.440",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "183.084",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "179.506",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "179.343",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "176.295",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "177.007",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "170.132",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "169.219",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "166.855",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "166.822",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "163.918",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "163.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "159.855",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "161.630",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "160.383",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "161.153",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "160.591",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "161.073",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "162.408",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "160.754",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "159.153",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "156.383",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "156.291",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "156.469",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "157.718",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "157.353",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "158.073",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "158.413",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "156.671",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "158.062",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "156.131",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "155.945",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "151.423",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "151.537",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "155.080",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "156.424",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "154.906",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "157.283",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "156.180",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "153.909",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "153.657",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "155.606",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "157.818",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "155.350",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "151.442",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "153.155",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "155.309",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "156.019",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "153.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "155.329",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "154.680",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "152.040",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "152.085",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "155.250",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "156.251",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "155.686",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "149.053",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "147.332",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "151.075",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "154.197",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "153.582",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "153.477",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "153.262",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "153.447",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "152.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "152.203",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "151.880",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "151.976",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SS18042",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "209.054",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "204.061",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "208.682",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "201.615",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "199.386",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "200.295",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "203.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "206.008",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "203.831",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "200.186",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "193.750",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "192.975",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "193.835",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "196.351",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "196.549",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "198.883",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "190.435",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "197.014",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "196.404",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "205.566",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "193.337",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "189.654",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "193.463",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "191.216",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "193.277",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "192.982",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "188.741",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "192.365",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "189.378",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "191.349",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "191.163",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "190.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "187.583",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "188.935",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "189.168",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "188.165",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "184.684",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "185.198",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "186.086",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "184.395",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "186.467",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "187.276",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "186.398",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "184.340",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "182.957",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "182.920",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "181.896",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "180.416",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "177.294",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "178.384",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "171.560",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "166.627",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "165.062",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "164.586",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "164.812",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "159.751",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "158.726",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "157.966",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "156.702",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "153.532",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "151.029",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "149.415",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "148.166",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "147.929",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "147.522",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "150.634",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "151.107",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "151.370",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "148.693",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "149.458",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "149.988",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "150.225",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "149.616",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "148.742",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "145.746",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "146.043",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "145.706",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "149.349",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "147.653",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "146.395",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "146.246",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "140.679",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "141.371",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "144.982",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "141.217",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "142.800",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "139.153",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "141.383",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "141.286",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "142.280",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "132.236",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "141.841",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "140.382",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "140.908",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "137.756",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "136.855",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "135.054",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "137.788",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "137.562",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "136.383",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "136.757",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "139.427",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "137.624",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "135.346",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "136.005",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "131.829",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "133.648",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "134.758",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "139.094",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "134.230",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "137.629",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SS18043",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "195.306",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "191.644",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "193.532",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "193.302",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "191.264",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "192.948",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "192.025",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "192.652",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "188.046",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "189.959",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "187.723",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "184.268",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "188.329",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "190.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "188.852",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "187.984",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "186.763",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "188.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "190.519",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "186.607",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "184.647",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "184.649",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "185.123",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "184.174",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "187.400",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "188.591",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "186.019",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "186.584",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "186.319",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "185.727",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "185.222",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "185.850",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "186.525",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "182.894",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "183.020",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "184.237",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "183.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "182.988",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "180.676",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "180.093",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "180.844",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "179.364",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "179.702",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "178.416",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "174.761",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "171.440",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "169.537",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "171.422",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "171.534",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "171.428",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "168.790",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "163.626",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "161.780",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "159.371",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "158.019",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "154.500",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "152.921",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "148.778",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "149.097",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "149.626",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "147.513",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "145.779",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "145.409",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "144.037",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "145.396",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "145.985",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "145.174",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "146.828",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "145.908",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "142.269",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "144.358",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "147.042",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "146.328",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "146.899",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "144.213",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "145.515",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "145.313",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "146.336",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "145.255",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "142.018",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "139.344",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "137.783",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "137.868",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "140.213",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "140.420",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "140.577",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "139.393",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "140.151",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "139.338",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "140.373",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "142.013",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "140.177",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "140.588",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "139.210",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "139.087",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "139.646",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "140.417",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "138.692",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "138.051",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "139.112",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "138.835",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "139.302",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "140.639",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "139.867",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "141.983",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "139.254",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "138.340",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "137.610",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "137.858",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "137.484",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "135.768",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "134.162",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "134.224",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "136.956",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "137.275",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "137.676",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "138.255",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SS1804B",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "400.622",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "414.477",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "417.542",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "420.846",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "418.242",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "430.352",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "413.559",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "402.802",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "438.033",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "435.922",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "386.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "381.450",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "402.363",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "408.646",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "401.968",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "399.364",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "398.160",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "408.107",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "378.931",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "389.471",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "395.447",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "367.786",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "378.955",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "415.142",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "373.341",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "373.749",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "358.741",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "354.382",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "351.029",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "370.066",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "360.012",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "355.788",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "358.436",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "327.083",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "326.314",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "338.391",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "339.517",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "349.266",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "361.279",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "357.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "354.428",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "340.530",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "345.527",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "345.214",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "344.226",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "320.245",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "310.638",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "319.663",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "319.614",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "320.807",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "312.945",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "312.455",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "306.211",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "300.578",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "303.791",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "301.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "303.008",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "296.466",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "295.350",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "290.816",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "288.987",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "288.693",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "281.165",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "282.128",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "286.159",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "285.761",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "282.061",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "282.339",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "280.216",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "274.267",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "276.382",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "283.399",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "283.978",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "286.311",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "284.848",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "283.292",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "278.807",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "283.890",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "280.084",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "274.895",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "275.419",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "270.737",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "273.245",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "276.271",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "287.716",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "279.078",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "276.772",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "281.894",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "276.898",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "279.160",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "280.247",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "277.290",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "274.456",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "271.448",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "271.146",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "272.619",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "283.496",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "276.475",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "281.022",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "281.013",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "279.555",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "275.703",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "275.246",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "272.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "274.893",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "268.969",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "270.968",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "272.366",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "279.602",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "281.880",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "283.099",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "281.413",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "283.809",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "279.845",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "278.928",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "280.831",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "274.381",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT05",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "237.071",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "225.624",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "227.806",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "231.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "229.476",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "225.495",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "221.995",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "224.717",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "221.736",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "222.651",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "227.496",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "226.941",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "227.820",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "224.927",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "227.012",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "229.612",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "227.539",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "227.326",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "225.384",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "224.012",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "224.948",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "225.580",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "224.646",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "224.916",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "226.395",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "223.727",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "224.791",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "225.509",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "221.809",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "224.699",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "225.451",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "223.942",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "222.490",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "220.871",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "222.026",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "222.817",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "220.633",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "215.686",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "214.841",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "213.534",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "216.328",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "213.793",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "205.068",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "205.838",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "204.744",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "205.866",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "206.370",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "205.666",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "202.011",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "198.959",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "202.920",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "198.654",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "196.455",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "196.443",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "190.637",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "187.551",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "186.204",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "185.990",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "186.108",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "185.450",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "180.697",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "176.722",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "176.483",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "174.247",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "173.949",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "173.891",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "172.045",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "172.967",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "172.794",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "172.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "174.361",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "171.910",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "173.016",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "172.509",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "173.111",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "176.077",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "176.468",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "176.949",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "172.296",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "171.917",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "165.818",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "167.801",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "170.380",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "170.783",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "168.867",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "169.998",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "168.936",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "168.992",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "167.274",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "168.373",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "166.239",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "168.237",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "167.895",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "168.788",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "168.352",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "163.715",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "162.001",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "160.661",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "160.068",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "161.276",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "160.732",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "158.910",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "159.099",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "159.256",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "158.529",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "157.518",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "157.439",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "158.071",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "158.556",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "158.564",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "158.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "158.870",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "158.034",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "158.718",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "157.670",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "158.869",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "159.088",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SEFT06",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "178.635",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "177.306",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "176.431",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "178.087",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "179.486",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "178.899",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "178.334",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "179.938",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "178.236",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "174.304",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "177.426",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "172.692",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "172.026",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "170.339",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "173.256",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "172.112",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "172.665",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "171.745",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "171.105",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "169.539",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "169.872",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "171.231",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "170.795",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "170.950",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "169.681",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "169.534",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "171.149",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "172.210",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "170.223",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "171.142",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "169.710",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "170.246",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "169.685",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "170.224",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "170.980",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "170.272",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "169.814",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "169.154",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "169.513",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "169.094",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "167.947",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "168.839",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "168.529",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "167.314",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "166.645",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "166.155",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "165.782",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "164.327",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "162.747",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "163.007",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "161.454",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "158.545",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "154.756",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "153.219",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "150.805",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "148.522",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "147.038",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "146.306",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "144.642",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "143.576",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "141.367",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "139.888",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "140.354",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "138.441",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "137.457",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "138.192",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "138.266",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "137.999",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "137.879",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "138.854",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "136.555",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "137.091",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "136.586",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "138.370",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "138.366",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "138.020",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "138.084",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "138.257",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "134.325",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "133.956",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "132.477",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "135.649",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "133.558",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "131.944",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "131.899",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "131.545",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "131.543",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "132.198",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "131.241",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "132.682",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "131.520",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "130.990",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "130.856",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "132.785",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "132.425",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "130.588",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "130.615",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "131.068",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "131.877",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "130.938",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "131.028",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "132.367",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "131.669",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "131.823",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "130.641",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "132.714",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "132.324",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "131.227",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "131.501",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "130.625",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "132.058",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "132.190",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "132.340",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "132.607",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "132.131",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "131.514",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "131.139",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SS18064",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "165.348",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "163.369",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "162.716",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "159.940",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "160.914",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "161.223",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "163.795",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "160.047",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "162.848",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "162.911",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "163.917",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "163.348",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "161.580",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "160.176",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "159.609",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "159.233",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "161.492",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "162.048",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "161.035",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "158.653",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "158.840",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "159.262",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "159.178",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "157.921",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "156.390",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "154.253",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "155.099",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "156.469",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "152.699",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "154.973",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "157.950",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "157.348",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "157.465",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "157.704",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "156.599",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "157.393",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "155.488",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "152.834",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "155.546",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "153.889",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "153.161",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "158.044",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "159.807",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "159.002",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "158.123",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "154.871",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "154.720",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "153.080",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "153.464",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "154.841",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "152.579",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "151.498",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "146.974",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "144.789",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "143.303",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "143.791",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "140.056",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "141.893",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "141.258",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "138.107",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "136.820",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "132.018",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "134.053",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "128.841",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "131.813",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "132.451",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "131.831",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "133.939",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "133.529",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "133.706",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "131.188",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "129.262",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "128.115",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "129.200",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "126.500",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "128.535",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "128.163",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "128.687",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "133.450",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "133.401",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "132.980",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "133.665",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "128.787",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "128.071",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "125.510",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "125.396",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "125.949",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "124.551",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "123.735",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "127.190",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "126.641",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "126.068",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "126.934",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "127.224",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "127.953",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "127.179",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "126.146",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "127.260",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "125.311",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "125.257",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "125.224",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "128.747",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "129.564",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "129.814",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "127.924",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "129.643",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "128.533",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "127.947",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "125.541",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "125.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "126.216",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "124.350",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "125.544",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "127.928",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "128.945",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "127.464",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "127.277",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SAF1",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "352.359",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "350.905",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "350.418",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "350.164",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "349.731",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "349.032",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "348.499",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "346.796",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "346.564",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "345.165",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "343.795",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "341.721",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "342.405",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "341.295",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "340.036",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "339.498",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "338.598",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "337.747",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "337.751",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "336.274",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "335.517",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "333.566",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "332.904",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "332.678",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "332.083",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "330.750",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "330.561",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "329.710",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "329.120",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "328.678",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "328.043",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "327.731",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "327.327",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "325.409",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "325.172",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "325.731",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "324.704",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "324.100",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "323.523",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "322.556",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "322.249",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "321.566",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "320.863",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "320.569",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "319.136",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "316.839",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "315.857",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "315.323",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "313.142",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "310.875",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "308.532",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "305.041",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "302.038",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "298.711",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "295.728",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "292.794",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "289.772",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "286.966",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "285.507",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "284.205",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "281.506",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "279.135",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "278.127",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "276.206",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "274.212",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "273.090",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "271.812",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "271.363",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "270.938",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "270.023",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "269.069",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "269.828",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "269.163",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "269.079",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "268.863",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "269.770",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "268.439",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "266.757",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "262.708",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "261.876",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "261.057",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "259.823",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "259.467",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "259.632",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "258.943",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "258.410",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "258.274",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "258.064",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "258.110",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "257.708",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "257.724",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "257.222",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "256.417",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "255.210",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "254.379",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "254.358",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "254.393",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "254.077",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "253.746",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "253.231",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "253.098",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "253.209",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "252.370",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "252.266",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "252.361",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "251.238",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "250.871",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "251.364",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "250.993",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "250.493",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "250.214",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "249.653",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "250.016",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "249.739",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "249.165",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "248.791",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "248.242",
+"footnotes": [
+{}
+]
+}
+]
+},
+{
+"seriesID": "CUUR0000SA0",
+"data": [
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "337.511",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "336.940",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "334.980",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "333.918",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "333.952",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "335.123",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "333.020",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "330.213",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "326.785",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "325.252",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "324.054",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "324.122",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "-",
+"footnotes": [
+{
+"code": "X",
+"text": "Data unavailable due to the 2025 lapse in appropriations"
+}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "324.800",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "323.976",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "323.048",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "322.561",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "321.465",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "320.795",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "319.799",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "319.082",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "317.671",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "315.605",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "315.493",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "315.664",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "315.301",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "314.796",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "314.540",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "314.175",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "314.069",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "313.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "312.332",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "310.326",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "308.417",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "306.746",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "307.051",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "307.671",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "307.789",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "307.026",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "305.691",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "305.109",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "304.127",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "303.363",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "301.836",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "300.840",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "299.170",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "296.797",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "297.711",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "298.012",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "296.808",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "296.171",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "296.276",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "296.311",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "292.296",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "289.109",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "287.504",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "283.716",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "281.148",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "278.802",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "277.948",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "276.589",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "274.310",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "273.567",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "273.003",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "271.696",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "269.195",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "267.054",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "264.877",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "263.014",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "261.582",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "260.474",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "260.229",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "260.388",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "260.280",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "259.918",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "259.101",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "257.797",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "256.394",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "256.389",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "258.115",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "258.678",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "257.971",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "256.974",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "257.208",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "257.346",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "256.759",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "256.558",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "256.571",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "256.143",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "256.092",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "255.548",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "254.202",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "252.776",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "251.712",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "251.233",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "252.038",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "252.885",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "252.439",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "252.146",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "252.006",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "251.989",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "251.588",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "250.546",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "249.554",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "248.991",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "247.867",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "246.524",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "246.669",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "246.663",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "246.819",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "245.519",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "244.786",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "244.955",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "244.733",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "244.524",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "243.801",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "243.603",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "242.839",
+"footnotes": [
+{}
+]
+}
+]
+}
+]
+}
+}
+}
