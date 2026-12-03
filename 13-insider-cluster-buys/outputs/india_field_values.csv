@@ -1,0 +1,341 @@
+field,source,value,n
+category,nse_api,Employees/Designated Employees,184065
+category,nse_api,Promoters,49262
+category,nse_api,Promoter Group,39705
+category,nse_api,Other,23272
+category,nse_api,-,18970
+category,nse_api,Director,12011
+category,nse_api,Immediate relative,7210
+category,nse_api,Key Managerial Personnel,6792
+category,nse_api,Connected Person,201
+category,nse_api,Ex-Employee,34
+category,nse_api,KOTAK MAHINDRA BANK LTD,32
+category,nse_api,Market Maker,22
+category,nse_api,PUBLIC,22
+category,nse_api,ESOPs Trust,19
+category,nse_api,Connected Person (Employee of Wholly-Owned Subsidiary),18
+category,nse_api,Connected person,18
+category,nse_api,Sponsor as per erstwhile SEBI (D & P) Regulations 1996,16
+category,nse_api,Ex-employee,7
+category,nse_api,OTHER,6
+category,nse_api,Advisor,5
+category,nse_api,Banker,5
+category,nse_api,Others,5
+category,nse_api,Past Employee,5
+category,nse_api,CONNECTED PERSON,4
+category,nse_api,EX-EMPLOYEE,4
+category,nse_api,EX-Employee,4
+category,nse_api,Ex- Employee,4
+category,nse_api,Fellow Subsidiary Employee,4
+category,nse_api,Security Trustee,4
+category,nse_api,Trust formed for implementation of Future Consumer Enterprise Limited Employee Stock Option Plan2014,4
+category,nse_api,Debenture Trustee,3
+category,nse_api,Deemed Connected Person,3
+category,nse_api,Ex - employee,3
+category,nse_api,Ex Employee,3
+category,nse_api,MARKET MAKER,3
+category,nse_api,"Mr. B. R. Goyal, Auditor of the Company, is one of the trustee of Jubilant Employees Welfare Trust",3
+category,nse_api,Others- Connected Person,3
+category,nse_api,kotak Mahindra bank limited,3
+category,nse_api,kotak mahindra bank limited,3
+category,nse_api,BUSINESS CONNECTION,2
+category,nse_api,Connected Perosn,2
+category,nse_api,Connected Person (Employee of Wholly-Owned Subsidiary of the Bank),2
+category,nse_api,Consultant,2
+category,nse_api,DEBENTURE TRUSTEE,2
+category,nse_api,Former Employee,2
+category,nse_api,Manoj Shenoy,2
+category,nse_api,Quinag Acqusition (FPI) Ltd,2
+category,nse_api,SECURITY TRUSTEE,2
+category,nse_api,"Sponsor as per earstwhile SEBI (D & P) Regulations, 1996",2
+category,nse_api,Trustees of PSPL ESOP Management Trust,2
+category,nse_api,connected Person,2
+category,nse_api,connected person,2
+category,nse_api,Advisor (Consultant),1
+category,nse_api,Brother of Paras Shantilal Savla (Promoter),1
+category,nse_api,Business Connection,1
+category,nse_api,Chairman OFSS Singapore,1
+category,nse_api,"Chairman of Foreign Subsidiary i.e Majesco, USA",1
+category,nse_api,Connected Person  (Employee of Bank?s Wholly-Owned Subsidiary,1
+category,nse_api,Connected Person Ex- Employee,1
+category,nse_api,Connected person-ex employee,1
+category,nse_api,Consultancy with Holding Company,1
+category,nse_api,Consultnat,1
+category,nse_api,EQUITY SHARES PLEDGEE,1
+category,nse_api,ESOP Trust,1
+category,nse_api,Esop Trust,1
+category,nse_api,Existing Shareholder,1
+category,nse_api,Existing shareholders,1
+category,nse_api,FINANCIAL CONSULTANT,1
+category,nse_api,HUF of Employee,1
+category,nse_api,Internal Auditor of Holding Company,1
+category,nse_api,Market maker,1
+category,nse_api,NOT MENTIONED IN THE FORM,1
+category,nse_api,Nalanda India Fund Limited,1
+category,nse_api,Other Connected Person,1
+category,nse_api,Others Connected Person (Earlier Employee),1
+category,nse_api,PLEDGEE,1
+category,nse_api,POONAM TALWAR,1
+category,nse_api,Person Acting in Concert,1
+category,nse_api,Person for which connected person (Manoj Savla) takes trading decisions,1
+category,nse_api,Pramod Vithal Kulkarni,1
+category,nse_api,Professional Consultant,1
+category,nse_api,Public,1
+category,nse_api,Sunil Prabhune,1
+category,nse_api,YES,1
+category,nse_api,Yes,1
+category,nse_api,ex-employee,1
+category,nse_api,former Employee,1
+category,nse_api,other,1
+category,nse_api,others,1
+category,nse_xbrl,Employees/Designated Employees,1971
+category,nse_xbrl,Promoters,1621
+category,nse_xbrl,Promoter Group,1431
+category,nse_xbrl,Trust,331
+category,nse_xbrl,Other,306
+category,nse_xbrl,Director,232
+category,nse_xbrl,Key Managerial Personnel,169
+category,nse_xbrl,Immediate relative,165
+category_raw,nse_api,Employees/Designated Employees,183907
+category_raw,nse_api,Promoters,49249
+category_raw,nse_api,Promoter Group,39687
+category_raw,nse_api,Other,23272
+category_raw,nse_api,-,18970
+category_raw,nse_api,Director,11985
+category_raw,nse_api,Immediate relative,7156
+category_raw,nse_api,Key Managerial Personnel,6792
+category_raw,nse_api,Connected Person,201
+category_raw,nse_api,Designated Person,121
+category_raw,nse_api,Ex-Employee,34
+category_raw,nse_api,KOTAK MAHINDRA BANK LTD,32
+category_raw,nse_api,Market Maker,22
+category_raw,nse_api,PUBLIC,22
+category_raw,nse_api,ESOPs Trust,19
+category_raw,nse_api,Connected Person (Employee of Wholly-Owned Subsidiary),18
+category_raw,nse_api,Connected person,18
+category_raw,nse_api,Sponsor as per erstwhile SEBI (D & P) Regulations 1996,16
+category_raw,nse_api,Director's Daughter,13
+category_raw,nse_api,Employee of Subsidiary Company,9
+category_raw,nse_api,Immediate relative of connected person,9
+category_raw,nse_api,Member of Promoter Group,9
+category_raw,nse_api,Employee/Designated Employee,8
+category_raw,nse_api,Promoter,8
+category_raw,nse_api,DIRECTOR,7
+category_raw,nse_api,Ex-employee,7
+category_raw,nse_api,OTHER,6
+category_raw,nse_api,Advisor,5
+category_raw,nse_api,Banker,5
+category_raw,nse_api,Connected Person (Earlier  Designated Employee),5
+category_raw,nse_api,Designated Employee,5
+category_raw,nse_api,Employee,5
+category_raw,nse_api,Others,5
+category_raw,nse_api,PROMOTER GROUP,5
+category_raw,nse_api,Past Employee,5
+category_raw,nse_api,CONNECTED PERSON,4
+category_raw,nse_api,EX-EMPLOYEE,4
+category_raw,nse_api,EX-Employee,4
+category_raw,nse_api,Ex- Employee,4
+category_raw,nse_api,Fellow Subsidiary Employee,4
+category_raw,nse_api,IMMEDIATE RELATIVE,4
+category_raw,nse_api,Non-Promoter Group,4
+category_raw,nse_api,Relative of Directors of the Company Bimal R. Thakkar and Bhavesh R. Thakkar,4
+category_raw,nse_api,Security Trustee,4
+category_raw,nse_api,Trust formed for implementation of Future Consumer Enterprise Limited Employee Stock Option Plan2014,4
+category_raw,nse_api,Debenture Trustee,3
+category_raw,nse_api,Deemed Connected Person,3
+category_raw,nse_api,Designated person,3
+category_raw,nse_api,Ex - employee,3
+category_raw,nse_api,Ex Employee,3
+category_raw,nse_api,MARKET MAKER,3
+category_raw,nse_api,"Mr. B. R. Goyal, Auditor of the Company, is one of the trustee of Jubilant Employees Welfare Trust",3
+category_raw,nse_api,Others- Connected Person,3
+category_raw,nse_api,Partners are related to Mr. Ashwin Kothari- Independent & Non-Executive Director,3
+category_raw,nse_api,Relative of the promoter Parul B. Thakkar,3
+category_raw,nse_api,kotak Mahindra bank limited,3
+category_raw,nse_api,kotak mahindra bank limited,3
+category_raw,nse_api,BUSINESS CONNECTION,2
+category_raw,nse_api,Connected Perosn,2
+category_raw,nse_api,Connected Person (Employee of Wholly-Owned Subsidiary of the Bank),2
+category_raw,nse_api,"Connected Person, Relative of Director",2
+category_raw,nse_api,Consultant,2
+category_raw,nse_api,DEBENTURE TRUSTEE,2
+category_raw,nse_api,Former Employee,2
+category_raw,nse_api,Immediate Relative of Director,2
+category_raw,nse_api,Manoj Shenoy,2
+category_raw,nse_api,Partners are related to Mr. Ashwin Kothari-Independent & Non-Executive Director,2
+category_raw,nse_api,Promoter & Director,2
+category_raw,nse_api,Promoters & Promoters Group,2
+category_raw,nse_api,Quinag Acqusition (FPI) Ltd,2
+category_raw,nse_api,Relative of Employee,2
+category_raw,nse_api,Relative of employee,2
+category_raw,nse_api,SECURITY TRUSTEE,2
+category_raw,nse_api,"Sponsor as per earstwhile SEBI (D & P) Regulations, 1996",2
+category_raw,nse_api,Trustees of PSPL ESOP Management Trust,2
+category_raw,nse_api,connected Person,2
+category_raw,nse_api,connected person,2
+category_raw,nse_api,director,2
+category_raw,nse_api,"the partners of LLP are related to Shri Ashwin P Kothari, Non Executive Independent Director",2
+category_raw,nse_api,Advisor (Consultant),1
+category_raw,nse_api,Brother of Paras Shantilal Savla (Promoter),1
+category_raw,nse_api,Business Connection,1
+category_raw,nse_api,Chairman OFSS Singapore,1
+category_raw,nse_api,"Chairman of Foreign Subsidiary i.e Majesco, USA",1
+category_raw,nse_api,Connected Person  (Employee of Bank?s Wholly-Owned Subsidiary,1
+category_raw,nse_api,Connected Person Ex- Employee,1
+category_raw,nse_api,Connected person-ex employee,1
+category_raw,nse_api,Consultancy with Holding Company,1
+category_raw,nse_api,Consultnat,1
+category_raw,nse_api,Daughter of Arun Jain (Promoter / Chairman & Managing Director),1
+category_raw,nse_api,Designated Person - Former Employee,1
+category_raw,nse_api,Director  of Holding Company i.e. Sadbhav Engineering Limited,1
+category_raw,nse_api,EMPLOYEE OF THE SUBSIDIARY COMPANY,1
+category_raw,nse_api,EQUITY SHARES PLEDGEE,1
+category_raw,nse_api,ESOP Trust,1
+category_raw,nse_api,Esop Trust,1
+category_raw,nse_api,Ex- Director,1
+category_raw,nse_api,Ex-Director,1
+category_raw,nse_api,Existing Shareholder,1
+category_raw,nse_api,Existing shareholders,1
+category_raw,nse_api,FINANCIAL CONSULTANT,1
+category_raw,nse_api,HUF OF Director (Nitin Patel),1
+category_raw,nse_api,HUF in which Immediate relative director has more than 10% interest,1
+category_raw,nse_api,HUF of Employee,1
+category_raw,nse_api,Immediate Relative of Manoj Savla(Connected Person),1
+category_raw,nse_api,Immediate Relative of Promoter/ Promoter Group,1
+category_raw,nse_api,Immediate relative Connected person (Manoj Shantilal Savla,1
+category_raw,nse_api,Internal Auditor of Holding Company,1
+category_raw,nse_api,Managing Director,1
+category_raw,nse_api,Market maker,1
+category_raw,nse_api,NOT MENTIONED IN THE FORM,1
+category_raw,nse_api,Nalanda India Fund Limited,1
+category_raw,nse_api,Other Connected Person,1
+category_raw,nse_api,Other Connected person (Immediate relative of Independent Director,1
+category_raw,nse_api,Others Connected Person (Earlier Employee),1
+category_raw,nse_api,"PARTNERS OF LLP ARE RELATED TO SHRI ASHWIN KOTHARI, AN INDEPENDENT NON-EXECUTIVE DIRECTOR",1
+category_raw,nse_api,PLEDGEE,1
+category_raw,nse_api,POONAM TALWAR,1
+category_raw,nse_api,Partners are related to Mr. Ashwin Kothari- Independent & Non- Executive Director,1
+category_raw,nse_api,Partners are related to Mr. Ashwin Kothari- Independent & Non-Executive Director.,1
+category_raw,nse_api,Partners are related to Mr.Ashwin Kothari -Independent & Non-Executive Director,1
+category_raw,nse_api,Person Acting in Concert,1
+category_raw,nse_api,Person for which connected person (Manoj Savla) takes trading decisions,1
+category_raw,nse_api,Pramod Vithal Kulkarni,1
+category_raw,nse_api,Professional Consultant,1
+category_raw,nse_api,"Promoter, Chairman and Managing Director",1
+category_raw,nse_api,Promoters Immediate Relative,1
+category_raw,nse_api,Public,1
+category_raw,nse_api,Relative is Consultant of Holding Company,1
+category_raw,nse_api,Relative of Internal Auditor of Holding Company,1
+category_raw,nse_api,Son of Arun Jain(Promoter/Chairman&Managing Director),1
+category_raw,nse_api,Spouse of Ex-Employee,1
+category_raw,nse_api,Sunil Prabhune,1
+category_raw,nse_api,Wife of Arun Jain (Promoter/Chairman & Managing Director),1
+category_raw,nse_api,Wife of Arun Jain(Promoter/Chairman & Managing Director),1
+category_raw,nse_api,YES,1
+category_raw,nse_api,Yes,1
+category_raw,nse_api,ex-employee,1
+category_raw,nse_api,former Employee,1
+category_raw,nse_api,other,1
+category_raw,nse_api,others,1
+category_raw,nse_api,"the partners of LLP are related to Shri Ashwin P. Kothari, non-executive independent director",1
+category_raw,nse_xbrl,Designated Person,1726
+category_raw,nse_xbrl,Promoter Group,1431
+category_raw,nse_xbrl,Promoter,1005
+category_raw,nse_xbrl,Promoter and Director,616
+category_raw,nse_xbrl,Trust,331
+category_raw,nse_xbrl,Other,306
+category_raw,nse_xbrl,Employee,245
+category_raw,nse_xbrl,Director,232
+category_raw,nse_xbrl,KMP,169
+category_raw,nse_xbrl,Directors Immediate Relative,56
+category_raw,nse_xbrl,Immediate Relative,47
+category_raw,nse_xbrl,Employees Immediate Relative,31
+category_raw,nse_xbrl,Promoter Immediate Relative,31
+mode,nse_api,Market Sale,140638
+mode,nse_api,ESOP,88869
+mode,nse_api,Market Purchase,44125
+mode,nse_api,Revokation of Pledge,18693
+mode,nse_api,Pledge Creation,15838
+mode,nse_api,Off Market,6097
+mode,nse_api,Inter-se-Transfer,5760
+mode,nse_api,Others,4875
+mode,nse_api,Gift,4806
+mode,nse_api,Invocation of pledge,3371
+mode,nse_api,-,2537
+mode,nse_api,Preferential Offer,2143
+mode,nse_api,Scheme of Amalgamation/Merger/Demerger/Arrangement,1375
+mode,nse_api,Conversion of security,1130
+mode,nse_api,Public Right,910
+mode,nse_api,Bonus,652
+mode,nse_api,market purchases,1
+mode,nse_xbrl,Market Purchase,1955
+mode,nse_xbrl,Market Sale,1834
+mode,nse_xbrl,ESOP,896
+mode,nse_xbrl,Off Market,250
+mode,nse_xbrl,Pledge Creation,222
+mode,nse_xbrl,Gift,217
+mode,nse_xbrl,Inter-se-Transfer,156
+mode,nse_xbrl,Pledge Release,110
+mode,nse_xbrl,Invocation of pledge,107
+mode,nse_xbrl,ESOS,70
+mode,nse_xbrl,Allotment,65
+mode,nse_xbrl,Preferential Offer,65
+mode,nse_xbrl,-,56
+mode,nse_xbrl,Others,53
+mode,nse_xbrl,Revocation of Pledge,36
+mode,nse_xbrl,Block Deal,35
+mode,nse_xbrl,Buy Back,32
+mode,nse_xbrl,Inheritance,26
+mode,nse_xbrl,Scheme of Amalgamation/Merger/Demerger/Arrangement,25
+mode,nse_xbrl,Conversion of security,15
+mode,nse_xbrl,Public Right,1
+regulation,nse_api,7(2),338980
+regulation,nse_api,7(3),2840
+regulation,nse_xbrl,7(2),6226
+sec_type,nse_api,Equity Shares,335564
+sec_type,nse_api,ADR/GDR/FCCB,2248
+sec_type,nse_api,None,1351
+sec_type,nse_api,Warrants,936
+sec_type,nse_api,EQUITY SHARES,387
+sec_type,nse_api,Equity,378
+sec_type,nse_api,EQUITY,215
+sec_type,nse_api,Shares,147
+sec_type,nse_api,Equity shares,141
+sec_type,nse_api,Debentures,136
+sec_type,nse_api,Preference Shares,88
+sec_type,nse_api,Convertible Debenture,59
+sec_type,nse_api,Equity Share,49
+sec_type,nse_api,EQUITY SHARE,26
+sec_type,nse_api,Convertible preference shares,24
+sec_type,nse_api,equity shares,21
+sec_type,nse_api,equity,17
+sec_type,nse_api,Equity  Shares,11
+sec_type,nse_api,ADR,6
+sec_type,nse_api,Compulsorily Convertible Preference Shares,3
+sec_type,nse_api,EQUETY,2
+sec_type,nse_api,Equity share,2
+sec_type,nse_api,Security Against Loan,2
+sec_type,nse_api,equity  shares,2
+sec_type,nse_api,warrants,2
+sec_type,nse_api,SHARES,1
+sec_type,nse_api,Share,1
+sec_type,nse_api,equity share,1
+sec_type,nse_xbrl,Equity,5661
+sec_type,nse_xbrl,Any other instrument,443
+sec_type,nse_xbrl,Derivative,56
+sec_type,nse_xbrl,Warrant,56
+sec_type,nse_xbrl,Debenture,9
+sec_type,nse_xbrl,Government Security,1
+txn_type,nse_api,Sell,159408
+txn_type,nse_api,Buy,139206
+txn_type,nse_api,Pledge Revoke,18652
+txn_type,nse_api,Pledge,17361
+txn_type,nse_api,-,3386
+txn_type,nse_api,Pledge Invoke,3339
+txn_type,nse_api,ESOP/ESOS/ESPS,468
+txn_type,nse_xbrl,Buy,3066
+txn_type,nse_xbrl,Sell,2617
+txn_type,nse_xbrl,Pledge,259
+txn_type,nse_xbrl,Pledge Revoke,120
+txn_type,nse_xbrl,Pledge Invoke,108
+txn_type,nse_xbrl,-,56

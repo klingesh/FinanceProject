@@ -1,0 +1,6 @@
+symbol,record_id,filing_url,shares,value_inr,matched
+21STCENMGM,did:170728,https://nsearchives.nseindia.in/corporate/xbrl/IT_1034912_8017_03052018014418_WEB.xml,57440.0,2635000.0,True
+MOTOGENFIN,did:170746,https://nsearchives.nseindia.in/corporate/xbrl/IT_1034920_8053_03052018032124_WEB.xml,771.0,32331.0,True
+WSTCSTPAPR,did:170762,https://nsearchives.nseindia.in/corporate/xbrl/IT_1034930_8079_03052018041944_WEB.xml,5000.0,1450858.48,True
+MAHASTEEL,did:170789,https://nsearchives.nseindia.in/corporate/xbrl/IT_1034934_8098_03052018051304_WEB.xml,1040.0,203578.0,True
+GALLANTT,did:170791,https://nsearchives.nseindia.in/corporate/xbrl/IT_1034935_8102_03052018051803_WEB.xml,16000.0,657440.0,True
