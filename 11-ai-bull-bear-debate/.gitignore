@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+.env
+*.key
+WORK_NOTES.md
+
+# local only: logs, request-hash cache of raw model responses, large raw SEC downloads
+logs/
+llm_cache/
+source_data/sec/filings/
+source_data/sec/companyfacts/
+*.tmp
+# Superseded November 2026 sample inputs from the original draft
+source_data/ssga/holdings-daily-*.xlsx
+source_data/yahoo_finance/*.csv
+!source_data/yahoo_finance/*_2024-01-01.csv

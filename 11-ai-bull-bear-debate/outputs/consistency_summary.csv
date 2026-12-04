@@ -1,0 +1,3 @@
+measure,k,n,share_pct,ci_low_pct,ci_high_pct
+same verdict after A/B swap,5,11,45.5,21.3,72.0
+same position (A or B) wins in both orders,0,11,0.0,0.0,25.9

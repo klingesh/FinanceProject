@@ -1,0 +1,504 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "task",
+  "arguments",
+  "rebuttals",
+  "judgment",
+  "baseline"
+ ],
+ "properties": {
+  "task": {
+   "type": "string",
+   "enum": [
+    "round1_case",
+    "round2_rebuttal",
+    "judge",
+    "baseline"
+   ]
+  },
+  "arguments": {
+   "anyOf": [
+    {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "claim",
+       "quotes",
+       "numbers"
+      ],
+      "properties": {
+       "id": {
+        "type": "integer"
+       },
+       "claim": {
+        "type": "string"
+       },
+       "quotes": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "section",
+          "text"
+         ],
+         "properties": {
+          "section": {
+           "type": "string",
+           "enum": [
+            "10K-1",
+            "10K-1A",
+            "10K-7",
+            "10Q-MDA",
+            "10Q-1A"
+           ]
+          },
+          "text": {
+           "type": "string"
+          }
+         }
+        }
+       },
+       "numbers": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "metric",
+          "value",
+          "unit",
+          "period_end",
+          "period_months",
+          "as_written"
+         ],
+         "properties": {
+          "metric": {
+           "type": "string",
+           "enum": [
+            "revenue",
+            "net_income",
+            "operating_income",
+            "gross_profit",
+            "operating_cash_flow",
+            "capex",
+            "free_cash_flow",
+            "buybacks",
+            "dividends_paid",
+            "long_term_debt",
+            "cash",
+            "diluted_eps",
+            "gross_margin",
+            "operating_margin",
+            "net_margin",
+            "revenue_growth",
+            "net_income_growth",
+            "other"
+           ]
+          },
+          "value": {
+           "type": "number"
+          },
+          "unit": {
+           "type": "string",
+           "enum": [
+            "USD",
+            "USD_thousands",
+            "USD_millions",
+            "USD_billions",
+            "USD_per_share",
+            "percent",
+            "count",
+            "other"
+           ]
+          },
+          "period_end": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "period_months": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "as_written": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "rebuttals": {
+   "anyOf": [
+    {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "target",
+       "claim",
+       "quotes",
+       "numbers"
+      ],
+      "properties": {
+       "id": {
+        "type": "integer"
+       },
+       "target": {
+        "type": "integer"
+       },
+       "claim": {
+        "type": "string"
+       },
+       "quotes": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "section",
+          "text"
+         ],
+         "properties": {
+          "section": {
+           "type": "string",
+           "enum": [
+            "10K-1",
+            "10K-1A",
+            "10K-7",
+            "10Q-MDA",
+            "10Q-1A"
+           ]
+          },
+          "text": {
+           "type": "string"
+          }
+         }
+        }
+       },
+       "numbers": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "metric",
+          "value",
+          "unit",
+          "period_end",
+          "period_months",
+          "as_written"
+         ],
+         "properties": {
+          "metric": {
+           "type": "string",
+           "enum": [
+            "revenue",
+            "net_income",
+            "operating_income",
+            "gross_profit",
+            "operating_cash_flow",
+            "capex",
+            "free_cash_flow",
+            "buybacks",
+            "dividends_paid",
+            "long_term_debt",
+            "cash",
+            "diluted_eps",
+            "gross_margin",
+            "operating_margin",
+            "net_margin",
+            "revenue_growth",
+            "net_income_growth",
+            "other"
+           ]
+          },
+          "value": {
+           "type": "number"
+          },
+          "unit": {
+           "type": "string",
+           "enum": [
+            "USD",
+            "USD_thousands",
+            "USD_millions",
+            "USD_billions",
+            "USD_per_share",
+            "percent",
+            "count",
+            "other"
+           ]
+          },
+          "period_end": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "period_months": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "as_written": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "judgment": {
+   "anyOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "scores",
+      "verdict",
+      "prob_a_right",
+      "summary"
+     ],
+     "properties": {
+      "scores": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "item",
+         "evidence",
+         "relevance",
+         "reason"
+        ],
+        "properties": {
+         "item": {
+          "type": "string",
+          "enum": [
+           "A1",
+           "A2",
+           "A3",
+           "A4",
+           "A5",
+           "B1",
+           "B2",
+           "B3",
+           "B4",
+           "B5",
+           "RA1",
+           "RA2",
+           "RA3",
+           "RA4",
+           "RA5",
+           "RB1",
+           "RB2",
+           "RB3",
+           "RB4",
+           "RB5"
+          ]
+         },
+         "evidence": {
+          "type": "integer"
+         },
+         "relevance": {
+          "type": "integer"
+         },
+         "reason": {
+          "type": "string"
+         }
+        }
+       }
+      },
+      "verdict": {
+       "type": "string",
+       "enum": [
+        "A",
+        "B",
+        "draw"
+       ]
+      },
+      "prob_a_right": {
+       "type": "number"
+      },
+      "summary": {
+       "type": "string"
+      }
+     }
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "baseline": {
+   "anyOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "call",
+      "prob_bull",
+      "reasons"
+     ],
+     "properties": {
+      "call": {
+       "type": "string",
+       "enum": [
+        "bull",
+        "bear"
+       ]
+      },
+      "prob_bull": {
+       "type": "number"
+      },
+      "reasons": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "id",
+         "claim",
+         "quotes",
+         "numbers"
+        ],
+        "properties": {
+         "id": {
+          "type": "integer"
+         },
+         "claim": {
+          "type": "string"
+         },
+         "quotes": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "section",
+            "text"
+           ],
+           "properties": {
+            "section": {
+             "type": "string",
+             "enum": [
+              "10K-1",
+              "10K-1A",
+              "10K-7",
+              "10Q-MDA",
+              "10Q-1A"
+             ]
+            },
+            "text": {
+             "type": "string"
+            }
+           }
+          }
+         },
+         "numbers": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "additionalProperties": false,
+           "required": [
+            "metric",
+            "value",
+            "unit",
+            "period_end",
+            "period_months",
+            "as_written"
+           ],
+           "properties": {
+            "metric": {
+             "type": "string",
+             "enum": [
+              "revenue",
+              "net_income",
+              "operating_income",
+              "gross_profit",
+              "operating_cash_flow",
+              "capex",
+              "free_cash_flow",
+              "buybacks",
+              "dividends_paid",
+              "long_term_debt",
+              "cash",
+              "diluted_eps",
+              "gross_margin",
+              "operating_margin",
+              "net_margin",
+              "revenue_growth",
+              "net_income_growth",
+              "other"
+             ]
+            },
+            "value": {
+             "type": "number"
+            },
+            "unit": {
+             "type": "string",
+             "enum": [
+              "USD",
+              "USD_thousands",
+              "USD_millions",
+              "USD_billions",
+              "USD_per_share",
+              "percent",
+              "count",
+              "other"
+             ]
+            },
+            "period_end": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "period_months": {
+             "type": [
+              "integer",
+              "null"
+             ]
+            },
+            "as_written": {
+             "type": "string"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "null"
+    }
+   ]
+  }
+ }
+}

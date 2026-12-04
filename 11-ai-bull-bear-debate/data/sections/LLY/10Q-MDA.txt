@@ -1,0 +1,305 @@
+Item 2. Management's Discussion and Analysis of Results of Operations and Financial Condition
+(Tables present dollars in millions, except per-share data)
+General
+Management's discussion and analysis of results of operations and financial condition is intended to assist the reader in understanding and assessing significant changes and trends related to our results of operations and financial position. This discussion and analysis should be read in conjunction with the consolidated condensed financial statements and accompanying footnotes in Part I, Item 1 of this Quarterly Report on Form 10-Q. Certain statements in this Part I, Item 2 of this Quarterly Report on Form 10-Q constitute forward-looking statements. Various risks and uncertainties, including those discussed in "Forward-Looking Statements" in this Quarterly Report on Form 10-Q and "Risk Factors" in Part I, Item 1A of our Annual Report on Form 10-K for the year ended December 31, 2023, may cause our actual results, financial position, and cash generated from operations to differ from these forward-looking statements.
+EXECUTIVE OVERVIEW
+This section provides an overview of our financial results, late-stage pipeline developments, and other matters affecting our company and industry.
+Financial Results
+The following table summarizes certain financial information:
+Three Months Ended June 30, Percent Change Six Months Ended June 30, Percent Change
+2024 2023 2024 2023
+Revenue $ 11,302.8 $ 8,312.1 36 $ 20,070.8 $ 15,272.1 31
+Net income 2,967.0 1,763.2 68 5,209.9 3,108.1 68
+Earnings per share - diluted 3.28 1.95 68 5.76 3.44 67
+Revenue increased for the three and six months ended June 30, 2024 driven by increased volume and higher realized prices. The increase in revenue during the three and six months ended June 30, 2024 was primarily driven by increased sales of Mounjaro®, Zepbound®, and Verzenio®, partially offset by declines in Trulicity® and the sale of rights for Baqsimi® during the second quarter of 2023.
+Net income and earnings per share for the three and six months ended June 30, 2024 increased primarily due to higher gross margin, partially offset by increased research and development expenses, asset impairment, restructuring, and other special charges, and marketing, selling, and administrative expenses.
+See "Results of Operations" for additional information.
+35
+Late-Stage Pipeline
+Our long-term success depends on our ability to continually discover or acquire, develop, and commercialize innovative new medicines. We currently have approximately 50 new medicine candidates in clinical development or under regulatory review, and a larger number of projects in the discovery phase.
+The following select new molecular entities (NMEs) and new indication line extension (NILEX) products are currently in Phase 2 or Phase 3 clinical trials or have been submitted for regulatory review or have recently received regulatory approval in the United States (U.S.), European Union (EU), or Japan. The table reflects the status of these NMEs and NILEX products, including certain other developments since our Annual Report on Form 10-K for the year ended December 31, 2023.
+Compound
+Indication/Study
+Status Developments
+Cardiometabolic Health
+Tirzepatide (Mounjaro, Zepbound)
+Obesity Approved
+Approved in the U.S. and the EU in 2023. Submitted in Japan in 2024. Phase 3 trials are ongoing.
+Obstructive sleep apnea (OSA)
+Submitted
+Submitted in the U.S. and the EU in 2024. Granted U.S. Food and Drug Administration (FDA) Fast Track designation(1). Granted FDA Breakthrough Therapy(2) designation in 2024.
+Cardiovascular outcomes in type 2 diabetes
+Phase 3 Phase 3 trial is ongoing.
+Heart failure with preserved ejection fraction Phase 3
+Announced in 2024 that Phase 3 trial met all primary and key secondary endpoints.
+Morbidity and mortality in obesity
+Phase 3 Phase 3 trial is ongoing.
+Higher doses
+Phase 2 Phase 2 trial is ongoing.
+Metabolic dysfunction-associated steatohepatitis
+Phase 2
+Announced in 2024 that Phase 2 trial met its primary endpoint.
+Insulin Efsitora Alfa Type 1 and type 2 diabetes Phase 3
+Announced in 2024 that two Phase 3 trials met primary endpoints.
+Lepodisiran
+Atherosclerotic cardiovascular disease
+Phase 3
+Phase 3 trial initiated in 2024.
+Orforglipron Obesity Phase 3 Phase 3 trials are ongoing.
+Type 2 diabetes Phase 3 Phase 3 trials are ongoing.
+Retatrutide
+Cardiovascular / renal outcomes
+Phase 3
+Phase 3 trials initiated in 2024.
+Obesity, osteoarthritis, OSA
+Phase 3 Phase 3 trials are ongoing.
+Type 2 diabetes Phase 3
+Phase 3 trials initiated in 2024.
+Bimagrumab Obesity Phase 2 Phase 2 trial is ongoing.
+Eloralintide Obesity Phase 2
+Phase 2 trial initiated in 2024.
+Mazdutide Obesity Phase 2 Phase 2 trial is ongoing.
+Muvalaplin Cardiovascular disease Phase 2 Phase 2 trial is ongoing.
+Solbinsiran Cardiovascular disease Phase 2 Phase 2 trial is ongoing.
+Volenrelaxin Heart failure Phase 2 Phase 2 trial is ongoing.
+36
+Compound
+Indication/Study
+Status Developments
+Immunology
+Lebrikizumab(3)
+(Ebglyss®)
+Atopic dermatitis Approved
+Approved in the EU in 2023 and in Japan in 2024. Resubmitted in the U.S. in 2024 and anticipate regulatory action by the end of 2024. Phase 3 trials are ongoing.
+Mirikizumab Crohn's Disease Submitted Submitted in the U.S., the EU, and Japan in 2024. Phase 3 trials are ongoing.
+CD19 Antibody
+Multiple sclerosis
+Phase 2
+Phase 2 trial initiated in 2024.
+DC-806 Psoriasis Phase 2
+Phase 2 trial was completed in 2024.
+Eltrekibart Hidradenitis suppurativa Phase 2 Phase 2 trial is ongoing.
+KV1.3 Antagonist
+Psoriasis Phase 2 Phase 2 trial initiated in 2024.
+Ocadusertib Rheumatoid arthritis Phase 2 Phase 2 trial is ongoing.
+Peresolimab Rheumatoid arthritis Phase 2 Phase 2 trial is ongoing.
+Ucenprubart Atopic dermatitis Phase 2 Phase 2 trial is ongoing.
+Neuroscience
+Donanemab (KisunlaTM)
+Early Alzheimer's disease Approved
+Approved in the U.S. in 2024. Submitted in the EU and Japan in 2023. Received a positive opinion from Pharmaceuticals and Medical Devices Agency in Japan in 2024. Phase 3 trials are ongoing.
+Preclinical Alzheimer's disease Phase 3 Phase 3 trial is ongoing.
+Remternetug Early Alzheimer's disease Phase 3 Phase 3 trial is ongoing.
+GBA1 Gene Therapy Gaucher disease Type 1 Phase 2 Phase 2 trial is ongoing.
+Parkinson's disease Phase 2
+Granted FDA Fast Track designation(1). Phase 2 trial is ongoing.
+GRN Gene Therapy Frontotemporal dementia Phase 2
+Granted FDA Fast Track designation(1). Phase 2 trial is ongoing.
+Mazisotine (SSTR4 Agonist)
+Pain Phase 2 Phase 2 trials are ongoing.
+O-GlcNAcase Inh Alzheimer's disease
+Phase 2
+Phase 2 trial was completed in 2024.
+OTOF Gene Therapy
+Hearing loss
+Phase 2
+Phase 2 trial initiated in 2024.
+P2X7 Inhibitor Pain Phase 2
+Phase 2 trials were completed in 2023.
+37
+Compound
+Indication/Study
+Status Developments
+Oncology
+Pirtobrutinib
+(Jaypirca®)
+Chronic lymphocytic leukemia
+Approved(4)
+FDA granted accelerated approval(4) in the U.S. in 2023. Phase 3 trials are ongoing.
+Mantle cell lymphoma
+Approved(4)
+FDA granted accelerated approval(4) in the U.S. in 2023. Approved in the EU in 2023 and in Japan in 2024. Phase 3 trial is ongoing.
+Imlunestrant Adjuvant breast cancer Phase 3 Phase 3 trial is ongoing.
+ER+HER2- metastatic breast cancer Phase 3 Phase 3 trial is ongoing.
+Olomorasib KRAS G12C-mutant NSCLC Phase 2 Phase 2 trial is ongoing.
+(1) Fast Track designation is designed to facilitate the development and expedite the review of medicines to treat serious conditions and fill an unmet medical need.
+(2) Breakthrough Therapy designation is designed to expedite the development and review of potential medicines that are intended to treat a serious condition where preliminary clinical evidence indicates that the treatment may demonstrate substantial improvement over available therapy on a clinically significant endpoint.
+(3) In collaboration with Almirall, S.A. in Europe.
+(4) Continued approval may be contingent on verification and description of clinical benefit in confirmatory Phase 3 trials.
+Other Matters
+Patent Matters
+We depend on patents or other forms of intellectual property protection for most of our revenue, cash flows, and earnings.
+See Note 10 to the consolidated condensed financial statements for a description of legal proceedings currently pending regarding certain of our patents and "Business—Patents, Trademarks, and Other Intellectual Property Rights" in Part I, Item 1 of our Annual Report on Form 10-K for the year ended December 31, 2023 for a discussion of the impacts of trends involving intellectual property on our business and results.
+Trends Affecting Pharmaceutical Pricing, Reimbursement, and Access and Certain Other Regulatory Developments
+Reforms, including those that may stem from political initiatives, periods of uneven economic growth or downturns, or as a result of high inflation, the emergence or escalation of, and responses to, international tension and conflicts, or government budgeting priorities, are expected to continue to result in added pressure on pricing and reimbursement for our products.
+Global concern over access to and affordability of pharmaceutical products continues to drive regulatory and legislative debate and action, as well as worldwide cost containment efforts by governmental authorities. Such measures include the use of mandated discounts, price reporting requirements, mandated reference prices, restrictive formularies, changes to available intellectual property protections, as well as other efforts. In August 2022, the U.S. government enacted the Inflation Reduction Act of 2022 (IRA). Among other measures, the IRA requires the U.S. Department of Health and Human Services (HHS) to effectively set prices for certain single-source drugs and biologics reimbursed under Medicare Part B and Part D. Generally, these government prices apply nine years (for medicines approved under a New Drug Application) or thirteen years (for medicines approved under a Biologics License Application) following initial FDA approval and will be set at a price that is likely to represent a significant discount from existing prices to wholesalers and direct purchasers. While the law specifies a ceiling price, it does not set a minimum or floor price. In August 2023, the HHS selected Jardiance®, which is part of our collaboration with Boehringer Ingelheim, as one of the first ten medicines subject to government-set prices effective in 2026. Given our product portfolio, we expect additional significant products will be selected in future years, which would have the effect of accelerating revenue erosion prior to expiry of exclusivities. The effect of reducing prices and reimbursement for certain of our products would significantly impact our business and consolidated results of operations.
+38
+Other IRA provisions require drug manufacturers to provide rebates for Medicare Part B and Part D medicines under certain circumstances. Also, the Part D benefit redesign will replace the Part D Coverage Gap Discount Program with a new manufacturer discount program. Manufacturers that fail to comply with the IRA may be subject to various penalties, including civil monetary penalties, which could be significant.
+The IRA has and will meaningfully influence our business strategies and those of our competitors. In particular, the nine-year timeline to set prices for medicines approved under a New Drug Application reduces the attractiveness of investment in small molecule innovation. The IRA can cause changes to development approach and timing and investments at-risk. The full impact of the IRA on our business and the pharmaceutical industry, including the implications to us of a competitor's product being selected for price setting, remains uncertain.
+Additional policies, regulations, legislation, or enforcement, including those proposed or pursued by the U.S. Congress, the U.S. executive branch, and regulatory authorities worldwide, could adversely impact our business and consolidated results of operations. For example, the proposed BIOSECURE Act in the U.S. would affect elements of the pharmaceutical supply chain, although as currently written we do not anticipate it would have a material impact on our business.
+Consolidation and integration of private payors and pharmacy benefit managers in the U.S. has also significantly impacted the market for pharmaceuticals by increasing payor leverage in negotiating manufacturer price or rebate concessions and pharmacy reimbursement rates. Furthermore, restrictive or unfavorable pricing, coverage, or reimbursement determinations for our medicines or product candidates by governments, regulatory agencies, courts, or private payers may adversely impact our business and consolidated results of operations. We expect that these actions may intensify and could particularly affect certain products, which could adversely affect our business. In addition, we are engaged in litigation and investigations related to the 340B program, access to insulin, pricing, product safety, and other matters that, if resolved adversely to us, could negatively impact our business and consolidated results of operations. It is not currently possible to predict the overall potential adverse impact to us or the general pharmaceutical industry of continued cost containment efforts worldwide.
+In addition, regulatory issues concerning compliance with current Good Manufacturing Practices, quality assurance, safety signals, evolving standards, and increased scrutiny around excipients and potential impurities such as nitrosamines, and similar regulations and standards (and comparable foreign regulations and standards) for our products in some cases lead to regulatory and legal actions, product recalls and seizures, fines and penalties, interruption of production leading to product shortages, import bans or denials of import certifications, inability to realize the benefit of capital expenditures, or delays or denials in new product approvals, line extensions or supplemental approvals of current products pending resolution of the issues, or other negative impacts, any of which result in reputational harm or adversely affect our business. Moreover, increased focus on business combinations across industries and jurisdictions can lead to impediments to the completion of business combinations.
+See "Business—Regulations and Private Payer Actions Affecting Pharmaceutical Pricing, Reimbursement, and Access" in Part I, Item 1 and "Risk Factors" in Part I, Item 1A of our Annual Report on Form 10-K for the year ended December 31, 2023. See also Note 10 to the consolidated condensed financial statements.
+Product Supply
+In recent periods, demand for our incretin medicines has exceeded production. While supply and demand have come into better balance, expected increases in demand may result in periodic supply tightness for certain presentations and dose levels. In the short to mid-term, we expect overall sales growth for most incretin medicines to generally be a function of the quantity we can produce and ship. Among other measures to manage tight supply, in international markets we have communicated with healthcare practitioners to not start new patients on Trulicity in order to minimize disruption to existing patients. Supply considerations have also influenced the timing of tirzepatide launches in new markets. We continue to expand manufacturing capacity and progress efforts to bring tirzepatide to patients via different delivery presentations, such as single-use vials and multi-use pens. Production increases will continue in 2024 and additional capacity is expected to be operational over the next several years.
+39
+Tax Matters
+We are subject to income taxes and various other taxes in the U.S. and in many foreign jurisdictions; therefore, changes in both domestic and international tax laws or regulations have affected and may affect our effective tax rate, results of operations, and cash flows. The U.S. and countries around the world are actively proposing and enacting tax law changes. Further, actions taken with respect to tax-related matters by associations such as the Organisation for Economic Co-operation and Development (OECD) and the European Commission could influence tax laws in countries in which we operate. Tax authorities in the U.S. and other jurisdictions in which we do business routinely examine our tax returns and are expected to increase their scrutiny of cross-border tax issues. Changes to existing U.S. and foreign tax laws and increased scrutiny by tax authorities in the U.S. and other jurisdictions could adversely impact our future consolidated results of operations and cash flows.
+In response to the OECD/G20 Inclusive Framework on Base Erosion and Profit Shifting (Framework), which set forth a two-pillar solution to reform the international tax framework, and the EU's adoption of Directive 2022/2523 (known as "Pillar Two") (Directive) within the EU to implement the Framework, multiple countries, both within and outside of the EU, have enacted legislation that provides for a minimum level of taxation of multinational companies. The Directive required EU member states to enact legislation effective for years beginning on or after December 31, 2023. For certain provisions within the Framework, the OECD published guidance during 2023 that extends the effective dates for enactment. While we expect an increase in future years’ tax expense as a result of the global minimum tax, we do not anticipate a material impact to our 2024 consolidated results of operations. Our assessment of the impact for 2024 and subsequent years could be affected by legislative guidance, future enactment of additional provisions within the Pillar Two framework, and U.S. tax changes scheduled to occur in 2026 as part of the Tax Cuts and Jobs Act (2017 Tax Act).
+A bipartisan tax bill, the Tax Relief for American Families and Workers Act, was passed by the U.S. House of Representatives in January 2024. The bill contains certain business tax provisions including the retroactive repeal for 2022 and 2023 and deferral of the requirement to capitalize U.S. research and development expenses for tax purposes that was a provision enacted in the 2017 Tax Act. Uncertainty exists as to whether the bill will be enacted into law as the bill did not receive enough votes to pass the U.S. Senate in August 2024; however, if the bill is enacted as currently drafted, we would expect our effective tax rate for 2024 to be moderately higher, and a net discrete tax detriment in the quarter of enactment related to 2022 and 2023. In addition, we would expect a decrease in cash tax payments.
+Acquisitions
+We invest in external research and technologies and manufacturing capabilities that we believe complement and strengthen our own efforts. These investments can take many forms, including acquisitions, collaborations, investments, and licensing arrangements. We view our business development activity as a way to enhance or refine our pipeline and strengthen our business.
+See Note 3 to the consolidated condensed financial statements for further discussion regarding our recent and proposed acquisitions.
+Foreign Currency Exchange Rates
+As a global company, we face foreign currency risk exposure from fluctuating currency exchange rates, primarily the U.S. dollar against the euro, Japanese yen, and Chinese yuan. While we seek to manage a portion of these exposures through hedging and other risk management techniques, significant fluctuations in currency rates can have a material impact, either positive or negative, on our consolidated results of operations in any given period. There is uncertainty in the future movements in foreign currency exchange rates, and fluctuations in these rates have and could adversely impact our consolidated results of operations and cash flows.
+Other Factors
+Other factors have had, and may continue to have, an impact on our consolidated results of operations. These factors include cost and wage inflation, supply chain and labor market complexities, international tension and conflicts, uneven economic growth or downturns or uncertainty, and an increase in overall demand in our industry for certain products and materials.
+See "Risk Factors" in Part I, Item 1A of our Annual Report on Form 10-K for the year ended December 31, 2023 for additional information on risk factors that could impact our business and operations.
+40
+RESULTS OF OPERATIONS
+Revenue
+The following table summarizes our revenue activity by region:
+Three Months Ended June 30, Percent Change Six Months Ended June 30, Percent Change
+2024 2023 2024 2023
+U.S. $ 7,835.2 $ 5,531.4 42 $ 13,529.6 $ 9,967.6 36
+Outside U.S. 3,467.5 2,780.7 25 6,541.2 5,304.6 23
+Revenue $ 11,302.8 $ 8,312.1 36 $ 20,070.8 $ 15,272.1 31
+Numbers may not add due to rounding.
+The following are components of the change in revenue compared with the prior year:
+Three Months Ended June 30, Six Months Ended June 30,
+2024 vs. 2023 2024 vs. 2023
+U.S. Outside U.S. Consolidated U.S. Outside U.S. Consolidated
+Volume 27 % 27 % 27 % 21 % 25 % 22 %
+Price 15 — 10 15 — 10
+Foreign exchange rates — (3) (1) — (2) (1)
+Percent change 42 % 25 % 36 % 36 % 23 % 31 %
+Numbers may not add due to rounding.
+In the U.S. for the three and six months ended June 30, 2024, the increase in volume was primarily driven by Zepbound, Mounjaro, and Verzenio, partially offset by declines in Trulicity and the sale of rights for Baqsimi during the second quarter of 2023. Strong performance by our incretin medicines continued, as production increases resulted in improved channel dynamics and stocking levels, contributing to sales growth during the three and six months ended June 30, 2024. For the three months ended June 30, 2024, Mounjaro and Zepbound sales in the U.S. were positively impacted by channel stocking that we estimate totaled high teens to mid-20s as a percent of U.S. sales. While supply and demand have come into better balance, expected increases in demand may result in periodic supply tightness for certain presentations and dose levels.
+In the U.S. for the three and six months ended June 30, 2024, the higher realized prices were primarily driven by Mounjaro as realized prices were positively impacted by access and savings card dynamics compared to the same periods in 2023. In the second half of 2024, these savings card dynamics should have a minimal impact on realized price comparisons to base periods, as the $25 non-covered benefit expired June 30, 2023.
+Outside the U.S. for the three and six months ended June 30, 2024, the increase in volume was primarily driven by Mounjaro and Verzenio.
+41
+The following table summarizes our revenue, including net product revenue and collaboration and other revenue, by product for the three months ended June 30, 2024 and 2023:
+Three Months Ended June 30, Percent Change
+2024 2023
+U.S. Outside U.S. Total Total
+Mounjaro $ 2,413.7 $ 677.2 $ 3,090.8 $ 979.7 NM
+Verzenio
+861.4 470.5 1,331.9 926.8 44
+Trulicity
+876.7 368.9 1,245.6 1,812.5 (31)
+Zepbound 1,243.2 — 1,243.2 — NM
+Taltz®
+539.4 285.3 824.7 703.9 17
+Jardiance(1)
+428.9 340.7 769.6 668.3 15
+Humalog® (2)
+434.7 196.9 631.6 440.4 43
+Cyramza®
+116.1 132.8 248.9 260.3 (4)
+Olumiant®
+44.5 183.2 227.7 218.9 4
+Humulin®
+169.3 54.2 223.6 205.3 9
+Emgality®
+137.6 54.4 192.0 169.3 13
+Basaglar® (3)
+105.2 75.6 180.8 154.2 17
+Erbitux®
+142.9 13.0 155.8 162.5 (4)
+Tyvyt®
+— 123.0 123.0 103.6 19
+Cialis®
+7.5 80.2 87.7 115.6 (24)
+Forteo®
+31.5 38.5 69.9 148.0 (53)
+Baqsimi 3.3 9.0 12.4 613.9 (98)
+Other products 279.3 364.1 643.6 628.9 2
+Revenue $ 7,835.2 $ 3,467.5 $ 11,302.8 $ 8,312.1 36
+Numbers may not add due to rounding.
+NM - not meaningful
+(1) Jardiance revenue includes Glyxambi®, Synjardy®, and Trijardy® XR.
+(2) Humalog revenue includes insulin lispro.
+(3) Basaglar revenue includes Rezvoglar®.
+42
+The following table summarizes our revenue, including net product revenue and collaboration and other revenue, by product for the six months ended June 30, 2024 and 2023:
+Six Months Ended June 30,
+2024 2023
+U.S. Outside U.S. Total Total Percent Change
+Mounjaro $ 3,934.0 $ 963.4 $ 4,897.4 $ 1,548.2 NM
+Trulicity 1,958.6 743.3 2,701.9 3,789.6 (29)
+Verzenio 1,499.6 882.6 2,382.2 1,677.7 42
+Zepbound 1,760.6 — 1,760.6 — NM
+Jardiance(1)
+797.1 659.0 1,456.1 1,245.8 17
+Taltz 886.4 542.3 1,428.8 1,230.8 16
+Humalog(2)
+773.0 397.3 1,170.3 901.4 30
+Cyramza 223.3 255.4 478.7 497.0 (4)
+Olumiant
+90.9 354.2 445.1 447.8 (1)
+Humulin 322.4 107.4 429.8 457.3 (6)
+Emgality 262.7 155.1 417.8 323.6 29
+Basaglar(3)
+188.4 149.9 338.3 363.5 (7)
+Erbitux 275.0 25.4 300.4 292.4 3
+Tyvyt — 239.7 239.7 164.6 46
+Cialis 13.4 213.7 227.1 215.9 5
+Forteo 53.2 78.0 131.2 270.3 (51)
+Baqsimi (6.9) 18.3 11.5 645.4 (98)
+Other products 497.9 756.2 1,253.9 1,200.8 4
+Revenue $ 13,529.6 $ 6,541.2 $ 20,070.8 $ 15,272.1 31
+Numbers may not add due to rounding.
+NM - not meaningful
+(1) Jardiance revenue includes Glyxambi, Synjardy, and Trijardy XR.
+(2) Humalog revenue includes insulin lispro.
+(3) Basaglar revenue includes Rezvoglar.
+Revenue of Mounjaro in the U.S. during the three and six months ended June 30, 2024 was $2.41 billion and $3.93 billion, respectively, compared to $915.7 million and $1.45 billion during the three and six months ended June 30, 2023, respectively, reflecting continued strong demand, improved channel dynamics, and higher realized prices due to access and savings card dynamics. In the second half of 2024, these savings card dynamics should have a minimal impact on realized price comparisons to base periods, as the $25 non-covered benefit expired June 30, 2023. Revenue outside the U.S. during the three and six months ended June 30, 2024 was $677.2 million and $963.4 million, respectively, compared to $64.0 million and $96.0 million during the three and six months ended June 30, 2023, respectively, primarily driven by increased volume associated with the launch of Mounjaro Kwikpen® in various markets.
+Revenue of Trulicity decreased 36 percent and 33 percent in the U.S. during the three and six months ended June 30, 2024, respectively, driven by decreased volume primarily due to supply constraints and competitive dynamics. Revenue outside the U.S. decreased 16 percent and 15 percent during the three and six months ended June 30, 2024, respectively, primarily driven by decreased volume. In addition to the factors affecting U.S. volume, international markets continue to be impacted by actions we have taken to manage demand amid tight supply, including measures to minimize impact to existing patients by communicating with healthcare practitioners to not start new patients on Trulicity.
+Revenue of Verzenio increased 46 percent and 43 percent in the U.S. during the three and six months ended June 30, 2024, respectively, primarily driven by increased demand. Revenue outside of the U.S. increased 39 percent and 41 percent during the three and six months ended June 30, 2024, respectively, primarily driven by increased demand, partially offset by the unfavorable impact of foreign exchange rates.
+43
+Revenue of Zepbound in the U.S. during the three and six months ended June 30, 2024 was $1.24 billion and $1.76 billion, respectively. Zepbound launched in the U.S. for the treatment of adult patients with obesity or overweight with weight-related comorbidities in November 2023. In the U.S., we plan to launch Zepbound 2.5 milligram and 5 milligram single-dose vials in the third quarter of 2024.
+Revenue of Jardiance increased 11 percent in the U.S. during both the three and six months ended June 30, 2024, driven by increased demand. Revenue outside the U.S. increased 21 percent and 24 percent during the three and six months ended June 30, 2024, respectively, driven by increased volume. See Note 4 to the consolidated condensed financial statements for information regarding our collaboration with Boehringer Ingelheim involving Jardiance.
+Revenue of Taltz increased 14 percent and 13 percent in the U.S. during the three and six months ended June 30, 2024, respectively, primarily driven by increased demand. Revenue outside the U.S. increased 23 percent and 22 percent during the three and six months ended June 30, 2024, respectively, primarily driven by increased demand.
+Gross Margin, Costs, and Expenses
+The following table summarizes our gross margin, costs, and expenses:
+Three Months Ended June 30, Percent Change Six Months Ended June 30, Percent Change
+2024 2023 2024 2023
+Gross margin $ 9,132.6 $ 6,504.7 40 $ 16,227.1 $ 11,838.0 37
+Gross margin as a percent of revenue 80.8 % 78.3 % 80.8 % 77.5 %
+Research and development $ 2,711.2 $ 2,356.5 15 $ 5,234.0 $ 4,341.6 21
+Marketing, selling, and administrative 2,117.3 1,925.4 10 4,069.5 3,674.6 11
+Acquired in-process research and development (IPR&D) 154.3 97.1 59 264.8 202.1 31
+Asset impairment, restructuring, and other special charges 435.0 — NM 435.0 — NM
+Other–net, (income) expense 197.6 36.8 NM 170.5 1.1 NM
+Income taxes 550.2 325.7 69 843.4 510.5 65
+Effective tax rate 15.6 % 15.6 % 13.9 % 14.1 %
+NM - not meaningful
+Gross margin as a percent of revenue for the three and six months ended June 30, 2024 increased 2.5 percentage points and 3.3 percentage points compared with the three and six months ended June 30, 2023, respectively, primarily driven by higher realized prices and favorable product mix.
+Research and development expenses increased 15 percent and 21 percent for the three and six months ended June 30, 2024, respectively, driven by continued investment in our portfolio and our people.
+Marketing, selling, and administrative expenses increased 10 percent and 11 percent for the three and six months ended June 30, 2024, respectively, primarily driven by investments in our launches and our people.
+For additional information for acquired IPR&D charges, see Note 3 to the consolidated condensed financial statements.
+Asset impairment, restructuring, and other special charges for the three and six months ended June 30, 2024 were related to anticipated litigation payments. See Note 10 to the consolidated condensed financial statements for additional information.
+Other–net, (income) expense included net investment losses on equity securities of $157.9 million and $141.9 million for three and six months ended June 30, 2024, respectively, and $64.9 million and $78.6 million for three and six months ended June 30, 2023, respectively. See Note 12 to the consolidated condensed financial statements for additional information.
+44
+The effective tax rates were 15.6 percent and 13.9 percent for the three and six months ended June 30, 2024, respectively, compared to 15.6 percent and 14.1 percent for the three and six months ended June 30, 2023, respectively. The effective tax rates for the three and six months ended June 30, 2024 reflect a mix of earnings in higher tax jurisdictions, while effective tax rates for the three and six months ended June 30,2023 reflect the tax impact of the sale of rights for Baqsimi. Additionally, the effective tax rates for the six months ended June 30, 2024 and 2023 were both reduced by net discrete tax benefits, with a larger net discrete tax benefit reflected in the six months ended June 30, 2024 compared to the same period in 2023.
+FINANCIAL CONDITION AND LIQUIDITY
+We believe our available cash and cash equivalents, together with our ability to generate operating cash flow and our access to short-term and long-term borrowings, are sufficient to fund our existing and planned capital requirements. For a discussion of our capital requirements, see "Management's Discussion and Analysis of Results of Operations and Financial Condition" in Part II, Item 7 of our Annual Report on Form 10-K for the year ended December 31, 2023.
+We are making investments in facilities in North America and Europe to manufacture existing and future products. These investments, and other capital investments that support our operations, have increased our capital expenditures and will result in higher capital expenditures over the next several years.
+As we expand our manufacturing capacity in order to meet existing and expected demand of our incretin medicines, we have entered, and expect to continue to enter, into various agreements for contract manufacturing and for supply of materials. The executed agreements could, under certain circumstances, require us to pay up to approximately $10 billion if we do not purchase specified amounts of goods or services over the durations of the agreements, which are generally up to 8 years.
+In July 2024, we announced an agreement to acquire Morphic Holding, Inc. (Morphic) for a purchase price of $57.00 per share in cash (an aggregate of approximately $3.2 billion) payable at closing. The proposed acquisition is subject to customary closing conditions, including the tender of a majority of the outstanding shares of Morphic's common stock. We anticipate funding this acquisition through a variety of sources, including cash on hand, borrowings under our commercial paper program, proceeds from the issuance of debt, or a combination of the foregoing.
+Cash and cash equivalents increased to $3.22 billion as of June 30, 2024, compared with $2.82 billion as of December 31, 2023. Refer to the consolidated condensed statements of cash flows for additional information on the significant sources and uses of cash for the six months ended June 30, 2024 and 2023.
+In addition to our cash and cash equivalents, we held total investments of $3.02 billion and $3.16 billion as of June 30, 2024 and December 31, 2023, respectively. See Note 7 to the consolidated condensed financial statements for additional information.
+As of June 30, 2024, total debt was $28.89 billion, an increase of $3.67 billion compared with $25.23 billion as of December 31, 2023. In February 2024, we issued $6.50 billion of fixed-rate notes and used, or may be using, the net cash proceeds for general business purposes, including the repayment of outstanding commercial paper, repayment of current maturities of long-term debt, and repayment of the $750.0 million of fixed-rate notes due in 2026. See Note 7 to the consolidated condensed financial statements for additional information.
+As of June 30, 2024, we had a total of $7.42 billion of unused committed bank credit facilities, $7.00 billion of which is available to support our commercial paper program. We believe that amounts accessible through existing commercial paper markets should be adequate to fund short-term borrowing needs.
+During the six months ended June 30, 2024, we did not repurchase any shares under our $5.00 billion share repurchase program authorized in May 2021. As of June 30, 2024, we had $2.50 billion remaining under this program.
+During the six months ended June 30, 2024, we paid dividends of $2.34 billion, or $2.60 per share, to our shareholders.
+See "Executive Overview—Other Matters—Patent Matters" for information regarding losses of patent protection.
+45
+Both domestically and abroad, we monitor the potential impacts of the economic environment and international tension and conflicts; the creditworthiness of our wholesalers and other customers, including foreign government-backed agencies and suppliers; the uncertain impact of healthcare legislation; various international government funding levels; and fluctuations in interest rates, foreign currency exchange rates (see "Executive Overview—Other Matters—Foreign Currency Exchange Rates"), and fair values of equity securities.
+CRITICAL ACCOUNTING ESTIMATES
+For a discussion of our critical accounting estimates, refer to "Management's Discussion and Analysis of Results of Operations and Financial Condition" in Part II, Item 7 and the notes to our consolidated financial statements in Part II, Item 8 of our Annual Report on Form 10-K for the year ended December 31, 2023. See also Note 1 to the consolidated condensed financial statements. There have been no material changes to our critical accounting estimates since our Annual Report on Form 10-K for the year ended December 31, 2023.
+AVAILABLE INFORMATION ON OUR WEBSITE
+We make available through our company website, free of charge, our company filings with the Securities and Exchange Commission (SEC) as soon as reasonably practicable after we electronically file them with, or furnish them to, the SEC. The reports we make available include annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, proxy statements, registration statements, and any amendments to those documents.
+The website link to our SEC filings is investor.lilly.com/financial-information/sec-filings.
+We routinely post important information for investors in the “Investors” section of our website, www.lilly.com. We may use our website as a means of disclosing material, non-public information and for complying with our disclosure obligations under Regulation FD. Accordingly, investors should monitor the “Investors” section of our website, in addition to following our press releases, filings with the SEC, public conference calls, presentations, and webcasts. We may also use social media channels to communicate with investors and the public about our business, products and other matters, and those communications could be deemed to be material information. The information contained on, or that may be accessed through, our website or social media channels, is not incorporated by reference into, and is not a part of, this Quarterly Report on Form 10-Q.
+46
