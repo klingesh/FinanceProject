@@ -1,0 +1,92 @@
+check,expected,actual,result
+"quote: case, % and $ differences -> exact",exact,exact,PASS
+quote: location maps back to the source text,Net sales,Net sales,PASS
+quote: dashes written differently -> exact,exact,exact,PASS
+quote: straight vs curly apostrophe -> exact,exact,exact,PASS
+"quote: right text, wrong section label -> exact, other section","exact, other section","exact, other section",PASS
+quote: one word changed -> near,near,near,PASS
+quote: invented sentence -> not found,not found,not found,PASS
+quote: under 5 words -> too short,too short,too short,PASS
+number: revenue within 1% -> matched,matched,matched,PASS
+number: revenue 4% off -> mismatched,mismatched,mismatched,PASS
+number: half a unit of the last digit shown -> matched,matched,matched,PASS
+number: revenue growth 8.0% vs 8.01% -> matched,matched,matched,PASS
+number: gross margin 38.5% -> matched,matched,matched,PASS
+number: diluted EPS 2.53 -> matched,matched,matched,PASS
+number: diluted EPS 2.60 -> mismatched,mismatched,mismatched,PASS
+"number: cash, period end 3 days off -> matched",matched,matched,PASS
+number: unmapped metric -> not checkable,not checkable,not checkable,PASS
+number: no period -> not checkable,not checkable,not checkable,PASS
+number: no fact for the period -> not checkable,not checkable,not checkable,PASS
+mock: SDK sends one request,1,1,PASS
+mock: cache breakpoint after the evidence,{'mode': 'explicit'},{'mode': 'explicit'},PASS
+"mock: explicit cache mode, 30-minute lifetime","{'mode': 'explicit', 'ttl': '30m'}","{'mode': 'explicit', 'ttl': '30m'}",PASS
+mock: strict JSON schema output,"('json_schema', True)","('json_schema', True)",PASS
+mock: reasoning effort low,low,low,PASS
+"mock: Flex service tier, not stored","('flex', False)","('flex', False)",PASS
+mock: parsed 5 arguments,5,5,PASS
+mock: cost arithmetic (US$),0.006225,0.006225,PASS
+mock: usage row logged,0.006225,0.006225,PASS
+mock: repeated request served from cache (no new request),"(True, 1)","(True, 1)",PASS
+mock: spending cap refuses the call before sending,"(True, 1)","(True, 1)",PASS
+pipeline: 8 steps run,8,8,PASS
+pipeline: order 1 A wins -> bull,bull,bull,PASS
+pipeline: order 2 A wins -> bear (sides swapped),bear,bear,PASS
+pipeline: different sides win -> final verdict split,split,split,PASS
+"pipeline: bull probability, mean of both orders",0.5,0.5,PASS
+pipeline: judge text has no 'bull'/'bear' labels,False,False,PASS
+pipeline: resume repeats no finished step,8,8,PASS
+"pipeline: quotes checked (5+5 args, 5+5 rebuttals, 3 baseline)",23,23,PASS
+pipeline: invented quotes found as 'not found',2,2,PASS
+pipeline: bull evidence score order 1 = A items,4.0,4.0,PASS
+pipeline: bull evidence score order 2 = B items,2.0,2.0,PASS
+pipeline: same position wins both orders -> position bias 100%,100.0,100.0,PASS
+"sample: 11 companies, 1 per ETF","(11, 1)","(11, 1)",PASS
+sample: no company twice,0,0,PASS
+filings: every sampled company has a debate filing,11,11,PASS
+filings: debate date after the knowledge cutoff,True,True,PASS
+filings: evidence 10-K not after the debate date,True,True,PASS
+filings: original forms only (10-Q or 10-K),True,True,PASS
+"sections: every company has 10-K Items 1, 1A and 7",[],[],PASS
+sections: every 10-Q company has the 10-Q MD&A,[],[],PASS
+sections: no suspiciously short MD&A or risk-factor section,[],[],PASS
+sections: every indexed section file exists,True,True,PASS
+prices: last day is 20-Nov-2026,2026-11-20,2026-11-20,PASS
+prices: SPY and all companies present,True,True,PASS
+outcome: one excess return per company,11,11,PASS
+outcome: entry strictly after the debate date (no look-ahead),True,True,PASS
+ollama_local AMZN: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local AMZN judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local AMZN judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local BRK-B: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local BRK-B judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local BRK-B judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local GE: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local GE judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local GE judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local LIN: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local LIN judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local LIN judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local LLY: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local LLY judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local LLY judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local META: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local META judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local META judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local MSFT: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local MSFT judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local MSFT judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local NEE: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local NEE judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local NEE judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local PG: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local PG judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local PG judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local PLD: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local PLD judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local PLD judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local XOM: 5 arguments and 5 rebuttals per side,"[5, 5, 5, 5]","[5, 5, 5, 5]",PASS
+"ollama_local XOM judge_o1: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+"ollama_local XOM judge_o2: 20 scored items, verdict, probability in [0, 1]",True,True,PASS
+ollama_local: total estimated API spend under the US$10 cap,True,True,PASS
+app: Streamlit AppTest runs without an exception,0,0,PASS

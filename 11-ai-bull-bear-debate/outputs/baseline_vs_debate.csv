@@ -1,0 +1,3 @@
+measure,k,n,share_pct,ci_low_pct,ci_high_pct
+debate verdict differs from single agent (split counts as different),11,11,100.0,74.1,100.0
+"differs, decisive debates only",2,2,100.0,34.2,100.0

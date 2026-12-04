@@ -1,0 +1,452 @@
+Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations ("MD&A")
+Non-GAAP Measures
+Throughout MD&A, the company provides adjusted operating results exclusive of certain items such as Other charges, net gains or losses on sale of businesses, purchase accounting impacts of the Linde AG merger and pension settlement charges. Adjusted amounts are non-GAAP measures which are intended to supplement investors’ understanding of the company’s financial information by providing measures which investors, financial analysts and management find useful in evaluating the company’s operating performance. Items which the company does not believe to be indicative of on-going business performance are excluded from these calculations so that investors can better evaluate and analyze historical and future business trends on a consistent basis. In addition, operating results, excluding these items, is important to management's development of annual and long-term employee incentive compensation plans. Definitions of these non-GAAP measures may not be comparable to similar definitions used by other companies and are not a substitute for similar GAAP measures.
+The non-GAAP measures and reconciliations are separately included in a later section in the MD&A titled "Non-GAAP Measures and Reconciliations."
+24
+Table of Contents
+Consolidated Results
+The following table provides summary information for the quarters and six months ended June 30, 2024 and 2023. The reported amounts are GAAP amounts from the Consolidated Statements of Income. The adjusted amounts are intended to supplement investors' understanding of the company's financial information and are not a substitute for GAAP measures:
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars, except per share data) 2024 2023 Variance 2024 2023 Variance
+Sales $ 8,267 $ 8,204 1 % $ 16,367 $ 16,397 — %
+Cost of sales, exclusive of depreciation and amortization $ 4,251 $ 4,316 (2) % $ 8,467 $ 8,747 (3) %
+As a percent of sales 51.4 % 52.6 % 51.7 % 53.3 %
+Selling, general and administrative $ 840 $ 833 1 % $ 1,700 $ 1,655 3 %
+As a percent of sales 10.2 % 10.2 % 10.4 % 10.1 %
+Depreciation and amortization $ 958 $ 960 — % $ 1,907 $ 1,908 — %
+Other charges $ — $ 22 (100) % $ — $ 40 (100) %
+Other income (expense) - net $ 2 $ (27) 107 % $ 60 $ (32) 288 %
+Operating profit $ 2,184 $ 2,011 9 % $ 4,279 $ 3,944 8 %
+Operating margin 26.4 % 24.5 % 26.1 % 24.1 %
+Interest expense - net $ 70 $ 52 35 % $ 135 $ 89 52 %
+Net pension and OPEB cost (benefit), excluding service cost $ (49) $ (45) 9 % $ (99) $ (90) 10 %
+Effective tax rate 23.5 % 21.9 % 22.9 % 22.0 %
+Income from equity investments $ 45 $ 46 (2) % $ 93 $ 87 7 %
+Noncontrolling interests $ (37) $ (37) — % $ (75) $ (73) 3 %
+Net Income – Linde plc $ 1,663 $ 1,575 6 % $ 3,290 $ 3,091 6 %
+Diluted earnings per share $ 3.44 $ 3.19 8 % $ 6.79 $ 6.25 9 %
+Diluted shares outstanding 483,177 493,549 (2) % 484,366 494,685 (2) %
+Number of employees 65,987 66,270 — % 65,987 66,270 — %
+Adjusted Amounts (a)
+Operating profit $ 2,422 $ 2,286 6 % $ 4,763 $ 4,492 6 %
+Operating margin 29.3 % 27.9 % 29.1 % 27.4 %
+Effective tax rate 23.5 % 23.7 % 23.1 % 23.9 %
+Net Income – Linde plc $ 1,859 $ 1,760 6 % $ 3,680 $ 3,453 7 %
+Diluted earnings per share $ 3.85 $ 3.57 8 % $ 7.60 $ 6.98 9 %
+Other Financial Data (a)
+EBITDA $ 3,187 $ 3,017 6 % $ 6,279 $ 5,939 6 %
+As percent of sales 38.6 % 36.8 % 38.4 % 36.2 %
+Adjusted EBITDA $ 3,206 $ 3,059 5 % $ 6,322 $ 6,022 5 %
+As percent of sales 38.8 % 37.3 % 38.6 % 36.7 %
+(a) Adjusted Amounts and Other Financial Data are non-GAAP performance measures. A reconciliation of reported amounts to adjusted amounts can be found in the "Non-GAAP Measures and Reconciliations" section of this MD&A.
+Reported
+In the second quarter of 2024, Linde's sales were $8,267 million, $63 million above prior year. The increase in sales was driven by 3% higher price attainment. Engineering increased sales by 1% in the quarter. Volumes were flat in the quarter versus the 2023 respective period, as base volume declines were largely offset by new project start-ups. Currency translation decreased sales by 2% in the quarter driven primarily by the weakening of the Brazilian real, Chinese yuan and Euro against the U.S. Dollar. Cost pass-through, representing the contractual billing of energy cost variances primarily to onsite customers, decreased sales by 1% in the quarter, with minimal impact on operating profit.
+Reported operating profit for the second quarter of 2024 of $2,184 million, or 26.4% of sales, was 9% above prior year. The reported year-over-year increase was primarily driven by higher pricing and productivity initiatives which more than offset adverse impacts from cost inflation and currency translation. The reported effective tax rate ("ETR") was 23.5% in the second quarter 2024 versus 21.9% in the second quarter 2023. Diluted earnings per share ("EPS") was $3.44, or 8% above EPS of $3.19 in the second quarter of 2023, primarily due to higher net income - Linde plc and lower diluted shares outstanding.
+25
+Table of Contents
+Adjusted
+In the second quarter of 2024, adjusted operating profit of $2,422 million, or 29.3% of sales, was 6% higher as compared to 2023, driven by higher pricing, and productivity initiatives, partially offset by cost inflation and currency translation. The adjusted ETR was 23.5% in the second quarter 2024 versus 23.7% in the 2023 quarter. On an adjusted basis, EPS was $3.85, 8% above the 2023 adjusted EPS of $3.57, driven by higher adjusted net income - Linde plc and lower diluted shares outstanding.
+Outlook
+Linde provides quarterly updates on operating results, material trends that may affect financial performance, and financial guidance via quarterly earnings releases and investor teleconferences. These updates are available on the company’s website, www.linde.com, but are not incorporated herein.
+26
+Table of Contents
+Results of operations
+The changes in consolidated sales compared to the prior year are attributable to the following:
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Volume — % — %
+Price/Mix 3 % 2 %
+Cost pass-through (1) % (1) %
+Currency (2) % (1) %
+Acquisitions/divestitures — % — %
+Engineering 1 % — %
+1 % — %
+Sales
+Sales increased $63 million or 1% for the second quarter of 2024 and decreased $30 million for the six months ended June 30, 2024 versus the respective 2023 periods. Higher pricing contributed 3% to sales in the quarter and 2% in the year-to-date period. Engineering increased sales by 1% in the quarter and was flat in the year-to-date period. Currency translation decreased sales by 2% in the quarter and 1% in the year-to-date period versus the respective 2023 periods driven primarily by the weakening of the Brazilian real, Chinese yuan and Euro against the U.S. Dollar. Cost pass-through decreased sales by 1% in both the quarter and year-to-date periods, with minimal impact on operating profit. Volumes were flat in both the quarter and year-to-date periods versus 2023, as base volume declines were largely offset by new project start-ups.
+Cost of sales, exclusive of depreciation and amortization
+Cost of sales, exclusive of depreciation and amortization decreased $65 million, or 2%, for the second quarter of 2024 and decreased $280 million, or 3% for the six months ended June 30, 2024 primarily due to lower cost pass-through and productivity gains which more than offset cost inflation. Cost of sales, exclusive of depreciation and amortization was 51.4% and 51.7% of sales, respectively, for the second quarter and six months ended June 30, 2024 versus 52.6% and 53.3% for the respective 2023 periods. The decrease as a percentage of sales in the quarter was primarily due to higher pricing and lower cost pass-through.
+Selling, general and administrative expenses
+Selling, general and administrative expense ("SG&A") increased $7 million, or 1%, for the second quarter of 2024 and increased $45 million or 3% for the six months ended June 30, 2024 driven by higher costs. SG&A was 10.2% of second quarter sales for both 2023 and 2024. In the year-to-date period SG&A was 10.4% and 10.1% of sales versus the respective 2023 period.
+Depreciation and amortization
+Reported depreciation and amortization expense decreased $2 million for the second quarter of 2024 and decreased $1 million, for the six months ended June 30, 2024.
+On an adjusted basis, depreciation and amortization increased $12 million, for the second quarter of 2024 and increased $23 million for the year-to-date period driven by new project start ups.
+Other charges
+There were no other charges for the quarter and six months ended June 30, 2024 and other charges of $22 million and $40 million for the respective 2023 periods.
+On an adjusted basis, these benefits and costs have been excluded in both periods.
+Other income (expense) - net
+Reported other income (expense) - net was a benefit of $2 million for the second quarter of 2024 and $60 million for the year-to-date period driven by $43 million in insurance recoveries primarily within the Other segment recognized during the first quarter.
+Operating profit
+On a reported basis, operating profit increased $173 million, or 9%, for the second quarter of 2024 and increased $335 million, or 8%, for the six months ended June 30, 2024. The increase in the quarter and year-to-date periods of 2024 was primarily due
+27
+Table of Contents
+to higher pricing, savings from productivity initiatives and lower other charges, which more than offset the adverse impacts of cost inflation and currency.
+On an adjusted basis, which excludes the impacts of merger-related purchase accounting as well as other charges, operating profit increased $136 million, or 6% in the second quarter of 2024 and increased $271 million, or 6% for the six months ended June 30, 2024. Operating profit growth was driven by higher pricing and productivity initiatives, which more than offset the effects of cost inflation and currency during the quarter and year-to-date periods of 2024. A discussion of operating profit by segment is included in the segment discussion that follows.
+Interest expense - net
+Reported interest expense - net increased $18 million for the second quarter of 2024 and increased $46 million for the six months ended June 30, 2024. On an adjusted basis, interest expense increased $15 million for the second quarter of 2024 and increased $36 million for the six months ended June 30, 2024 versus the respective 2023 period. The increase in both periods was driven primarily by higher interest rates on debt.
+Net pension and OPEB cost (benefit), excluding service cost
+Reported net pension and OPEB cost (benefit), excluding service cost were benefits of $49 million and $99 million for the quarter and six months ended June 30, 2024, respectively, versus $45 million and $90 million for the respective 2023 periods. The increase in the benefit primarily relates to higher expected return on assets and lower amortization of deferred losses year-over-year.
+Effective tax rate
+The reported effective tax rate ("ETR") for the quarter and six months ended June 30, 2024 was 23.5% and 22.9% versus 21.9% and 22.0% for the respective 2023 periods. The increase in the quarter rate is primarily related a 2023 tax refund that did not repeat in 2024, partially offset by tax benefits from a repatriation in the current year. The increase in the year to date rate is primarily related to a prior year benefit from a net decrease in the company’s uncertain tax positions and a tax refund. Effective January 1, 2024, Linde is subject to the 15% global minimum tax rate provisions of the OECD’s framework for Pillar Two, the implementation of which did not have a significant impact on the effective tax rate for the quarter or year-to-date periods.
+On an adjusted basis, the ETR for the quarter and six months ended June 30, 2024 was 23.5% and 23.1% versus 23.7% and 23.9% for the respective 2023 periods. The decrease in the year-to-date rate is primarily due to tax benefits from a repatriation and higher tax benefits from share based compensation.
+Income from equity investments
+Reported income from equity investments for the second quarter and six months ended June 30, 2024 was $45 million and $93 million versus $46 million and $87 million for the respective 2023 periods.
+On an adjusted basis, income from equity investments for the second quarter and six months ended June 30, 2024 was $63 million and $129 million versus $64 million and $123 million for the respective 2023 periods.
+Noncontrolling interests
+At June 30, 2024, noncontrolling interests consisted primarily of non-controlling shareholders' investments in APAC (primarily China). Reported noncontrolling interests income was $37 million for the second quarter of 2024 and the respective 2023 period. For the six months ended June 30, 2024 noncontrolling interests income was $75 million versus $73 million in the respective 2023 period.
+Net Income – Linde plc
+Reported net income - Linde plc increased $88 million, or 6%, for the second quarter of 2024 and increased $199 million, or 6%, for the six months ended June 30, 2024 versus the respective 2023 periods.
+On an adjusted basis, which excludes the impacts of purchase accounting and other charges, net income - Linde plc increased $99 million, or 6%, for the second quarter of 2024 and increased $227 million, or 7%, for the six months ended June 30, 2024 versus the respective 2023 periods.
+On both a reported and adjusted basis, the increase was driven by higher operating profit.
+Diluted earnings per share
+Reported diluted earnings per share increased $0.25, or 8%, for the second quarter of 2024 and increased $0.54, or 9%, for the six months ended June 30, 2024 versus the respective 2023 periods.
+On an adjusted basis, diluted EPS increased $0.28, or 8%, for the second quarter of 2024 and increased $0.62, or 9% for the six months ended June 30, 2024 versus the respective 2023 periods.
+The increase on both a reported and adjusted basis is primarily due to higher net income - Linde plc and lower diluted shares outstanding.
+28
+Table of Contents
+Employees
+The number of employees at June 30, 2024 was 65,987, a decrease of 283 employees from June 30, 2023.
+Other Financial Data
+EBITDA was $3,187 million for the second quarter of 2024 as compared to $3,017 million in the respective 2023 period. EBITDA was $6,279 million for the six months ended June 30, 2024 as compared to $5,939 million in the respective 2023 period. The increase was driven by higher net income - Linde plc versus prior year.
+Adjusted EBITDA increased to $3,206 million for the second quarter 2024 from $3,059 million in the respective 2023 period. Adjusted EBITDA was $6,322 million for the six months ended June 30, 2024 as compared to $6,022 million in the respective 2023 period. The higher EBITDA was primarily due to higher net income - Linde plc versus the respective prior periods.
+See the "Non-GAAP Measures and Reconciliations" section for definitions and reconciliations of these adjusted non-GAAP measures to reported GAAP amounts.
+Other Comprehensive Income (Loss)
+Other comprehensive losses for the second quarter and six months ended June 30, 2024 were $276 million and $1,014 million, respectively. The loss in the quarter and year-to-date period resulted primarily from currency translation adjustments of $274 million and $1,018 million, respectively. The translation adjustments reflect the impact of translating local currency foreign subsidiary financial statements to U.S. dollars, and are largely driven by the movement of the U.S. dollar against major currencies including the Euro, British pound and the Chinese yuan. See the "Currency" section of the MD&A for exchange rates used for translation purposes and Note 10 to the condensed consolidated financial statements for a summary of the currency translation adjustment component of accumulated other comprehensive income (loss) by segment.
+Segment Discussion
+The following summary of sales and operating profit by segment provides a basis for the discussion that follows. Linde plc evaluates the performance of its reportable segments based on operating profit, excluding items not indicative of ongoing business trends. The reported amounts are GAAP amounts from the Consolidated Statements of Income.
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+SALES
+Americas $ 3,655 $ 3,541 3 % $ 7,215 $ 7,092 2 %
+EMEA 2,091 2,160 (3) % 4,182 4,337 (4) %
+APAC 1,657 1,683 (2) % 3,248 3,281 (1) %
+Engineering 544 495 10 % 1,083 1,035 5 %
+Other 320 325 (2) % 639 652 (2) %
+Total sales $ 8,267 $ 8,204 1 % $ 16,367 $ 16,397 — %
+SEGMENT OPERATING PROFIT
+Americas $ 1,159 $ 1,070 8 % $ 2,247 $ 2,095 7 %
+EMEA 704 630 12 % 1,391 1,237 12 %
+APAC 474 472 — % 921 895 3 %
+Engineering 96 107 (10) % 196 256 (23) %
+Other (11) 7 (257) % 8 9 (11) %
+Segment operating profit $ 2,422 $ 2,286 6 % $ 4,763 $ 4,492 6 %
+Reconciliation to reported operating profit:
+Other charges — (22) — (40)
+Purchase accounting impacts - Linde AG (238) (253) (484) (508)
+Total operating profit $ 2,184 $ 2,011 $ 4,279 $ 3,944
+29
+Table of Contents
+Americas
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+Sales $ 3,655 $ 3,541 3 % $ 7,215 $ 7,092 2 %
+Operating profit $ 1,159 $ 1,070 8 % $ 2,247 $ 2,095 7 %
+As a percent of sales 31.7 % 30.2 % 31.1 % 29.5 %
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Volume — % — %
+Price/Mix 4 % 3 %
+Cost pass-through — % (1) %
+Currency (1) % (1) %
+Acquisitions/divestitures — % 1 %
+3 % 2 %
+The Americas segment includes Linde's industrial gases operations in approximately 20 countries including the United States, Canada, Mexico, and Brazil.
+Sales
+Sales for the Americas segment increased $114 million, or 3%, in the second quarter and increased $123 million, or 2% for the six months ended June 30, 2024 versus the respective 2023 periods. Higher pricing contributed 4% to sales in the quarter and 3% in the year-to-date period. Cost pass-through was flat in the second quarter and decreased sales 1% in the year-to-date period with minimal impact on operating profit. Currency translation decreased sales by 1% in both the quarter and year-to-date periods driven primarily by the weakening of the Brazilian real against the U.S. Dollar. Volumes were flat in the second quarter and year-to-date period as contributions from project start-ups were largely offset by base volume declines.
+Operating profit
+Operating profit in the Americas segment increased $89 million, or 8%, in the second quarter and increased $152 million, or 7%, for the six months ended June 30, 2024 versus the respective 2023 periods, driven primarily by higher pricing and continued productivity initiatives which more than offset cost inflation.
+EMEA
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+Sales $ 2,091 $ 2,160 (3) % $ 4,182 $ 4,337 (4) %
+Operating profit $ 704 $ 630 12 % $ 1,391 $ 1,237 12 %
+As a percent of sales 33.7 % 29.2 % 33.3 % 28.5 %
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Volume (1) % (2) %
+Price/Mix 3 % 3 %
+Cost pass-through (4) % (5) %
+Currency (1) % — %
+Acquisitions/divestitures — % — %
+(3) % (4) %
+30
+Table of Contents
+The EMEA segment includes Linde's industrial gases operations in approximately 45 European, Middle Eastern and African countries including Germany, United Kingdom, France, the Republic of South Africa and Sweden.
+Sales
+EMEA segment sales decreased by $69 million, or 3%, in the second quarter and decreased $155 million or 4% for the six months ended June 30, 2024 compared to the respective 2023 periods. Higher price attainment increased sales by 3% in the quarter and year-to-date periods. Volumes decreased sales by 1% in the quarter and 2% in the year-to-date period driven by the metals and mining end market. Cost pass-through decreased sales by 4% in the quarter and 5% in the year-to-date period with minimal impact on operating profit. Currency translation decreased sales by 1% in the quarter driven primarily by the weakening of the Euro against the U.S. Dollar and was flat in the year-to-date period.
+Operating Profit
+Operating profit for the EMEA segment increased by $74 million, or 12%, in the second quarter and increased by $154 million, or 12% for the six months ended June 30, 2024 compared to the respective 2023 periods. The increase in operating profit in the second quarter and year-to-date period was driven primarily by higher pricing and continued productivity initiatives, partially offset by cost inflation and lower volumes.
+APAC
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+Sales $ 1,657 $ 1,683 (2) % $ 3,248 $ 3,281 (1) %
+Operating profit $ 474 $ 472 — % $ 921 $ 895 3 %
+As a percent of sales 28.6 % 28.0 % 28.4 % 27.3 %
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Volume/Equipment — % 2 %
+Price/Mix — % — %
+Cost pass-through 1 % (1) %
+Currency (3) % (2) %
+Acquisitions/divestitures — % — %
+(2) % (1) %
+The APAC segment includes Linde's industrial gases operations in approximately 20 Asian and South Pacific countries and regions including China, Australia, India, and South Korea.
+Sales
+Sales for the APAC segment decreased $26 million, or 2% in the second quarter and decreased $33 million, or 1%, for the six months ended June 30, 2024 versus the respective 2023 periods. Pricing was flat in the quarter and year-to-date periods. Volumes were flat in the quarter and increased 2% for year-to-date period including project start-ups in the electronics and chemicals and energy end markets. Currency translation decreased sales by 3%, in the quarter and 2% for the year-to-date period driven primarily by the weakening of the Australian dollar, Korean won and Chinese yuan against the U.S. dollar.
+Operating profit
+Operating profit in the APAC segment increased $2 million in the second quarter and increased $26 million, or 3% in the six months ended June 30, 2024 versus the respective 2023 periods, driven by continued productivity initiatives which more than offset the impact of currency and cost inflation.
+31
+Table of Contents
+Engineering
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+Sales $ 544 $ 495 10 % $ 1,083 $ 1,035 5 %
+Operating profit $ 96 $ 107 (10) % $ 196 $ 256 (23) %
+As a percent of sales 17.6 % 21.6 % 18.1 % 24.7 %
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Currency (1) % — %
+Other 11 % 5 %
+10 % 5 %
+Sales
+Engineering segment sales increased $49 million, or 10%, in the second quarter and increased 48 million, or 5%, in the six months ended June 30, 2024 as compared to the respective 2023 periods driven by project timing.
+Operating profit
+Engineering segment operating profit decreased $11 million, or 10%, in the second quarter and decreased $60 million or 23% in the six months ended June 30, 2024 compared to the respective 2023 period due to prior year's benefit from higher margin on lawful wind down of projects subject to sanctions in Russia.
+Other
+Quarter Ended June 30, Six Months Ended June 30,
+(Millions of dollars) 2024 2023 Variance 2024 2023 Variance
+Sales $ 320 $ 325 (2) % $ 639 $ 652 (2) %
+Operating profit (loss) $ (11) $ 7 (257) % $ 8 $ 9 (11) %
+As a percent of sales (3.4) % 2.2 % 1.3 % 1.4 %
+Quarter Ended June 30, 2024 vs. 2023 Six Months Ended June 30, 2024 vs. 2023
+% Change % Change
+Factors Contributing to Changes - Sales
+Volume/price (1) % (2) %
+Currency (1) % — %
+Acquisitions/divestitures — % — %
+(2) % (2) %
+Other consists of corporate costs and a few smaller businesses including Linde Advanced Material Technologies (LAMT) and global helium wholesale, which individually do not meet the quantitative thresholds for separate presentation.
+Sales
+Sales for Other decreased $5 million for the second quarter and decreased $13 million for the six months ended June 30, 2024 versus the respective 2023 periods. Underlying sales decreased 1% in the quarter and 2% in the year-to-date periods due to lower volumes in the helium business. The impact of currency translation decreased sales by 1% in the quarter and was flat in the year-to-date period.
+Operating profit
+Operating profit in Other decreased $18 million in the second quarter and decreased $1 million, or 11% in the six months ended June 30, 2024 versus the respective 2023 periods. The decrease in the quarter was driven by higher costs due to helium, which was partially offset by an insurance recovery for the coatings business in the year-to-date period.
+32
+Table of Contents
+Currency
+The results of Linde's non-U.S. operations are translated to the company’s reporting currency, the U.S. dollar, from the functional currencies. For most operations, Linde uses the local currency as its functional currency. There is inherent variability and unpredictability in the relationship of these functional currencies to the U.S. dollar and such currency movements may materially impact Linde's results of operations in any given periods.
+To help understand the reported results, the following is a summary of the significant currencies underlying Linde's consolidated results and the exchange rates used to translate the financial statements (rates of exchange expressed in units of local currency per U.S. dollar):
+Percentage of YTD 2024 Consolidated Sales Exchange Rate for
+Income Statement Exchange Rate for
+Balance Sheet
+Year-To-Date Average June 30, December 31,
+Currency 2024 2023 2024 2023
+Euro 18 % 0.93 0.93 0.93 0.92
+Chinese yuan 7 % 7.22 6.93 7.27 7.10
+British pound 5 % 0.79 0.81 0.79 0.79
+Australian dollar 4 % 1.52 1.48 1.50 1.47
+Brazilian real 4 % 5.08 5.07 5.59 4.86
+Mexican peso 4 % 17.10 18.15 18.32 16.97
+Canadian dollar 3 % 1.36 1.35 1.37 1.32
+Korean won 3 % 1,350 1,295 1,377 1,288
+Indian rupee 2 % 83.23 82.21 83.39 83.21
+South African rand 1 % 18.73 18.19 18.19 18.36
+Swedish krona 1 % 10.54 10.49 10.60 10.07
+Thailand bhat 1 % 36.17 34.19 36.70 34.14
+33
+Table of Contents
+Liquidity, Capital Resources and Other Financial Data
+The following selected cash flow information provides a basis for the discussion that follows:
+(Millions of dollars) Six months ended June 30,
+2024 2023
+NET CASH PROVIDED BY (USED FOR):
+OPERATING ACTIVITIES
+Net income (including noncontrolling interests) $ 3,365 $ 3,164
+Non-cash charges (credits):
+Add: Depreciation and amortization 1,907 1,908
+Add: Deferred income taxes (184) (61)
+Add: Share-based compensation 78 66
+Add: Other charges, net of payments (75) (61)
+Net income adjusted for non-cash charges 5,091 5,016
+Less: Working capital (1,089) (640)
+Less: Pension contributions (24) (25)
+Other (95) (293)
+Net cash provided by (used for) operating activities $ 3,883 $ 4,058
+INVESTING ACTIVITIES
+Capital expenditures (2,181) (1,688)
+Acquisitions, net of cash acquired (152) (834)
+Divestitures, net of cash divested and asset sales 22 24
+Net cash provided by (used for) investing activities $ (2,311) $ (2,498)
+FINANCING ACTIVITIES
+Debt increase (decrease) - net 2,535 (642)
+Issuances (purchases) of common stock - net (2,460) (1,746)
+Cash dividends - Linde plc shareholders (1,334) (1,246)
+Noncontrolling interest transactions and other (217) (22)
+Net cash provided by (used for) financing activities $ (1,476) $ (3,656)
+Effect of exchange rate changes on cash and cash equivalents $ (134) $ 17
+Cash and cash equivalents, end-of-period $ 4,626 $ 3,357
+Cash Flow from Operations
+Cash provided by operations of $3,883 million for the six months ended June 30, 2024 decreased $175 million, or 4%, versus 2023. The decrease was driven primarily by higher net working capital requirements including lower inflows from contract liabilities from engineering customer advanced payments and higher cash taxes and interest, partially offset by higher net income adjusted for non-cash charges.
+Linde estimates that total 2024 required contributions to its pension plans will be in the range of approximately $30 million to $40 million, of which $24 million has been made through June 30, 2024.
+Investing
+Net cash used for investing activities of $2,311 million for the six months ended June 30, 2024 decreased $187 million versus 2023, due to lower acquisitions, net of cash acquired, partially offset by higher capital expenditures.
+Capital expenditures for the six months ended June 30, 2024 were $2,181 million, $493 million higher than the prior year due primarily to investments in new plant and production equipment for backlog growth requirements.
+34
+Table of Contents
+At June 30, 2024, Linde's sale of gas backlog of large projects under construction was approximately $4.7 billion. This represents the total estimated capital cost of large plants under construction.
+Acquisitions, net of cash acquired were $152 million for the six months ended June 30, 2024 and relate primarily to packaged gas businesses in the Americas. Acquisitions, net of cash acquired were $834 million, for the six months ended June 30, 2023 and related primarily to the acquisition of nexAir in the Americas.
+Divestitures, net of cash divested and asset sales for the six months ended June 30, 2024 and 2023 were $22 million and $24 million, respectively.
+Financing
+Cash used for financing activities was $1,476 million for the six months ended June 30, 2024 as compared to $3,656 million for the six months ended June 30, 2023. Cash provided by debt was $2,535 million in 2024 versus cash used for debt of $642 million in 2023, driven primarily by higher net debt issuances. In February 2024, Linde repaid €550 million of 1.20% notes that became due and issued €700 million of 3.00% notes due in 2028, €850 million of 3.20% notes due in 2031 and €700 million of 3.40% notes due in 2036. In May 2024, Linde repaid €300 million of 1.875% notes that became due. In June 2024 Linde issued €750 million of 3.375% notes due in 2030, €750 million of 3.500% notes due in 2034 and €700 million of 3.75% notes due in 2044.
+Net purchases of ordinary shares were $2,460 million in 2024 versus $1,746 million in 2023. For additional information related to the share repurchase programs, see Part II Item 2. Unregistered Sales of Equity Securities and Use of Proceeds.
+Cash dividends of $1,334 million increased $88 million from 2023 driven primarily by a 9% increase in quarterly dividends per share from $1.275 per share to $1.39 per share, partially offset by lower shares outstanding. Cash used for Noncontrolling interest transactions and other was $217 million for the six months ended June 30, 2024 versus cash used of $22 million for the respective 2023 period.
+The company continues to believe it has sufficient operating flexibility, cash, and funding sources to meet its business needs around the world. The company had $4.6 billion of cash as of June 30, 2024, and has a $5 billion and a $1.5 billion unsecured and undrawn revolving credit agreement with no associated financial covenants. No borrowings were outstanding under the credit agreements as of June 30, 2024. The company does not anticipate any limitations on its ability to access the debt capital markets and/or other external funding sources and remains committed to its strong ratings from Moody’s and Standard & Poor’s.
+Legal Proceedings
+See Note 8 to the condensed consolidated financial statements.
+35
+Table of Contents
+NON-GAAP MEASURES AND RECONCILIATIONS
+(Millions of dollars, except per share data)
+The following non-GAAP measures are intended to supplement investors’ understanding of the company’s financial information by providing measures which investors, financial analysts and management use to help evaluate the company’s operating performance and liquidity. Items which the company does not believe to be indicative of on-going business trends are excluded from these calculations so that investors can better evaluate and analyze historical and future business trends on a consistent basis. Definitions of these non-GAAP measures may not be comparable to similar definitions used by other companies and are not a substitute for similar GAAP measures.
+Quarter Ended June 30, Six Months Ended June 30,
+2024 2023 2024 2023
+Adjusted Operating Profit and Operating Margin
+Reported operating profit $ 2,184 $ 2,011 $ 4,279 $ 3,944
+Add: Other charges — 22 — 40
+Add: Purchase accounting impacts - Linde AG (c) 238 253 484 508
+Total adjustments 238 275 484 548
+Adjusted operating profit $ 2,422 $ 2,286 $ 4,763 $ 4,492
+Reported percentage change 9 % 8 %
+Adjusted percentage change 6 % 6 %
+Reported sales $ 8,267 $ 8,204 $ 16,367 $ 16,397
+Reported operating margin 26.4 % 24.5 % 26.1 % 24.1 %
+Adjusted operating margin 29.3 % 27.9 % 29.1 % 27.4 %
+Adjusted Depreciation and amortization
+Reported depreciation and amortization $ 958 $ 960 $ 1,907 $ 1,908
+Less: Purchase accounting impacts - Linde AG (c) (237) (251) (477) (501)
+Adjusted depreciation and amortization $ 721 $ 709 $ 1,430 $ 1,407
+Adjusted Other Income (Expense) - net
+Reported Other Income (Expense) - net $ 2 $ (27) $ 60 $ (32)
+Less: Purchase accounting impacts - Linde AG (c) (1) (2) (7) (7)
+Adjusted Other Income (Expense) - net $ 3 $ (25) $ 67 $ (25)
+Adjusted Interest Expense - Net
+Reported interest expense - net $ 70 $ 52 $ 135 $ 89
+Add: Purchase accounting impacts - Linde AG (c) 1 4 3 13
+Adjusted interest expense - net $ 71 $ 56 $ 138 $ 102
+36
+Table of Contents
+Quarter Ended June 30, Six Months Ended June 30,
+2024 2023 2024 2023
+Adjusted Income Taxes (a)
+Reported income taxes $ 508 $ 438 $ 971 $ 868
+Add: Purchase accounting impacts - Linde AG (c) 56 67 116 124
+Add: Other charges — 34 5 79
+Total adjustments 56 101 121 203
+Adjusted income taxes $ 564 $ 539 $ 1,092 $ 1,071
+Adjusted Effective Tax Rate (a)
+Reported income before income taxes and equity investments $ 2,163 $ 2,004 $ 4,243 $ 3,945
+Add: Purchase accounting impacts - Linde AG (c) 237 249 481 495
+Add: Other charges — 22 — 40
+Total adjustments 237 271 481 535
+Adjusted income before income taxes and equity investments $ 2,400 $ 2,275 $ 4,724 $ 4,480
+Reported Income taxes $ 508 $ 438 $ 971 $ 868
+Reported effective tax rate 23.5 % 21.9 % 22.9 % 22.0 %
+Adjusted income taxes $ 564 $ 539 $ 1,092 $ 1,071
+Adjusted effective tax rate 23.5 % 23.7 % 23.1 % 23.9 %
+Income from Equity Investments
+Reported income from equity investments $ 45 $ 46 $ 93 $ 87
+Add: Purchase accounting impacts - Linde AG (c) 18 18 36 36
+Adjusted income from equity investments $ 63 $ 64 $ 129 $ 123
+Adjusted Noncontrolling Interests
+Reported noncontrolling interests $ (37) $ (37) $ (75) $ (73)
+Add: Purchase accounting impacts - Linde AG (c) (3) (3) (6) (6)
+Adjusted noncontrolling interests $ (40) $ (40) $ (81) $ (79)
+Adjusted Net Income - Linde plc (b)
+Reported net income - Linde plc $ 1,663 $ 1,575 $ 3,290 $ 3,091
+Add: Other charges — (12) (5) (39)
+Add: Purchase accounting impacts - Linde AG (c) 196 197 395 401
+Total adjustments 196 185 390 362
+Adjusted net income - Linde plc $ 1,859 $ 1,760 $ 3,680 $ 3,453
+37
+Table of Contents
+Quarter Ended June 30, Six Months Ended June 30,
+2024 2023 2024 2023
+Adjusted Diluted EPS (b)
+Reported diluted EPS $ 3.44 $ 3.19 $ 6.79 $ 6.25
+Add: Other charges — (0.02) (0.01) (0.08)
+Add: Purchase accounting impacts - Linde AG (c) 0.41 0.40 0.82 0.81
+Total adjustments 0.41 0.38 0.81 0.73
+Adjusted diluted EPS $ 3.85 $ 3.57 $ 7.60 $ 6.98
+Reported percentage change 8 % 9 %
+Adjusted percentage change 8 % 9 %
+Adjusted EBITDA and % of Sales
+Net Income - Linde plc $ 1,663 $ 1,575 $ 3,290 $ 3,091
+Add: Noncontrolling interests 37 37 75 73
+Add: Net pension and OPEB cost (benefit), excluding service cost (49) (45) (99) (90)
+Add: Interest expense 70 52 135 89
+Add: Income taxes 508 438 971 868
+Add: Depreciation and amortization 958 960 1,907 1,908
+EBITDA $ 3,187 $ 3,017 $ 6,279 $ 5,939
+Add: Other charges — 22 — 40
+Add: Purchase accounting impacts - Linde AG (c) 19 20 43 43
+Total adjustments 19 42 43 83
+Adjusted EBITDA $ 3,206 $ 3,059 $ 6,322 $ 6,022
+Reported sales $ 8,267 $ 8,204 $ 16,367 $ 16,397
+% of sales
+EBITDA 38.6 % 36.8 % 38.4 % 36.2 %
+Adjusted EBITDA 38.8 % 37.3 % 38.6 % 36.7 %
+(a) The income tax expense (benefit) on the non-GAAP pre-tax adjustments was determined using the applicable tax rates for the jurisdictions that were utilized in calculating the GAAP income tax expense (benefit) and included both current and deferred income tax amounts.
+(b) Net of income taxes which are shown separately in “Adjusted Income Taxes and Adjusted Effective Tax Rate”.
+(c) The company believes that its non-GAAP measures excluding Purchase accounting impacts - Linde AG are useful to investors because: (i) the 2018 business combination was a merger of equals in an all-stock merger transaction, with no cash consideration, (ii) the company is managed on a geographic basis and the results of certain geographies are more heavily impacted by purchase accounting than others, causing results that are not comparable at the reportable segment level, therefore, the impacts of purchase accounting adjustments to each segment vary and are not comparable within the company and when compared to other companies in similar regions, (iii) business management is evaluated and variable compensation is determined based on results excluding purchase accounting impacts, and; (iv) it is important to investors and analysts to understand the purchase accounting impacts to the financial statements.
+A summary of each of the adjustments made for Purchase accounting impacts - Linde AG are as follows:
+Adjusted Operating Profit and Margin: The purchase accounting adjustments for the periods presented relate primarily to depreciation and amortization related to the fair value step up of fixed assets and intangible assets (primarily customer related) acquired in the merger and the allocation of fair value step-up for ongoing Linde AG asset disposals (reflected in Other Income/(Expense)).
+Adjusted Interest Expense - Net: Relates to the amortization of the fair value of debt acquired in the merger.
+Adjusted Income Taxes and Effective Tax Rate: Relates to the current and deferred income tax impact on the adjustments discussed above. The income tax expense (benefit) on the non-GAAP pre-tax adjustments was determined using the applicable tax rates for the jurisdictions that were utilized in calculating the GAAP income tax expense (benefit) and included both current and deferred income tax amounts.
+Adjusted Income from Equity Investments: Represents the amortization of increased fair value on equity investments related to depreciable and amortizable assets.
+Adjusted Noncontrolling Interests: Represents the noncontrolling interests’ ownership portion of the adjustments described above determined on an entity by entity basis.
+38
+Table of Contents
+Net Debt and Adjusted Net Debt
+Net debt is a financial liquidity measure used by investors, financial analysts and management to evaluate the ability of a company to repay its debt. Purchase accounting impacts have been excluded as they are non-cash and do not have an impact on liquidity.
+June 30,
+2024 December 31,
+2023
+(Millions of dollars)
+Debt $ 21,518 $ 19,373
+Less: cash and cash equivalents (4,626) (4,664)
+Net debt 16,892 14,709
+Less: purchase accounting impacts - Linde AG (4) (7)
+Adjusted net debt $ 16,888 $ 14,702
+39
+Table of Contents
+Supplemental Guarantee Information
+On May 3, 2023, the company filed a Form S-3 Registration Statement with the SEC ("the Registration Statement").
+Linde plc may offer debt securities, preferred shares, depositary shares and ordinary shares under the Registration Statement, and debt securities exchangeable for or convertible into preferred shares, ordinary shares or other debt securities. Debt securities of Linde plc may be guaranteed by Linde Inc and/or Linde GmbH. Linde plc may provide guarantees of debt securities offered by its wholly owned subsidiaries Linde Inc. or Linde Finance under the Registration Statement.
+Linde Inc. is a wholly owned subsidiary of Linde plc. Linde Inc. may offer debt securities under the Registration Statement. Debt securities of Linde Inc. will be guaranteed by Linde plc, and such guarantees by Linde plc may be guaranteed by Linde GmbH. Linde Inc. may also provide (i) guarantees of debt securities offered by Linde plc under the Registration Statement and (ii) guarantees of the guarantees provided by Linde plc of debt securities of Linde Finance offered under the Registration Statement.
+Linde Finance B.V. is a wholly owned subsidiary of Linde plc. Linde Finance may offer debt securities under the Registration Statement. Linde plc will guarantee debt securities of Linde Finance offered under the Registration Statement. Linde GmbH and Linde Inc. may guarantee Linde plc’s obligations under its downstream guarantee.
+Linde GmbH is a wholly owned subsidiary of Linde plc. Linde GmbH may provide (i) guarantees of debt securities offered by Linde plc under the Registration Statement and (ii) upstream guarantees of downstream guarantees provided by Linde plc of debt securities of Linde Inc. or Linde Finance offered under the Registration Statement.
+In September 2019, Linde plc provided downstream guarantees of all pre-existing Linde Inc. and Linde Finance notes, and Linde GmbH and Linde Inc., respectively, provided upstream guarantees of Linde plc’s downstream guarantees.
+Linde plc has filed a base prospectus with the Luxembourg Stock Exchange for a €15.0 billion debt issuance program, under which Linde plc may offer debt securities. Linde Inc. and Linde GmbH have provided to Linde plc upstream guarantees in relation to debt securities of Linde plc offered under the European debt program.
+For further information about the guarantees of the debt securities registered under the Registration Statement (including the ranking of such guarantees, limitations on enforceability of such guarantees and the circumstances under which such guarantees may be released), see “Description of Debt Securities – Guarantees” and “Description of Debt Securities – Ranking” in the Registration Statement, which subsections are incorporated herein by reference.
+The following tables present summarized financial information for Linde plc, Linde Inc., Linde GmbH and Linde Finance on a combined basis, after eliminating intercompany transactions and balances between them and excluding investments in and equity in earnings from non-guarantor subsidiaries.
+40
+Table of Contents
+(Millions of dollars)
+Statement of Income Data Six Months Ended June 30, 2024 Twelve months ended December 31, 2023
+Sales $ 3,844 $ 8,143
+Operating profit 720 1,656
+Net income (151) 735
+Transactions with non-guarantor subsidiaries 1,506 3,004
+Balance Sheet Data (at period end)
+Current assets (a) $ 8,454 $ 4,423
+Long-term assets (b) 13,624 13,833
+Current liabilities (c) 9,069 10,882
+Long-term liabilities (d) 64,572 56,546
+(a) From current assets above, amount due from non-guarantor subsidiaries
+$ 5,271 $ 1,753
+(b) From long-term assets above, amount due from non-guarantor subsidiaries 693 816
+(c) From current liabilities above, amount due to non-guarantor subsidiaries 1,839 1,684
+(d) From long-term liabilities above, amount due to non-guarantor subsidiaries 44,122 39,458

@@ -1,0 +1,138 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "task",
+  "rebuttals"
+ ],
+ "properties": {
+  "task": {
+   "type": "string",
+   "enum": [
+    "round2_rebuttal"
+   ]
+  },
+  "rebuttals": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "target",
+     "claim",
+     "quotes",
+     "numbers"
+    ],
+    "properties": {
+     "id": {
+      "type": "integer"
+     },
+     "target": {
+      "type": "integer"
+     },
+     "claim": {
+      "type": "string"
+     },
+     "quotes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "section",
+        "text"
+       ],
+       "properties": {
+        "section": {
+         "type": "string",
+         "enum": [
+          "10K-1",
+          "10K-1A",
+          "10K-7",
+          "10Q-MDA",
+          "10Q-1A"
+         ]
+        },
+        "text": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "numbers": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "metric",
+        "value",
+        "unit",
+        "period_end",
+        "period_months",
+        "as_written"
+       ],
+       "properties": {
+        "metric": {
+         "type": "string",
+         "enum": [
+          "revenue",
+          "net_income",
+          "operating_income",
+          "gross_profit",
+          "operating_cash_flow",
+          "capex",
+          "free_cash_flow",
+          "buybacks",
+          "dividends_paid",
+          "long_term_debt",
+          "cash",
+          "diluted_eps",
+          "gross_margin",
+          "operating_margin",
+          "net_margin",
+          "revenue_growth",
+          "net_income_growth",
+          "other"
+         ]
+        },
+        "value": {
+         "type": "number"
+        },
+        "unit": {
+         "type": "string",
+         "enum": [
+          "USD",
+          "USD_thousands",
+          "USD_millions",
+          "USD_billions",
+          "USD_per_share",
+          "percent",
+          "count",
+          "other"
+         ]
+        },
+        "period_end": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "period_months": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "as_written": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

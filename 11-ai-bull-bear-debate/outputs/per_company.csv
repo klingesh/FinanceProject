@@ -1,0 +1,12 @@
+verdict_o1,winner_position_o1,p_bull_o1,verdict_o2,winner_position_o2,p_bull_o2,final_verdict,p_bull_debate,baseline_call,baseline_p_bull,ticker,bull_evidence_o1,bear_evidence_o1,n_scores_o1,bull_evidence_o2,bear_evidence_o2,n_scores_o2
+bear,B,0.3,draw,draw,0.5,split,0.4,bull,0.6,AMZN,3.9,5.0,20,3.8,5.0,20
+draw,draw,0.5,bear,A,0.4,split,0.45,bear,0.4,BRK-B,4.7,5.0,20,4.0,3.9,20
+draw,draw,0.5,draw,draw,0.5,split,0.5,bull,0.6,GE,4.7,4.8,20,4.1,4.6,20
+bull,A,0.7,draw,draw,0.5,split,0.6,bear,0.5,LIN,5.0,4.7,20,5.0,4.4,20
+bull,A,0.7,bull,B,0.6,bull,0.6499999999999999,bear,0.4,LLY,4.7,4.1,20,3.9,4.1,20
+draw,draw,0.5,draw,draw,0.5,split,0.5,bull,0.6,META,4.4,5.0,20,5.0,5.0,20
+draw,draw,0.5,draw,draw,0.5,split,0.5,bear,0.4,MSFT,3.8,4.6,20,4.8,4.9,20
+bear,B,0.3,draw,draw,0.5,split,0.4,bear,0.5,NEE,5.0,5.0,20,4.2,4.7,20
+draw,draw,0.5,bull,B,0.7,split,0.6,bull,0.5,PG,4.6,4.4,20,5.0,5.0,20
+bull,A,0.7,draw,draw,0.5,split,0.6,bull,0.7,PLD,4.9,5.0,20,5.0,5.0,20
+bear,B,0.3,bear,A,0.30000000000000004,bear,0.30000000000000004,bull,0.6,XOM,4.4,5.0,20,3.5,5.0,20

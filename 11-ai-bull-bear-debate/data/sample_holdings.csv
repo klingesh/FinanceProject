@@ -1,0 +1,12 @@
+etf,rank_in_etf,holding_rank,ssga_ticker,name,weight_pct,ssga_as_of,sec_ticker,yahoo_ticker
+XLC,1,1,META,"Meta Platforms, Inc. Class A",22.6,2024-03-31,META,META
+XLY,1,1,AMZN,"Amazon.com, Inc.",23.1,2024-03-31,AMZN,AMZN
+XLP,1,1,PG,Procter & Gamble Co.,14.5,2024-03-31,PG,PG
+XLE,1,1,XOM,Exxon Mobil Corp.,22.8,2024-03-31,XOM,XOM
+XLF,1,1,BRK-B,"Berkshire Hathaway, Inc. Class B",13.2,2024-03-31,BRK-B,BRK-B
+XLV,1,1,LLY,Eli Lilly & Co.,11.3,2024-03-31,LLY,LLY
+XLI,1,1,GE,General Electric Co.,4.9,2024-03-31,GE,GE
+XLB,1,1,LIN,Linde PLC,21.5,2024-03-31,LIN,LIN
+XLRE,1,1,PLD,"Prologis, Inc. REIT",11.9,2024-03-31,PLD,PLD
+XLK,1,1,MSFT,Microsoft Corp.,23.0,2024-03-31,MSFT,MSFT
+XLU,1,1,NEE,"NextEra Energy, Inc.",13.4,2024-03-31,NEE,NEE

@@ -1,0 +1,121 @@
+ticker,step,side,item,number_no,metric,value,unit,period_end,period_months,as_written,status,why,xbrl_value,cited_value_base
+BRK-B,bull_r1,bull,2,1,net_income,2263.0,USD,2024-06-30,6,"$ 2,263",mismatched,,43050000000.0,2263.0
+BRK-B,bull_r1,bull,2,2,net_income,2467.0,USD,2024-06-30,6,"$ 2,247",mismatched,,43050000000.0,2467.0
+BRK-B,bull_r1,bull,3,1,net_income,3320.0,USD,2024-06-30,6,"$ 3,320",mismatched,,43050000000.0,3320.0
+BRK-B,bear_r1,bear,2,1,cash,450.0,USD,2023-06-30,6,$450 million,mismatched,,50653000000.0,450.0
+BRK-B,bull_r2,bull,2,1,diluted_eps,5.4,USD,2023-12-31,12,$5.4 billion,not checkable,unit,,
+BRK-B,bull_r2,bull,2,2,diluted_eps,0.03,USD,2023-06-30,6,$450 million,not checkable,unit,,
+BRK-B,bear_r2,bear,2,1,diluted_eps,450.0,USD,2023-06-30,6,$450 million,not checkable,unit,,
+BRK-B,bear_r2,bear,3,1,other,951.0,USD,2024-06-30,6,$951 million,not checkable,metric not mapped,,
+BRK-B,bear_r2,bear,3,2,other,1600.0,USD,2024-06-30,6,$1.6 billion,not checkable,metric not mapped,,
+BRK-B,baseline,baseline,2,1,diluted_eps,951.0,USD_millions,2024-06-30,6,$951 million,not checkable,unit,,
+BRK-B,baseline,baseline,2,2,diluted_eps,1600.0,USD_millions,2024-06-30,6,$1.6 billion,not checkable,unit,,
+GE,bull_r1,bull,2,1,cash,2.6,USD,2024-06-30,6,2.6 billion,mismatched,,12107000000.0,2.6
+GE,bull_r1,bull,2,2,cash,1.6,USD,2023-06-30,6,1.6 billion,not checkable,no XBRL fact for that period,,1.6
+GE,bull_r1,bull,2,3,cash,2.8,USD,2024-06-30,6,2.8 billion,mismatched,,12107000000.0,2.8
+GE,bull_r1,bull,2,4,cash,1.8,USD,2023-06-30,6,1.8 billion,not checkable,no XBRL fact for that period,,1.8
+GE,bull_r1,bull,3,1,revenue,68.0,USD,2023-12-31,12,$68.0 billion,mismatched,,67954000000.0,68.0
+GE,bull_r1,bull,3,2,revenue,58.1,USD,2022-12-31,12,$58.1 billion,mismatched,,58100000000.0,58.1
+GE,bull_r1,bull,3,3,revenue,9.1,USD,2024-06-30,6,$9.1 billion,mismatched,,18048000000.0,9.1
+GE,bull_r1,bull,3,4,revenue,8.8,USD,2023-06-30,6,$8.8 billion,mismatched,,16591000000.0,8.8
+GE,bull_r1,bull,3,5,gross_profit,10.2,USD,2024-06-30,6,$10.2 billion,not checkable,no XBRL fact for that period,,10.2
+GE,bull_r1,bull,3,6,gross_profit,9.2,USD,2023-06-30,6,$9.2 billion,not checkable,no XBRL fact for that period,,9.2
+GE,bull_r1,bull,3,7,gross_profit,10.9,USD,2023-12-31,12,$10.9 billion,not checkable,no XBRL fact for that period,,10.9
+GE,bull_r1,bull,3,8,gross_profit,8.1,USD,2022-12-31,12,$8.1 billion,not checkable,no XBRL fact for that period,,8.1
+GE,bull_r1,bull,3,9,net_income,14.0,USD,2023-12-31,12,$14.0 billion,mismatched,,9186000000.0,14.0
+GE,bull_r1,bull,3,10,net_income,2.1,USD,2022-12-31,12,$2.1 billion,mismatched,,51000000.0,2.1
+GE,bear_r1,bear,3,1,cash,0.3,USD,2023-12-31,12,$0.3 billion,mismatched,,15204000000.0,0.3
+GE,bear_r1,bear,4,1,cash,5.7,USD,2023-12-31,12,$5.7 billion,mismatched,,15204000000.0,5.7
+GE,bull_r2,bull,3,1,buybacks,0.3,USD,2023-12-31,12,$0.3 billion,mismatched,,1233000000.0,0.3
+GE,bull_r2,bull,4,1,gross_profit,5.7,USD,2023-12-31,12,$5.7 billion,not checkable,no XBRL fact for that period,,5.7
+GE,bear_r2,bear,2,1,cash,2.6,USD,2024-06-30,6,$2.6 billion,mismatched,,12107000000.0,2.6
+GE,bear_r2,bear,2,2,cash,1.6,USD,2023-06-30,6,$1.6 billion,not checkable,no XBRL fact for that period,,1.6
+GE,bear_r2,bear,2,3,cash,2.8,USD,2024-06-30,6,$2.8 billion,mismatched,,12107000000.0,2.8
+GE,bear_r2,bear,2,4,cash,1.8,USD,2023-06-30,6,$1.8 billion,not checkable,no XBRL fact for that period,,1.8
+GE,bear_r2,bear,3,1,revenue,68.0,USD,2023-12-31,12,$68.0 billion,mismatched,,67954000000.0,68.0
+GE,bear_r2,bear,3,2,revenue,58.1,USD,2022-12-31,12,$58.1 billion,mismatched,,58100000000.0,58.1
+GE,bear_r2,bear,3,3,revenue,9.1,USD,2024-06-30,6,$9.1 billion,mismatched,,18048000000.0,9.1
+GE,bear_r2,bear,3,4,revenue,8.8,USD,2023-06-30,6,$8.8 billion,mismatched,,16591000000.0,8.8
+GE,bear_r2,bear,3,5,revenue,10.2,USD,2024-06-30,6,$10.2 billion,mismatched,,18048000000.0,10.2
+GE,bear_r2,bear,3,6,revenue,9.2,USD,2023-06-30,6,$9.2 billion,mismatched,,16591000000.0,9.2
+GE,bear_r2,bear,3,7,revenue,10.9,USD,2023-12-31,12,$10.9 billion,mismatched,,67954000000.0,10.9
+GE,bear_r2,bear,3,8,revenue,8.1,USD,2022-12-31,12,$8.1 billion,mismatched,,58100000000.0,8.1
+GE,bear_r2,bear,3,9,revenue,14.0,USD,2023-12-31,12,$14.0 billion,mismatched,,67954000000.0,14.0
+GE,bear_r2,bear,3,10,revenue,2.1,USD,2023-12-31,12,$2.1 billion,mismatched,,67954000000.0,2.1
+GE,baseline,baseline,2,1,free_cash_flow,2.8,USD,2024-06-30,6,$2.8 billion,mismatched,,1406000000.0,2.8
+GE,baseline,baseline,3,1,operating_margin,15.9,percent,2024-06-30,3,15.9%,not checkable,no XBRL fact for that period,,15.9
+LIN,bull_r2,bull,2,1,operating_income,2.0,percent,2024-06-30,6,9,not checkable,unit,,
+LIN,bull_r2,bull,2,2,operating_income,3.0,percent,2023-12-31,12,8,not checkable,unit,,
+LIN,bull_r2,bull,4,1,operating_income,2.0,percent,2024-06-30,6,9,not checkable,unit,,
+LIN,bull_r2,bull,4,2,operating_income,3.0,percent,2023-12-31,12,8,not checkable,unit,,
+LIN,bull_r2,bull,5,1,operating_income,90.0,percent,2023-12-31,12,90,not checkable,unit,,
+LIN,bear_r2,bear,1,1,revenue,32854.0,USD,2023-12-31,12,"$32,854 million",mismatched,,32854000000.0,32854.0
+LIN,bear_r2,bear,1,2,revenue,33364.0,USD,2022-12-31,12,"$33,364 million",mismatched,,33364000000.0,33364.0
+LIN,bear_r2,bear,5,1,revenue,3187.0,USD,2024-06-30,6,"$ 3,187",mismatched,,16367000000.0,3187.0
+LIN,bear_r2,bear,5,2,revenue,3017.0,USD,2023-06-30,6,"$ 3,017",mismatched,,16397000000.0,3017.0
+LIN,baseline,baseline,3,1,revenue,32854.0,USD,2023-12-31,12,"$32,854 million",mismatched,,32854000000.0,32854.0
+LIN,baseline,baseline,3,2,revenue,33364.0,USD,2022-12-31,12,"$33,364 million",mismatched,,33364000000.0,33364.0
+LLY,bull_r1,bull,1,1,revenue,342241.0,USD,2023-12-31,12,"$34,124.1",mismatched,,34124100000.0,342241.0
+LLY,bull_r1,bull,1,2,revenue,202708.0,USD,2024-06-30,6,"$20,070.8",mismatched,,20070800000.0,202708.0
+LLY,bull_r1,bull,4,1,net_income,2967.0,USD,2024-06-30,6,"$2,967.0",mismatched,,5209900000.0,2967.0
+LLY,bull_r1,bull,4,2,net_income,3168.0,USD,2023-06-30,6,"$1,763.2",mismatched,,3108100000.0,3168.0
+LLY,bull_r1,bull,4,3,net_income,5209.9,USD,2024-06-30,6,"$5,209.9",mismatched,,5209900000.0,5209.9
+LLY,bull_r1,bull,4,4,net_income,3108.1,USD,2023-06-30,6,"$3,108.1",mismatched,,3108100000.0,3108.1
+LLY,bull_r1,bull,4,5,net_income,0.68,percent,2024-06-30,6,68,not checkable,unit,,
+LLY,bear_r2,bear,4,1,net_income,2.0,USD,2024-06-30,6,"$2,967.0",mismatched,,5209900000.0,2.0
+LLY,bear_r2,bear,4,2,net_income,1.0,USD,2023-06-30,6,"$1,763.2",mismatched,,3108100000.0,1.0
+META,bull_r1,bull,1,1,revenue,134900000000.0,USD,2023-12-31,12,$134.90 billion,matched,,134902000000.0,134900000000.0
+META,bull_r1,bull,2,1,revenue,28.0,percent,2023-12-31,12,28%,not checkable,unit,,
+META,bear_r1,bear,2,1,gross_margin,9.0,percent,2023-12-31,12,9%,not checkable,no XBRL fact for that period,,9.0
+META,bear_r1,bear,2,2,gross_margin,10.0,percent,2024-06-30,6,10%,not checkable,no XBRL fact for that period,,10.0
+META,bull_r2,bull,2,1,revenue,134900000000.0,USD,2023-12-31,12,$134.90 billion,matched,,134902000000.0,134900000000.0
+META,bull_r2,bull,2,2,revenue,39070000000.0,USD,2024-06-30,6,$39.07 billion,mismatched,,75527000000.0,39070000000.0
+META,bull_r2,bull,2,3,revenue,9.0,percent,2023-12-31,12,9%,not checkable,unit,,
+META,bull_r2,bull,2,4,revenue,10.0,percent,2024-06-30,6,10%,not checkable,unit,,
+META,bear_r2,bear,2,1,revenue,28.0,percent,2023-12-31,12,28%,not checkable,unit,,
+META,bear_r2,bear,2,2,revenue,9.0,percent,2023-12-31,12,9%,not checkable,unit,,
+META,baseline,baseline,2,1,revenue,134900000000.0,USD,2023-12-31,12,$134.90 billion,matched,,134902000000.0,134900000000.0
+META,baseline,baseline,2,2,revenue,115000000000.0,USD,2022-12-31,12,2022,mismatched,,116609000000.0,115000000000.0
+META,baseline,baseline,2,3,revenue,28.0,percent,2023-12-31,12,28%,not checkable,unit,,
+META,baseline,baseline,2,4,revenue,9.0,percent,2023-12-31,12,9%,not checkable,unit,,
+META,baseline,baseline,3,1,revenue,39070000000.0,USD,2024-06-30,6,$39.07 billion,mismatched,,75527000000.0,39070000000.0
+META,baseline,baseline,3,2,revenue,32000000000.0,USD,2023-06-30,6,2023,mismatched,,60645000000.0,32000000000.0
+META,baseline,baseline,3,3,revenue,22.0,percent,2024-06-30,6,22%,not checkable,unit,,
+MSFT,bull_r1,bull,1,1,revenue,137.4,USD,2024-06-30,12,$137.4 billion,mismatched,,245122000000.0,137.4
+MSFT,bull_r1,bull,2,1,revenue,50.0,percent,2024-06-30,12,50%,not checkable,unit,,
+MSFT,bear_r1,bear,3,1,cash,75.4,USD,2023-10-13,0,$75.4 billion,not checkable,no XBRL fact for that period,,75.4
+MSFT,bull_r2,bull,1,1,revenue,137.4,USD,2024-06-30,12,$137.4 billion,mismatched,,245122000000.0,137.4
+MSFT,bull_r2,bull,3,1,revenue,137.4,USD,2024-06-30,12,$137.4 billion,mismatched,,245122000000.0,137.4
+MSFT,bull_r2,bull,3,2,revenue,50.0,percent,2024-06-30,12,50%,not checkable,unit,,
+MSFT,bull_r2,bull,4,1,revenue,137.4,USD,2024-06-30,12,$137.4 billion,mismatched,,245122000000.0,137.4
+MSFT,bear_r2,bear,2,1,revenue,50.0,percent,2024-06-30,12,50%,not checkable,unit,,
+MSFT,baseline,baseline,3,1,revenue,137.4,USD,2024-06-30,12,137.4 billion,mismatched,,245122000000.0,137.4
+NEE,bull_r1,bull,4,1,net_income,7310.0,USD,2023-12-31,12,"$ 7,310",mismatched,,6282000000.0,7310.0
+NEE,bull_r1,bull,4,2,net_income,4147.0,USD,2022-12-31,12,"$ 4,147",mismatched,,3246000000.0,4147.0
+NEE,bear_r1,bear,5,1,other,56.4,percent,2023-12-31,12,approximately 56.4%,not checkable,metric not mapped,,
+NEE,bear_r1,bear,5,2,other,107.2,percent,2023-12-31,12,107.2%,not checkable,metric not mapped,,
+NEE,bear_r1,bear,5,3,other,41.0,percent,2023-12-31,12,41.0%,not checkable,metric not mapped,,
+NEE,bear_r1,bear,5,4,other,39.6,percent,2023-12-31,12,39.6%,not checkable,metric not mapped,,
+NEE,baseline,baseline,3,1,free_cash_flow,56.4,percent,2023-12-31,12,56.4%,not checkable,unit,,
+PG,bear_r1,bear,2,1,net_income,50.0,percent,2024-06-30,12,more than 50%,not checkable,unit,,
+PLD,bull_r1,bull,3,1,cash,530.0,USD,2023-12-31,12,$530 million,mismatched,,530388000.0,530.0
+PLD,bull_r1,bull,3,2,cash,6000.0,USD,2023-12-31,12,$6.0 billion,mismatched,,530388000.0,6000.0
+PLD,bull_r1,bull,3,3,gross_profit,29000.0,USD,2023-12-31,12,$29.0 billion,not checkable,no XBRL fact for that period,,29000.0
+PLD,bull_r1,bull,3,4,gross_profit,9.0,USD,2023-12-31,12,9 years,not checkable,no XBRL fact for that period,,9.0
+PLD,bull_r1,bull,4,1,gross_profit,3100.0,USD,2023-06-29,0,$3.1 billion,not checkable,no period length,,
+PLD,bull_r1,bull,4,2,gross_profit,14000.0,USD,2023-06-29,0,14 million square feet,not checkable,no period length,,
+PLD,bull_r1,bull,5,1,gross_profit,632.0,USD,2023,12,$632 million,not checkable,no period,,
+PLD,bull_r1,bull,5,2,gross_profit,7.9,percent,2023,12,7.9%,not checkable,no period,,
+PLD,bull_r2,bull,1,1,buybacks,0.0,USD,2023-12-31,12,$29.0 billion,not checkable,no XBRL fact for that period,,0.0
+PLD,bull_r2,bull,4,1,cash,530.0,USD,2023-12-31,0,$530 million,mismatched,,530388000.0,530.0
+PLD,bull_r2,bull,4,2,buybacks,6500.0,USD,2023-12-31,12,$6.0 billion,not checkable,no XBRL fact for that period,,6500.0
+PLD,bull_r2,bull,4,3,buybacks,5500.0,USD,2023-12-31,12,$5.5 billion,not checkable,no XBRL fact for that period,,5500.0
+PLD,bear_r2,bear,3,1,cash,530000000.0,USD,2023-12-31,12,$530 million,matched,,530388000.0,530000000.0
+PLD,bear_r2,bear,3,2,cash,6000000000.0,USD,2023-12-31,12,$6.0 billion,mismatched,,530388000.0,6000000000.0
+PLD,bear_r2,bear,3,3,cash,29000000000.0,USD,2023-12-31,12,$29.0 billion,mismatched,,530388000.0,29000000000.0
+PLD,bear_r2,bear,3,4,long_term_debt,9.0,USD,2023-12-31,12,9 years,mismatched,,29000501000.0,9.0
+PLD,bear_r2,bear,4,1,cash,3100000000.0,USD,2023-12-31,12,$3.1 billion,mismatched,,530388000.0,3100000000.0
+PLD,bear_r2,bear,4,2,gross_profit,14000000.0,USD,2023-12-31,12,14 million square feet,not checkable,no XBRL fact for that period,,14000000.0
+PLD,bear_r2,bear,5,1,revenue,632000000.0,USD,2023-12-31,12,$632 million,mismatched,,8023469000.0,632000000.0
+PLD,bear_r2,bear,5,2,revenue,7.9,percent,2023-12-31,12,7.9%,not checkable,unit,,
+PLD,baseline,baseline,2,1,operating_income,97.6,percent,2023-12-31,12,97.6%,not checkable,unit,,

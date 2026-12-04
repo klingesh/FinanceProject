@@ -1,0 +1,5 @@
+measure,n,value,p_value,ci_low,ci_high
+Spearman rho: debate bull probability vs excess return,11,-0.357,0.281,-0.947,0.331
+"mean excess return, bull wins (%)",1,20.78,,,
+"mean excess return, bear wins (%)",1,16.0,,,
+"Welch t-test, bull wins vs bear wins",2,,,,

@@ -1,0 +1,56 @@
+etf,holding_rank,name,market_value_usd,weight_pct
+XLC,1,"Meta Platforms, Inc. Class A",4114985070,22.6
+XLC,2,"Alphabet, Inc. Class A",2273320036,12.5
+XLC,3,"Alphabet, Inc. Class C",1920055241,10.6
+XLC,4,Walt Disney Co.,828745993,4.6
+XLC,5,"Verizon Communications, Inc.",827469327,4.5
+XLY,1,"Amazon.com, Inc.",4637694262,23.1
+XLY,2,"Tesla, Inc.",2575178122,12.8
+XLY,3,"Home Depot, Inc.",2018505885,10.1
+XLY,4,McDonald's Corp.,850111674,4.2
+XLY,5,"Lowe's Cos., Inc.",794223941,4.0
+XLP,1,Procter & Gamble Co.,2260468460,14.5
+XLP,2,Costco Wholesale Corp.,1924823414,12.3
+XLP,3,"Walmart, Inc.",1525034163,9.8
+XLP,4,Coca-Cola Co.,1409508890,9.0
+XLP,5,"PepsiCo, Inc.",735445048,4.7
+XLE,1,Exxon Mobil Corp.,9010688252,22.8
+XLE,2,Chevron Corp.,6504799937,16.4
+XLE,3,ConocoPhillips,3565114455,9.0
+XLE,4,Schlumberger NV,1860090204,4.7
+XLE,5,"EOG Resources, Inc.",1772460563,4.5
+XLF,1,"Berkshire Hathaway, Inc. Class B",5056467046,13.2
+XLF,2,JPMorgan Chase & Co.,3826948425,10.0
+XLF,3,"Visa, Inc. Class A",2917061374,7.6
+XLF,4,"Mastercard, Inc. Class A",2625728641,6.8
+XLF,5,Bank of America Corp.,1725406528,4.5
+XLV,1,Eli Lilly & Co.,4654447548,11.3
+XLV,2,"UnitedHealth Group, Inc.",3432984007,8.4
+XLV,3,Johnson & Johnson,2857124324,6.9
+XLV,4,"Merck & Co., Inc.",2508670214,6.1
+XLV,5,"AbbVie, Inc.",2412180184,5.9
+XLI,1,General Electric Co.,891765947,4.9
+XLI,2,"Caterpillar, Inc.",870804039,4.8
+XLI,3,"Uber Technologies, Inc.",739577796,4.1
+XLI,4,Union Pacific Corp.,700030400,3.8
+XLI,5,"Honeywell International, Inc.",631632040,3.5
+XLB,1,Linde PLC,1254713828,21.5
+XLB,2,Sherwin-Williams Co.,455830682,7.8
+XLB,3,"Freeport-McMoRan, Inc.",375761176,6.4
+XLB,4,"Ecolab, Inc.",326549401,5.6
+XLB,5,"Air Products & Chemicals, Inc.",300150968,5.2
+XLRE,1,"Prologis, Inc. REIT",736269219,11.9
+XLRE,2,American Tower Corp. REIT,563650569,9.1
+XLRE,3,"Equinix, Inc. REIT",474124849,7.7
+XLRE,4,"Welltower, Inc. REIT",316467264,5.1
+XLRE,5,"Simon Property Group, Inc. REIT",312099587,5.1
+XLK,1,Microsoft Corp.,14999639022,23.0
+XLK,2,"Apple, Inc.",12628812993,19.3
+XLK,3,"Broadcom, Inc.",2959160732,4.5
+XLK,4,NVIDIA Corp.,2943203937,4.5
+XLK,5,"Advanced Micro Devices, Inc.",2011543181,3.1
+XLU,1,"NextEra Energy, Inc.",1656579730,13.4
+XLU,2,Southern Co.,988470523,8.0
+XLU,3,Duke Energy Corp.,942008300,7.7
+XLU,4,Constellation Energy Corp.,745864205,6.1
+XLU,5,"American Electric Power Co., Inc.",572027047,4.6
