@@ -1,0 +1,249 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+UNIONBANK_Q2FY26,1,0,prepared,Ajay Bansal,5,0.1467,0.0243,0.829,neutral
+UNIONBANK_Q2FY26,1,1,prepared,Ajay Bansal,26,0.122,0.0103,0.8677,neutral
+UNIONBANK_Q2FY26,1,2,prepared,Ajay Bansal,26,0.0365,0.0145,0.949,neutral
+UNIONBANK_Q2FY26,1,3,prepared,Ajay Bansal,14,0.0216,0.0357,0.9427,neutral
+UNIONBANK_Q2FY26,1,4,prepared,Ajay Bansal,25,0.0562,0.0151,0.9287,neutral
+UNIONBANK_Q2FY26,1,5,prepared,Ajay Bansal,21,0.0317,0.2348,0.7335,neutral
+UNIONBANK_Q2FY26,1,6,prepared,Ajay Bansal,16,0.0296,0.0206,0.9498,neutral
+UNIONBANK_Q2FY26,1,7,prepared,Ajay Bansal,22,0.2351,0.0102,0.7546,neutral
+UNIONBANK_Q2FY26,2,0,prepared,Asheesh Pandey,6,0.4437,0.0168,0.5395,neutral
+UNIONBANK_Q2FY26,2,1,prepared,Asheesh Pandey,4,0.2033,0.0225,0.7742,neutral
+UNIONBANK_Q2FY26,2,2,prepared,Asheesh Pandey,21,0.8027,0.0138,0.1835,positive
+UNIONBANK_Q2FY26,2,3,prepared,Asheesh Pandey,15,0.9085,0.0106,0.0809,positive
+UNIONBANK_Q2FY26,2,4,prepared,Asheesh Pandey,21,0.0288,0.0162,0.9551,neutral
+UNIONBANK_Q2FY26,2,5,prepared,Asheesh Pandey,12,0.1972,0.0082,0.7946,neutral
+UNIONBANK_Q2FY26,2,6,prepared,Asheesh Pandey,20,0.0694,0.0137,0.9169,neutral
+UNIONBANK_Q2FY26,2,7,prepared,Asheesh Pandey,25,0.0407,0.2458,0.7135,neutral
+UNIONBANK_Q2FY26,2,8,prepared,Asheesh Pandey,32,0.801,0.0079,0.1911,positive
+UNIONBANK_Q2FY26,3,0,prepared,Classification,10,0.8137,0.0119,0.1744,positive
+UNIONBANK_Q2FY26,3,1,prepared,Classification,15,0.7786,0.0132,0.2082,positive
+UNIONBANK_Q2FY26,3,2,prepared,Classification,21,0.7769,0.0109,0.2123,positive
+UNIONBANK_Q2FY26,3,3,prepared,Classification,14,0.1583,0.0177,0.824,neutral
+UNIONBANK_Q2FY26,3,4,prepared,Classification,14,0.9554,0.0218,0.0228,positive
+UNIONBANK_Q2FY26,3,5,prepared,Classification,26,0.7144,0.008,0.2776,positive
+UNIONBANK_Q2FY26,3,6,prepared,Classification,26,0.0923,0.0097,0.898,neutral
+UNIONBANK_Q2FY26,3,7,prepared,Classification,32,0.8275,0.0075,0.165,positive
+UNIONBANK_Q2FY26,3,8,prepared,Classification,26,0.1176,0.0105,0.8718,neutral
+UNIONBANK_Q2FY26,3,9,prepared,Classification,20,0.0611,0.0226,0.9163,neutral
+UNIONBANK_Q2FY26,3,10,prepared,Classification,8,0.9474,0.0178,0.0348,positive
+UNIONBANK_Q2FY26,3,11,prepared,Classification,12,0.7251,0.0181,0.2568,positive
+UNIONBANK_Q2FY26,3,12,prepared,Classification,17,0.0226,0.0397,0.9377,neutral
+UNIONBANK_Q2FY26,3,13,prepared,Classification,8,0.4692,0.0124,0.5185,neutral
+UNIONBANK_Q2FY26,3,14,prepared,Classification,7,0.058,0.0221,0.9199,neutral
+UNIONBANK_Q2FY26,3,15,prepared,Classification,18,0.8144,0.0073,0.1783,positive
+UNIONBANK_Q2FY26,3,16,prepared,Classification,22,0.9245,0.01,0.0655,positive
+UNIONBANK_Q2FY26,3,17,prepared,Classification,10,0.1164,0.8664,0.0173,negative
+UNIONBANK_Q2FY26,3,18,prepared,Classification,10,0.0093,0.9746,0.0161,negative
+UNIONBANK_Q2FY26,3,19,prepared,Classification,13,0.9134,0.0117,0.0749,positive
+UNIONBANK_Q2FY26,3,20,prepared,Classification,13,0.0227,0.8457,0.1316,negative
+UNIONBANK_Q2FY26,3,21,prepared,Classification,22,0.1255,0.842,0.0325,negative
+UNIONBANK_Q2FY26,3,22,prepared,Classification,19,0.0294,0.9566,0.014,negative
+UNIONBANK_Q2FY26,3,23,prepared,Classification,9,0.1464,0.6889,0.1647,negative
+UNIONBANK_Q2FY26,3,24,prepared,Classification,9,0.0845,0.0377,0.8778,neutral
+UNIONBANK_Q2FY26,3,25,prepared,Classification,16,0.9565,0.0222,0.0213,positive
+UNIONBANK_Q2FY26,3,26,prepared,Classification,8,0.1501,0.0124,0.8375,neutral
+UNIONBANK_Q2FY26,3,27,prepared,Classification,24,0.9449,0.0256,0.0295,positive
+UNIONBANK_Q2FY26,3,28,prepared,Classification,17,0.144,0.7112,0.1448,negative
+UNIONBANK_Q2FY26,3,29,prepared,Classification,13,0.0144,0.9443,0.0412,negative
+UNIONBANK_Q2FY26,3,30,prepared,Classification,16,0.8466,0.1205,0.0329,positive
+UNIONBANK_Q2FY26,4,0,prepared,Classification,21,0.9473,0.0118,0.0409,positive
+UNIONBANK_Q2FY26,4,1,prepared,Classification,21,0.9509,0.0226,0.0265,positive
+UNIONBANK_Q2FY26,4,2,prepared,Classification,4,0.0353,0.0215,0.9432,neutral
+UNIONBANK_Q2FY26,4,3,prepared,Classification,7,0.172,0.0102,0.8178,neutral
+UNIONBANK_Q2FY26,4,4,prepared,Classification,9,0.165,0.013,0.8219,neutral
+UNIONBANK_Q2FY26,4,5,prepared,Classification,8,0.0947,0.0256,0.8797,neutral
+UNIONBANK_Q2FY26,4,6,prepared,Classification,10,0.0322,0.0222,0.9455,neutral
+UNIONBANK_Q2FY26,4,7,prepared,Classification,17,0.1186,0.0155,0.8659,neutral
+UNIONBANK_Q2FY26,4,8,prepared,Classification,43,0.3476,0.0114,0.641,neutral
+UNIONBANK_Q2FY26,4,9,prepared,Classification,22,0.0812,0.6146,0.3042,negative
+UNIONBANK_Q2FY26,4,10,prepared,Classification,16,0.1997,0.0161,0.7842,neutral
+UNIONBANK_Q2FY26,4,11,prepared,Classification,8,0.0388,0.0267,0.9345,neutral
+UNIONBANK_Q2FY26,4,12,prepared,Classification,22,0.0447,0.0158,0.9395,neutral
+UNIONBANK_Q2FY26,7,0,qa,Asheesh Pandey,22,0.6292,0.0102,0.3606,positive
+UNIONBANK_Q2FY26,7,1,qa,Asheesh Pandey,41,0.144,0.5053,0.3507,negative
+UNIONBANK_Q2FY26,7,2,qa,Asheesh Pandey,21,0.4763,0.3934,0.1303,positive
+UNIONBANK_Q2FY26,7,3,qa,Asheesh Pandey,45,0.7075,0.0097,0.2828,positive
+UNIONBANK_Q2FY26,7,4,qa,Asheesh Pandey,14,0.1533,0.0136,0.8331,neutral
+UNIONBANK_Q2FY26,7,5,qa,Asheesh Pandey,8,0.0619,0.0133,0.9248,neutral
+UNIONBANK_Q2FY26,7,6,qa,Asheesh Pandey,48,0.0559,0.0162,0.9279,neutral
+UNIONBANK_Q2FY26,7,7,qa,Asheesh Pandey,20,0.0579,0.0138,0.9283,neutral
+UNIONBANK_Q2FY26,8,0,qa,Classification,45,0.8204,0.0819,0.0977,positive
+UNIONBANK_Q2FY26,8,1,qa,Classification,42,0.247,0.0121,0.7409,neutral
+UNIONBANK_Q2FY26,8,2,qa,Classification,19,0.708,0.0085,0.2835,positive
+UNIONBANK_Q2FY26,10,0,qa,Asheesh Pandey,18,0.8594,0.0078,0.1328,positive
+UNIONBANK_Q2FY26,10,1,qa,Asheesh Pandey,17,0.0607,0.0852,0.8541,neutral
+UNIONBANK_Q2FY26,10,2,qa,Asheesh Pandey,21,0.7338,0.0103,0.2559,positive
+UNIONBANK_Q2FY26,10,3,qa,Asheesh Pandey,36,0.1436,0.0116,0.8448,neutral
+UNIONBANK_Q2FY26,10,4,qa,Asheesh Pandey,18,0.1672,0.0109,0.8218,neutral
+UNIONBANK_Q2FY26,10,5,qa,Asheesh Pandey,10,0.0334,0.0531,0.9135,neutral
+UNIONBANK_Q2FY26,14,0,qa,Asheesh Pandey,18,0.8925,0.0116,0.096,positive
+UNIONBANK_Q2FY26,16,0,qa,Asheesh Pandey,41,0.2748,0.0259,0.6993,neutral
+UNIONBANK_Q2FY26,16,1,qa,Asheesh Pandey,24,0.1301,0.0127,0.8572,neutral
+UNIONBANK_Q2FY26,16,2,qa,Asheesh Pandey,26,0.2045,0.016,0.7795,neutral
+UNIONBANK_Q2FY26,18,0,qa,Sanjay Rudra,9,0.0487,0.0432,0.9082,neutral
+UNIONBANK_Q2FY26,18,1,qa,Sanjay Rudra,10,0.6903,0.0088,0.3009,positive
+UNIONBANK_Q2FY26,20,0,qa,Asheesh Pandey,7,0.1267,0.0258,0.8476,neutral
+UNIONBANK_Q2FY26,20,1,qa,Asheesh Pandey,28,0.0391,0.4757,0.4852,neutral
+UNIONBANK_Q2FY26,20,2,qa,Asheesh Pandey,11,0.0237,0.1196,0.8567,neutral
+UNIONBANK_Q2FY26,20,3,qa,Asheesh Pandey,5,0.0451,0.0678,0.8871,neutral
+UNIONBANK_Q2FY26,20,4,qa,Asheesh Pandey,21,0.132,0.0121,0.856,neutral
+UNIONBANK_Q2FY26,20,5,qa,Asheesh Pandey,40,0.1143,0.0146,0.8711,neutral
+UNIONBANK_Q2FY26,20,6,qa,Asheesh Pandey,10,0.0535,0.0525,0.894,neutral
+UNIONBANK_Q2FY26,20,7,qa,Asheesh Pandey,18,0.0395,0.0177,0.9428,neutral
+UNIONBANK_Q2FY26,20,8,qa,Asheesh Pandey,14,0.0328,0.0371,0.9302,neutral
+UNIONBANK_Q2FY26,20,9,qa,Asheesh Pandey,18,0.0519,0.1754,0.7727,neutral
+UNIONBANK_Q2FY26,20,10,qa,Asheesh Pandey,14,0.0925,0.8491,0.0583,negative
+UNIONBANK_Q2FY26,20,11,qa,Asheesh Pandey,34,0.059,0.0147,0.9264,neutral
+UNIONBANK_Q2FY26,20,12,qa,Asheesh Pandey,63,0.2932,0.0128,0.694,neutral
+UNIONBANK_Q2FY26,22,0,qa,Avinash Prabhu,31,0.0591,0.0218,0.9191,neutral
+UNIONBANK_Q2FY26,22,1,qa,Avinash Prabhu,5,0.1673,0.0311,0.8016,neutral
+UNIONBANK_Q2FY26,22,2,qa,Avinash Prabhu,17,0.0723,0.0715,0.8562,neutral
+UNIONBANK_Q2FY26,22,3,qa,Avinash Prabhu,32,0.1279,0.0266,0.8455,neutral
+UNIONBANK_Q2FY26,22,4,qa,Avinash Prabhu,18,0.1056,0.0265,0.8679,neutral
+UNIONBANK_Q2FY26,34,0,qa,Avinash Prabhu,9,0.8764,0.0306,0.093,positive
+UNIONBANK_Q2FY26,34,1,qa,Avinash Prabhu,6,0.0438,0.0309,0.9253,neutral
+UNIONBANK_Q2FY26,34,2,qa,Avinash Prabhu,4,0.3278,0.0338,0.6384,neutral
+UNIONBANK_Q2FY26,34,3,qa,Avinash Prabhu,4,0.0544,0.035,0.9106,neutral
+UNIONBANK_Q2FY26,34,4,qa,Avinash Prabhu,10,0.0741,0.1685,0.7574,neutral
+UNIONBANK_Q2FY26,36,0,qa,Asheesh Pandey,4,0.1029,0.0266,0.8705,neutral
+UNIONBANK_Q2FY26,36,1,qa,Asheesh Pandey,7,0.0558,0.0398,0.9044,neutral
+UNIONBANK_Q2FY26,36,2,qa,Asheesh Pandey,14,0.0675,0.086,0.8466,neutral
+UNIONBANK_Q2FY26,36,3,qa,Asheesh Pandey,10,0.0283,0.0404,0.9312,neutral
+UNIONBANK_Q2FY26,36,4,qa,Asheesh Pandey,12,0.062,0.0607,0.8773,neutral
+UNIONBANK_Q2FY26,36,5,qa,Asheesh Pandey,18,0.1368,0.0748,0.7885,neutral
+UNIONBANK_Q2FY26,36,6,qa,Asheesh Pandey,9,0.1394,0.815,0.0456,negative
+UNIONBANK_Q2FY26,36,7,qa,Asheesh Pandey,7,0.0673,0.047,0.8856,neutral
+UNIONBANK_Q2FY26,36,8,qa,Asheesh Pandey,21,0.1171,0.0961,0.7868,neutral
+UNIONBANK_Q2FY26,37,0,qa,Sanjay Rudra,9,0.0827,0.0189,0.8984,neutral
+UNIONBANK_Q2FY26,37,1,qa,Sanjay Rudra,20,0.0082,0.9695,0.0223,negative
+UNIONBANK_Q2FY26,37,2,qa,Sanjay Rudra,16,0.0617,0.5017,0.4366,negative
+UNIONBANK_Q2FY26,37,3,qa,Sanjay Rudra,4,0.0082,0.9643,0.0276,negative
+UNIONBANK_Q2FY26,37,4,qa,Sanjay Rudra,21,0.1983,0.3791,0.4226,neutral
+UNIONBANK_Q2FY26,37,5,qa,Sanjay Rudra,6,0.1555,0.034,0.8104,neutral
+UNIONBANK_Q2FY26,40,0,qa,Asheesh Pandey,5,0.0528,0.0239,0.9234,neutral
+UNIONBANK_Q2FY26,40,1,qa,Asheesh Pandey,13,0.0591,0.027,0.9138,neutral
+UNIONBANK_Q2FY26,40,2,qa,Asheesh Pandey,10,0.0446,0.0295,0.9259,neutral
+UNIONBANK_Q2FY26,40,3,qa,Asheesh Pandey,25,0.514,0.0196,0.4664,positive
+UNIONBANK_Q2FY26,40,4,qa,Asheesh Pandey,14,0.0976,0.0115,0.8909,neutral
+UNIONBANK_Q2FY26,40,5,qa,Asheesh Pandey,13,0.0417,0.073,0.8852,neutral
+UNIONBANK_Q2FY26,40,6,qa,Asheesh Pandey,18,0.2164,0.0087,0.7748,neutral
+UNIONBANK_Q2FY26,40,7,qa,Asheesh Pandey,16,0.4278,0.0117,0.5605,neutral
+UNIONBANK_Q2FY26,40,8,qa,Asheesh Pandey,13,0.0508,0.0139,0.9352,neutral
+UNIONBANK_Q2FY26,40,9,qa,Asheesh Pandey,33,0.0393,0.0183,0.9424,neutral
+UNIONBANK_Q2FY26,42,0,qa,Asheesh Pandey,10,0.0816,0.0171,0.9013,neutral
+UNIONBANK_Q2FY26,46,0,qa,Nitesh Ranjan,16,0.0185,0.9479,0.0336,negative
+UNIONBANK_Q2FY26,46,1,qa,Nitesh Ranjan,21,0.013,0.9478,0.0392,negative
+UNIONBANK_Q2FY26,46,2,qa,Nitesh Ranjan,29,0.0548,0.8938,0.0514,negative
+UNIONBANK_Q2FY26,46,3,qa,Nitesh Ranjan,10,0.8829,0.0112,0.1059,positive
+UNIONBANK_Q2FY26,46,4,qa,Nitesh Ranjan,22,0.1129,0.3687,0.5184,neutral
+UNIONBANK_Q2FY26,46,5,qa,Nitesh Ranjan,19,0.9498,0.0153,0.0349,positive
+UNIONBANK_Q2FY26,47,0,qa,Avinash Prabhu,21,0.0826,0.0558,0.8616,neutral
+UNIONBANK_Q2FY26,47,1,qa,Avinash Prabhu,8,0.9165,0.014,0.0696,positive
+UNIONBANK_Q2FY26,47,2,qa,Avinash Prabhu,12,0.948,0.0208,0.0313,positive
+UNIONBANK_Q2FY26,47,3,qa,Avinash Prabhu,13,0.0636,0.0228,0.9135,neutral
+UNIONBANK_Q2FY26,47,4,qa,Avinash Prabhu,15,0.0349,0.8136,0.1514,negative
+UNIONBANK_Q2FY26,50,0,qa,Nitesh Ranjan,10,0.0363,0.0435,0.9202,neutral
+UNIONBANK_Q2FY26,50,1,qa,Nitesh Ranjan,13,0.6366,0.0136,0.3498,positive
+UNIONBANK_Q2FY26,50,2,qa,Nitesh Ranjan,49,0.9135,0.0092,0.0773,positive
+UNIONBANK_Q2FY26,52,0,qa,Nitesh Ranjan,24,0.4913,0.0105,0.4982,neutral
+UNIONBANK_Q2FY26,56,0,qa,Ramasubramanian S,19,0.0539,0.0309,0.9152,neutral
+UNIONBANK_Q2FY26,56,1,qa,Ramasubramanian S,10,0.9064,0.0118,0.0819,positive
+UNIONBANK_Q2FY26,56,2,qa,Ramasubramanian S,17,0.2612,0.0101,0.7287,neutral
+UNIONBANK_Q2FY26,56,3,qa,Ramasubramanian S,13,0.0816,0.0268,0.8916,neutral
+UNIONBANK_Q2FY26,56,4,qa,Ramasubramanian S,5,0.1047,0.0258,0.8695,neutral
+UNIONBANK_Q2FY26,56,5,qa,Ramasubramanian S,6,0.0421,0.0227,0.9352,neutral
+UNIONBANK_Q2FY26,56,6,qa,Ramasubramanian S,13,0.0655,0.0169,0.9176,neutral
+UNIONBANK_Q2FY26,56,7,qa,Ramasubramanian S,24,0.1282,0.0105,0.8614,neutral
+UNIONBANK_Q2FY26,56,8,qa,Ramasubramanian S,14,0.8706,0.0074,0.1219,positive
+UNIONBANK_Q2FY26,56,9,qa,Ramasubramanian S,12,0.0815,0.0433,0.8752,neutral
+UNIONBANK_Q2FY26,56,10,qa,Ramasubramanian S,5,0.0424,0.0752,0.8825,neutral
+UNIONBANK_Q2FY26,58,0,qa,Ramasubramanian S,34,0.1024,0.0659,0.8317,neutral
+UNIONBANK_Q2FY26,58,1,qa,Ramasubramanian S,7,0.0632,0.0381,0.8987,neutral
+UNIONBANK_Q2FY26,58,2,qa,Ramasubramanian S,24,0.1364,0.0098,0.8537,neutral
+UNIONBANK_Q2FY26,61,0,qa,Ramasubramanian S,8,0.1784,0.0155,0.8061,neutral
+UNIONBANK_Q2FY26,61,1,qa,Ramasubramanian S,7,0.0361,0.019,0.9449,neutral
+UNIONBANK_Q2FY26,66,0,qa,Asheesh Pandey,16,0.1848,0.0185,0.7967,neutral
+UNIONBANK_Q2FY26,66,1,qa,Asheesh Pandey,7,0.3508,0.0154,0.6338,neutral
+UNIONBANK_Q2FY26,66,2,qa,Asheesh Pandey,9,0.0681,0.0384,0.8935,neutral
+UNIONBANK_Q2FY26,66,3,qa,Asheesh Pandey,14,0.0301,0.0236,0.9464,neutral
+UNIONBANK_Q2FY26,66,4,qa,Asheesh Pandey,22,0.0324,0.029,0.9387,neutral
+UNIONBANK_Q2FY26,66,5,qa,Asheesh Pandey,60,0.1301,0.0113,0.8586,neutral
+UNIONBANK_Q2FY26,66,6,qa,Asheesh Pandey,36,0.1405,0.0228,0.8367,neutral
+UNIONBANK_Q2FY26,66,7,qa,Asheesh Pandey,36,0.0837,0.0167,0.8996,neutral
+UNIONBANK_Q2FY26,66,8,qa,Asheesh Pandey,25,0.1942,0.0219,0.7838,neutral
+UNIONBANK_Q2FY26,66,9,qa,Asheesh Pandey,19,0.0315,0.079,0.8895,neutral
+UNIONBANK_Q2FY26,66,10,qa,Asheesh Pandey,26,0.3761,0.248,0.3758,positive
+UNIONBANK_Q2FY26,66,11,qa,Asheesh Pandey,24,0.3091,0.1775,0.5133,neutral
+UNIONBANK_Q2FY26,66,12,qa,Asheesh Pandey,37,0.0814,0.0171,0.9014,neutral
+UNIONBANK_Q2FY26,66,13,qa,Asheesh Pandey,16,0.0394,0.0341,0.9265,neutral
+UNIONBANK_Q2FY26,66,14,qa,Asheesh Pandey,17,0.7982,0.0084,0.1934,positive
+UNIONBANK_Q2FY26,66,15,qa,Asheesh Pandey,25,0.0951,0.0133,0.8916,neutral
+UNIONBANK_Q2FY26,66,16,qa,Asheesh Pandey,39,0.1476,0.3438,0.5086,neutral
+UNIONBANK_Q2FY26,66,17,qa,Asheesh Pandey,18,0.1849,0.0711,0.744,neutral
+UNIONBANK_Q2FY26,66,18,qa,Asheesh Pandey,17,0.085,0.0132,0.9018,neutral
+UNIONBANK_Q2FY26,66,19,qa,Asheesh Pandey,8,0.0509,0.0236,0.9255,neutral
+UNIONBANK_Q2FY26,66,20,qa,Asheesh Pandey,23,0.0952,0.0196,0.8852,neutral
+UNIONBANK_Q2FY26,67,0,qa,Classification,5,0.1126,0.0745,0.813,neutral
+UNIONBANK_Q2FY26,67,1,qa,Classification,37,0.48,0.0121,0.508,neutral
+UNIONBANK_Q2FY26,67,2,qa,Classification,11,0.1323,0.0095,0.8581,neutral
+UNIONBANK_Q2FY26,67,3,qa,Classification,19,0.8385,0.0093,0.1523,positive
+UNIONBANK_Q2FY26,67,4,qa,Classification,23,0.856,0.0085,0.1355,positive
+UNIONBANK_Q2FY26,67,5,qa,Classification,12,0.0258,0.0619,0.9123,neutral
+UNIONBANK_Q2FY26,72,0,qa,Asheesh Pandey,9,0.6032,0.0165,0.3802,positive
+UNIONBANK_Q2FY26,72,1,qa,Asheesh Pandey,37,0.0627,0.0172,0.92,neutral
+UNIONBANK_Q2FY26,72,2,qa,Asheesh Pandey,16,0.0228,0.0426,0.9346,neutral
+UNIONBANK_Q2FY26,72,3,qa,Asheesh Pandey,23,0.3397,0.0158,0.6444,neutral
+UNIONBANK_Q2FY26,72,4,qa,Asheesh Pandey,5,0.0243,0.0765,0.8992,neutral
+UNIONBANK_Q2FY26,72,5,qa,Asheesh Pandey,11,0.164,0.0112,0.8248,neutral
+UNIONBANK_Q2FY26,72,6,qa,Asheesh Pandey,6,0.103,0.025,0.872,neutral
+UNIONBANK_Q2FY26,73,0,qa,Classification,4,0.0499,0.0524,0.8977,neutral
+UNIONBANK_Q2FY26,73,1,qa,Classification,9,0.0708,0.0218,0.9074,neutral
+UNIONBANK_Q2FY26,73,2,qa,Classification,18,0.9279,0.0111,0.061,positive
+UNIONBANK_Q2FY26,73,3,qa,Classification,13,0.0919,0.0131,0.895,neutral
+UNIONBANK_Q2FY26,73,4,qa,Classification,31,0.053,0.0193,0.9277,neutral
+UNIONBANK_Q2FY26,73,5,qa,Classification,49,0.0633,0.0221,0.9146,neutral
+UNIONBANK_Q2FY26,73,6,qa,Classification,26,0.0488,0.0185,0.9328,neutral
+UNIONBANK_Q2FY26,73,7,qa,Classification,17,0.3781,0.0091,0.6128,neutral
+UNIONBANK_Q2FY26,73,8,qa,Classification,46,0.1796,0.0098,0.8107,neutral
+UNIONBANK_Q2FY26,73,9,qa,Classification,11,0.0404,0.0222,0.9375,neutral
+UNIONBANK_Q2FY26,73,10,qa,Classification,20,0.0515,0.0212,0.9273,neutral
+UNIONBANK_Q2FY26,73,11,qa,Classification,23,0.0534,0.0252,0.9215,neutral
+UNIONBANK_Q2FY26,73,12,qa,Classification,32,0.0291,0.0266,0.9443,neutral
+UNIONBANK_Q2FY26,73,13,qa,Classification,6,0.0595,0.1014,0.8391,neutral
+UNIONBANK_Q2FY26,73,14,qa,Classification,29,0.0454,0.0259,0.9287,neutral
+UNIONBANK_Q2FY26,73,15,qa,Classification,21,0.0397,0.0133,0.947,neutral
+UNIONBANK_Q2FY26,73,16,qa,Classification,28,0.0352,0.0227,0.9421,neutral
+UNIONBANK_Q2FY26,73,17,qa,Classification,35,0.4736,0.0161,0.5103,neutral
+UNIONBANK_Q2FY26,73,18,qa,Classification,16,0.8305,0.0096,0.1599,positive
+UNIONBANK_Q2FY26,73,19,qa,Classification,9,0.0945,0.014,0.8915,neutral
+UNIONBANK_Q2FY26,76,0,qa,Classification,6,0.0599,0.0205,0.9196,neutral
+UNIONBANK_Q2FY26,76,1,qa,Classification,24,0.9127,0.0113,0.076,positive
+UNIONBANK_Q2FY26,76,2,qa,Classification,6,0.0967,0.0393,0.864,neutral
+UNIONBANK_Q2FY26,76,3,qa,Classification,10,0.0289,0.032,0.9391,neutral
+UNIONBANK_Q2FY26,76,4,qa,Classification,12,0.6132,0.0346,0.3523,positive
+UNIONBANK_Q2FY26,76,5,qa,Classification,35,0.5384,0.029,0.4326,positive
+UNIONBANK_Q2FY26,76,6,qa,Classification,11,0.9481,0.0156,0.0363,positive
+UNIONBANK_Q2FY26,80,0,qa,Avinash Prabhu,23,0.0521,0.1934,0.7545,neutral
+UNIONBANK_Q2FY26,80,1,qa,Avinash Prabhu,27,0.403,0.1959,0.4011,positive
+UNIONBANK_Q2FY26,80,2,qa,Avinash Prabhu,8,0.2033,0.0124,0.7842,neutral
+UNIONBANK_Q2FY26,80,3,qa,Avinash Prabhu,25,0.0876,0.8586,0.0538,negative
+UNIONBANK_Q2FY26,80,4,qa,Avinash Prabhu,11,0.7771,0.0128,0.2101,positive
+UNIONBANK_Q2FY26,80,5,qa,Avinash Prabhu,16,0.8466,0.0627,0.0907,positive
+UNIONBANK_Q2FY26,82,0,qa,Avinash Prabhu,5,0.1821,0.0208,0.7971,neutral
+UNIONBANK_Q2FY26,82,1,qa,Avinash Prabhu,8,0.04,0.0445,0.9155,neutral
+UNIONBANK_Q2FY26,82,2,qa,Avinash Prabhu,7,0.3745,0.0122,0.6133,neutral
+UNIONBANK_Q2FY26,82,3,qa,Avinash Prabhu,15,0.7741,0.1657,0.0602,positive
+UNIONBANK_Q2FY26,84,0,qa,Avinash Prabhu,4,0.3999,0.0172,0.5829,neutral
+UNIONBANK_Q2FY26,101,0,qa,Asheesh Pandey,14,0.772,0.0111,0.2169,positive
+UNIONBANK_Q2FY26,101,1,qa,Asheesh Pandey,11,0.2582,0.0139,0.7279,neutral
+UNIONBANK_Q2FY26,101,2,qa,Asheesh Pandey,42,0.101,0.0137,0.8854,neutral
+UNIONBANK_Q2FY26,101,3,qa,Asheesh Pandey,48,0.0357,0.0225,0.9418,neutral
+UNIONBANK_Q2FY26,101,4,qa,Asheesh Pandey,14,0.1021,0.0145,0.8834,neutral
+UNIONBANK_Q2FY26,101,5,qa,Asheesh Pandey,21,0.0512,0.0175,0.9312,neutral
+UNIONBANK_Q2FY26,101,6,qa,Asheesh Pandey,10,0.0795,0.0141,0.9064,neutral
+UNIONBANK_Q2FY26,102,0,qa,Classification,40,0.083,0.0243,0.8927,neutral
+UNIONBANK_Q2FY26,102,1,qa,Classification,32,0.0937,0.0257,0.8807,neutral
+UNIONBANK_Q2FY26,102,2,qa,Classification,56,0.8735,0.0108,0.1157,positive
+UNIONBANK_Q2FY26,102,3,qa,Classification,17,0.6918,0.0113,0.2969,positive
+UNIONBANK_Q2FY26,102,4,qa,Classification,4,0.3999,0.0172,0.5829,neutral

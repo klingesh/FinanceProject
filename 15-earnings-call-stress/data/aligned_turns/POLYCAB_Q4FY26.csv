@@ -1,0 +1,72 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,96,97,97,0.0,38.51,97
+1,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,prepared,True,1099,1110,444,39.27,630.04,469
+2,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",prepared,False,1989,2027,1811,630.04,1492.08,1918
+3,Moderator,moderator,,qa,False,28,28,27,1494.18,1541.29,103
+4,Sonali Salgaonkar,analyst,,qa,False,58,55,53,1545.63,1567.71,56
+5,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,70,70,67,1569.26,1594.7,70
+6,Sonali Salgaonkar,analyst,,qa,False,53,53,52,1596.27,1615.91,53
+7,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,305,306,287,1617.17,1717.86,303
+8,Sonali Salgaonkar,analyst,,qa,False,58,58,56,1719.43,1740.68,56
+9,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,274,276,256,1742.28,1843.73,279
+10,Sonali Salgaonkar,analyst,,qa,False,22,22,19,1845.22,1851.06,22
+11,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,113,113,111,1851.92,1888.4,115
+12,Sonali Salgaonkar,analyst,,qa,False,9,9,9,1889.54,1892.92,9
+13,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,77,77,75,1893.6,1919.71,81
+14,Moderator,moderator,,qa,False,12,12,12,1922.91,1933.58,17
+15,Puneet Gulati,analyst,,qa,False,24,25,25,1938.16,1949.06,27
+16,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,240,241,229,1952.66,2038.83,241
+17,Puneet Gulati,analyst,,qa,False,40,40,39,2040.54,2054.66,42
+18,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,59,61,61,2055.29,2083.63,77
+19,Puneet Gulati,analyst,,qa,False,18,18,18,2084.92,2090.32,18
+20,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,117,121,105,2093.24,2136.85,131
+21,Puneet Gulati,analyst,,qa,False,10,10,10,2137.8,2140.44,10
+22,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,49,52,51,2142.33,2163.08,51
+23,Puneet Gulati,analyst,,qa,False,57,57,55,2165.68,2184.22,55
+24,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,108,109,102,2186.42,2220.88,109
+25,Moderator,moderator,,qa,False,19,19,17,2228.77,2234.83,20
+26,Keyur Pandya,analyst,,qa,False,112,111,103,2238.74,2285.47,108
+27,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,152,152,131,2292.21,2345.85,143
+28,Keyur Pandya,analyst,,qa,False,16,16,16,2347.47,2353.23,16
+29,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,236,240,226,2355.18,2443.78,257
+30,Keyur Pandya,analyst,,qa,False,57,58,51,2448.48,2473.9,55
+31,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,212,216,204,2476.22,2555.31,227
+32,Moderator,moderator,,qa,False,15,15,15,2568.27,2591.76,66
+33,Pathanjali,analyst,,qa,False,51,52,52,2595.76,2616.62,56
+34,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,114,115,105,2620.47,2659.7,118
+35,Pathanjali,analyst,,qa,False,100,100,96,2661.37,2691.07,99
+36,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,166,166,155,2692.69,2756.09,173
+37,Pathanjali,analyst,,qa,False,66,66,66,2757.63,2780.77,67
+38,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,143,144,116,2782.24,2825.01,144
+39,Moderator,moderator,,qa,False,14,14,13,2840.4,2844.46,14
+40,Akshay Gattani,analyst,,qa,False,31,31,27,2847.68,2856.98,34
+41,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,95,96,94,2859.78,2891.51,99
+42,Akshay Gattani,analyst,,qa,False,41,41,40,2893.15,2906.39,44
+43,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,84,84,76,2908.05,2940.43,98
+44,Akshay Gattani,analyst,,qa,False,12,11,8,2942.1,2948.08,10
+45,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,96,94,93,2949.21,2983.75,105
+46,Moderator,moderator,,qa,False,15,15,15,2990.96,2995.34,15
+47,Umang Mehta,analyst,,qa,False,75,75,73,2999.32,3026.51,76
+48,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,154,156,147,3028.52,3090.32,154
+49,Umang Mehta,analyst,,qa,False,95,100,90,3092.25,3126.59,97
+50,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,184,184,172,3129.08,3203.12,193
+51,Moderator,moderator,,qa,False,16,16,14,3212.57,3217.67,15
+52,Achal Lohade,analyst,,qa,False,69,68,66,3224.67,3254.43,72
+53,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,60,60,57,3256.19,3282.62,71
+54,Achal Lohade,analyst,,qa,False,37,37,34,3287.22,3299.94,38
+55,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,117,117,116,3300.68,3341.23,120
+56,Achal Lohade,analyst,,qa,False,27,27,27,3342.6,3350.66,27
+57,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,21,21,18,3352.08,3360.06,21
+58,Achal Lohade,analyst,,qa,False,74,74,72,3361.85,3391.91,84
+59,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,139,140,133,3392.43,3445.64,148
+60,Achal Lohade,analyst,,qa,False,23,23,22,3446.48,3453.88,22
+61,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,35,35,25,3459.02,3465.08,27
+62,Achal Lohade,analyst,,qa,False,26,25,25,3466.65,3474.75,26
+63,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,83,83,78,3476.11,3497.69,79
+64,Achal Lohade,analyst,,qa,False,40,39,38,3499.62,3512.96,39
+65,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,23,26,25,3514.5,3528.65,25
+66,Achal Lohade,analyst,,qa,False,10,10,10,3529.8,3532.08,10
+67,Shashank Yagnick,management,"HEAD, STRATEGY AND INVESTOR RELATIONS – POLYCAB INDIA LIMITED",qa,False,36,35,34,3534.4,3549.45,43
+68,Moderator,moderator,,qa,False,24,24,23,3560.16,3566.3,24
+69,Niyant Maru,management,CHIEF FINANCIAL OFFICER –,qa,True,110,110,108,3576.95,3617.84,125
+70,Moderator,moderator,,qa,False,33,33,30,3619.94,3630.09,31

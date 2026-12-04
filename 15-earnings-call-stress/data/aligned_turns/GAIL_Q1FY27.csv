@@ -1,0 +1,131 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,99,100,95,0.02,42.93,101
+1,Vivekanand S.,host,,prepared,False,75,79,75,45.63,83.43,78
+2,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,prepared,False,1201,1212,833,84.73,763.75,1052
+3,Petrochemical projects,management,,prepared,False,118,119,89,767.3,835.64,108
+4,Moderator,moderator,,qa,False,88,86,80,836.38,877.32,87
+5,Vivekanand S.,host,,qa,False,175,178,168,879.69,957.38,177
+6,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,159,159,139,958.6,1032.97,163
+7,Vivekanand S.,host,,qa,False,124,124,116,1038.25,1090.87,127
+8,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,134,138,119,1093.64,1149.96,132
+9,Vivekanand S.,host,,qa,False,15,16,11,1152.8,1158.7,11
+10,Moderator,moderator,,qa,False,56,56,56,1159.6,1181.74,56
+11,Probal Sen,analyst,,qa,False,138,139,126,1183.06,1232.17,139
+12,Sumit Kishore,analyst,,qa,False,176,178,165,1235.38,1304.08,179
+13,Probal Sen,analyst,,qa,False,96,96,89,1307.6,1343.06,98
+14,Sumit Kishore,analyst,,qa,False,104,106,103,1345.15,1384.7,106
+15,Probal Sen,analyst,,qa,False,69,69,66,1387.02,1412.22,66
+16,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,57,57,31,1440.54,1458.06,43
+17,Probal Sen,analyst,,qa,False,20,17,13,1462.18,1464.96,13
+18,Moderator,moderator,,qa,False,21,21,21,1466.41,1474.85,21
+19,Yogesh Patil,analyst,,qa,False,49,49,48,1476.24,1495.48,49
+20,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,15,15,14,1497.13,1504.98,16
+21,Yogesh Patil,analyst,,qa,False,20,20,20,1507.65,1515.19,20
+22,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,19,19,18,1517.27,1525.23,20
+23,Yogesh Patil,analyst,,qa,False,83,82,68,1527.01,1561.47,76
+24,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,65,67,56,1563.82,1595.41,64
+25,Yogesh Patil,analyst,,qa,False,73,73,65,1597.4,1628.48,68
+26,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,82,82,57,1630.13,1679.43,71
+27,Yogesh Patil,analyst,,qa,False,15,15,14,1681.01,1686.15,14
+28,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,28,28,27,1687.34,1702.08,27
+29,Yogesh Patil,analyst,,qa,False,8,8,8,1704.37,1706.11,8
+30,Moderator,moderator,,qa,False,17,17,14,1707.16,1712.42,16
+31,Siddharth Chauhan,analyst,,qa,False,38,38,35,1716.37,1729.27,37
+32,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,23,23,22,1731.52,1738.88,23
+33,Sumit Kishore,analyst,,qa,False,47,49,40,1740.53,1759.19,47
+34,Siddharth Chauhan,analyst,,qa,False,16,16,15,1761.05,1766.15,16
+35,Sumit Kishore,analyst,,qa,False,20,20,18,1767.88,1774.98,19
+36,Siddharth Chauhan,analyst,,qa,False,39,39,38,1776.99,1792.36,38
+37,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,19,19,18,1794.34,1804.73,20
+38,Siddharth Chauhan,analyst,,qa,False,49,49,46,1805.66,1822.13,50
+39,Sumit Kishore,analyst,,qa,False,44,44,37,1825.12,1843.63,42
+40,Siddharth Chauhan,analyst,,qa,False,9,9,9,1845.45,1847.53,10
+41,Moderator,moderator,,qa,False,18,18,17,1848.53,1856.03,18
+42,Amit Murarka,analyst,,qa,False,46,47,44,1860.76,1880.2,45
+43,Sumit Kishore,analyst,,qa,False,95,98,86,1884.62,1926.01,91
+44,Amit Murarka,analyst,,qa,False,48,50,46,1929.62,1945.48,49
+45,Anjana Sanjeeva,analyst,,qa,False,61,59,55,1948.46,1974.48,58
+46,Amit Murarka,analyst,,qa,False,31,30,29,1977.11,1985.83,29
+47,Anjana Sanjeeva,analyst,,qa,False,19,19,18,1987.94,1995.7,18
+48,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,12,12,10,1996.1,2000.02,12
+49,Amit Murarka,analyst,,qa,False,11,11,8,2003.51,2006.41,10
+50,Moderator,moderator,,qa,False,31,30,27,2007.34,2024.9,31
+51,Sumeet Rohra,analyst,,qa,False,198,196,182,2026.47,2095.11,211
+52,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,147,147,121,2096.63,2159.07,143
+53,Sumeet Rohra,analyst,,qa,False,57,57,50,2161.97,2178.37,70
+54,Anjana Sanjeeva,analyst,,qa,False,125,124,106,2181.01,2238.89,121
+55,Sumeet Rohra,analyst,,qa,False,5,5,3,2241.97,2243.42,3
+56,Moderator,moderator,,qa,False,21,21,20,2244.3,2253.14,23
+57,Sabri H.,analyst,,qa,False,50,51,40,2254.66,2276.61,46
+58,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,31,30,20,2276.87,2298.99,27
+59,Sabri H.,analyst,,qa,False,15,15,13,2298.99,2307.14,15
+60,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,1,1,1,,,0
+61,Sabri H.,analyst,,qa,False,75,76,73,2308.5,2337.48,82
+62,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,54,54,48,2338.92,2369.1,58
+63,Sabri H.,analyst,,qa,False,7,8,7,2370.84,2372.18,7
+64,Moderator,moderator,,qa,False,20,21,21,2373.66,2381.97,21
+65,Mayank Maheshwari,analyst,,qa,False,75,76,58,2390.07,2412.45,69
+66,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,11,11,11,2413.85,2417.17,11
+67,Moderator,moderator,,qa,False,7,7,6,2419.17,2420.67,6
+68,Mayank Maheshwari,analyst,,qa,False,5,5,5,2424.07,2425.09,5
+69,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,4,4,0,,,0
+70,Mayank Maheshwari,analyst,,qa,False,67,69,63,2429.73,2451.35,70
+71,Sumit Kishore,analyst,,qa,False,193,192,182,2457.17,2525.79,185
+72,Mayank Maheshwari,analyst,,qa,False,50,50,44,2529.75,2541.03,47
+73,Sumit Kishore,analyst,,qa,False,62,61,56,2541.31,2568.96,60
+74,Anjana Sanjeeva,analyst,,qa,False,45,46,43,2571.37,2590.28,45
+75,Mayank Maheshwari,analyst,,qa,False,39,39,31,2594.03,2606.07,37
+76,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,38,38,29,2607.47,2623.5,41
+77,Sumit Kishore,analyst,,qa,False,57,57,52,2624.74,2644.64,58
+78,Moderator,moderator,,qa,False,19,20,20,2648.68,2658.05,22
+79,Bineet Banka,analyst,,qa,False,56,57,55,2659.42,2676.34,58
+80,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,20,20,10,2677.42,2680.63,10
+81,Bineet Banka,analyst,,qa,False,41,41,36,2687.54,2703.0,41
+82,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,14,14,11,2705.22,2709.18,12
+83,Bineet Banka,analyst,,qa,False,72,73,63,2712.02,2737.33,69
+84,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,84,85,76,2740.57,2769.96,82
+85,Bineet Banka,analyst,,qa,False,74,74,66,2772.49,2797.91,71
+86,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,38,38,36,2799.87,2814.44,36
+87,Bineet Banka,analyst,,qa,False,4,4,3,2820.23,2820.93,3
+88,Moderator,moderator,,qa,False,59,59,56,2822.38,2858.63,60
+89,Nitin Tiwari,analyst,,qa,False,76,76,72,2860.7,2885.83,74
+90,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,43,44,37,2887.87,2908.15,47
+91,Nitin Tiwari,analyst,,qa,False,30,30,28,2910.54,2920.51,30
+92,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,15,16,13,2922.81,2929.72,16
+93,Nitin Tiwari,analyst,,qa,False,23,23,22,2930.67,2938.81,23
+94,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,36,38,25,2940.48,2961.12,33
+95,Nitin Tiwari,analyst,,qa,False,10,10,8,2964.35,2966.73,8
+96,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,30,30,15,2976.52,2990.26,19
+97,Nitin Tiwari,analyst,,qa,False,7,7,7,2992.7,3000.16,7
+98,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,3,3,2,,,0
+99,Nitin Tiwari,analyst,,qa,False,37,37,35,3003.68,3016.02,37
+100,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,40,42,26,3018.44,3035.72,45
+101,Nitin Tiwari,analyst,,qa,False,83,85,76,3036.14,3068.05,84
+102,Sumit Kishore,analyst,,qa,False,132,131,63,3072.66,3121.65,69
+103,Nitin Tiwari,analyst,,qa,False,21,21,20,3123.48,3130.04,20
+104,Sumit Kishore,analyst,,qa,False,3,3,0,,,0
+105,Nitin Tiwari,analyst,,qa,False,66,68,60,3134.91,3154.85,67
+106,Sumit Kishore,analyst,,qa,False,16,16,6,3160.6,3162.22,7
+107,Nitin Tiwari,analyst,,qa,False,15,15,10,3163.99,3166.89,10
+108,Moderator,moderator,,qa,False,31,31,29,3169.21,3187.32,32
+109,Vikas Jain,analyst,,qa,False,59,59,55,3188.04,3214.79,59
+110,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,17,17,15,3217.07,3221.59,15
+111,Vikas Jain,analyst,,qa,False,81,83,75,3227.24,3262.15,88
+112,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,49,49,43,3264.27,3281.01,43
+113,Vikas Jain,analyst,,qa,False,51,51,50,3285.3,3306.29,54
+114,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,52,52,43,3310.91,3331.47,50
+115,Vikas Jain,analyst,,qa,False,99,98,88,3334.54,3374.28,90
+116,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,86,86,38,3397.55,3417.19,47
+117,Vikas Jain,analyst,,qa,False,20,20,16,3419.91,3428.41,19
+118,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,8,8,4,3431.37,3432.25,4
+119,Vikas Jain,analyst,,qa,False,41,41,36,3432.31,3445.86,40
+120,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,5,5,0,,,0
+121,Vikas Jain,analyst,,qa,False,8,8,8,3451.77,3454.39,8
+122,Moderator,moderator,,qa,False,21,21,21,3455.79,3465.26,21
+123,Vivekanand S.,host,,qa,False,133,133,132,3467.59,3532.53,134
+124,Sumit Kishore,analyst,,qa,False,122,121,118,3536.39,3588.31,122
+125,Vivekanand S.,host,,qa,False,65,70,69,3588.59,3620.59,69
+126,Sumit Kishore,analyst,,qa,False,71,70,60,3622.7,3649.52,74
+127,Vivekanand S.,host,,qa,False,34,35,32,3653.24,3665.1,34
+128,S. K. Sinha,management,Director Finance – GAIL (India) Limited ● Mr. Vivekanand S. – Ambit Capital (Moderator) Transcript,qa,False,43,44,36,3665.32,3684.29,42
+129,Moderator,moderator,,qa,False,29,29,28,3685.42,3696.69,29

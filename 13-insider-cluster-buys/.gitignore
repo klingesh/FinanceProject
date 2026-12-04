@@ -1,0 +1,9 @@
+local_cache/
+source_data/sec/insider_transactions_zips/
+source_data/yahoo_finance/prices/
+__pycache__/
+.ipynb_checkpoints/
+WORK_NOTES.md
+source_data/nse/corporates_pit/
+source_data/nse/corporates_pit_gg/
+source_data/nse/pit_xbrl/

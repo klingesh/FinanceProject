@@ -1,0 +1,12 @@
+step,rows_left,rows_removed,rows_left_nse_api,rows_left_nse_xbrl
+all disclosure lines downloaded,348046,0,341820,6226
+after dropping identical lines repeated in the API output,342224,5822,336014,6210
+Regulation 7(2) only,339409,2815,333199,6210
+"person category: promoter, promoter group, director, KMP, designated person",292016,47393,286608,5408
+security type equity shares,288019,3997,283163,4856
+transaction type Buy,120180,167839,117604,2576
+mode of acquisition Market Purchase,38531,81649,36753,1778
+shares > 0 and value > 0,38366,165,36605,1761
+insider name not blank,38360,6,36599,1761
+"exact duplicates (symbol, insider, dates, shares, value) kept once",37631,729,36126,1509
+disclosure date on or after acquisition start date (data errors dropped),37627,4,36122,1509

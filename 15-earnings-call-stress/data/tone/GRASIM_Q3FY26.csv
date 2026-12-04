@@ -1,0 +1,247 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+GRASIM_Q3FY26,1,0,prepared,Himanshu Kapania,12,0.8248,0.0128,0.1625,positive
+GRASIM_Q3FY26,1,1,prepared,Himanshu Kapania,13,0.2286,0.0146,0.7568,neutral
+GRASIM_Q3FY26,1,2,prepared,Himanshu Kapania,26,0.9379,0.015,0.0472,positive
+GRASIM_Q3FY26,1,3,prepared,Himanshu Kapania,15,0.3704,0.0113,0.6182,neutral
+GRASIM_Q3FY26,1,4,prepared,Himanshu Kapania,28,0.8822,0.0099,0.1079,positive
+GRASIM_Q3FY26,1,5,prepared,Himanshu Kapania,29,0.8734,0.009,0.1176,positive
+GRASIM_Q3FY26,1,6,prepared,Himanshu Kapania,17,0.2126,0.0088,0.7786,neutral
+GRASIM_Q3FY26,1,7,prepared,Himanshu Kapania,11,0.0671,0.011,0.9219,neutral
+GRASIM_Q3FY26,1,8,prepared,Himanshu Kapania,9,0.0338,0.0166,0.9496,neutral
+GRASIM_Q3FY26,1,9,prepared,Himanshu Kapania,39,0.9138,0.0114,0.0748,positive
+GRASIM_Q3FY26,1,10,prepared,Himanshu Kapania,37,0.9521,0.0145,0.0334,positive
+GRASIM_Q3FY26,1,11,prepared,Himanshu Kapania,27,0.9544,0.0156,0.03,positive
+GRASIM_Q3FY26,1,12,prepared,Himanshu Kapania,24,0.111,0.7336,0.1554,negative
+GRASIM_Q3FY26,1,13,prepared,Himanshu Kapania,25,0.0098,0.9028,0.0874,negative
+GRASIM_Q3FY26,1,14,prepared,Himanshu Kapania,15,0.9562,0.0163,0.0275,positive
+GRASIM_Q3FY26,1,15,prepared,Himanshu Kapania,17,0.8945,0.0105,0.0949,positive
+GRASIM_Q3FY26,1,16,prepared,Himanshu Kapania,23,0.9417,0.0104,0.0479,positive
+GRASIM_Q3FY26,1,17,prepared,Himanshu Kapania,36,0.9321,0.0084,0.0595,positive
+GRASIM_Q3FY26,1,18,prepared,Himanshu Kapania,30,0.1148,0.0094,0.8759,neutral
+GRASIM_Q3FY26,1,19,prepared,Himanshu Kapania,20,0.1068,0.0101,0.8831,neutral
+GRASIM_Q3FY26,1,20,prepared,Himanshu Kapania,10,0.9274,0.0109,0.0617,positive
+GRASIM_Q3FY26,1,21,prepared,Himanshu Kapania,29,0.9551,0.0193,0.0256,positive
+GRASIM_Q3FY26,1,22,prepared,Himanshu Kapania,21,0.7362,0.0091,0.2547,positive
+GRASIM_Q3FY26,1,23,prepared,Himanshu Kapania,15,0.7606,0.0071,0.2323,positive
+GRASIM_Q3FY26,1,24,prepared,Himanshu Kapania,27,0.9546,0.0187,0.0267,positive
+GRASIM_Q3FY26,1,25,prepared,Himanshu Kapania,7,0.9528,0.0131,0.0341,positive
+GRASIM_Q3FY26,1,26,prepared,Himanshu Kapania,35,0.8997,0.0111,0.0892,positive
+GRASIM_Q3FY26,1,27,prepared,Himanshu Kapania,16,0.0963,0.0104,0.8933,neutral
+GRASIM_Q3FY26,1,28,prepared,Himanshu Kapania,22,0.0796,0.0109,0.9094,neutral
+GRASIM_Q3FY26,1,29,prepared,Himanshu Kapania,14,0.6762,0.0071,0.3167,positive
+GRASIM_Q3FY26,1,30,prepared,Himanshu Kapania,36,0.1917,0.0081,0.8002,neutral
+GRASIM_Q3FY26,1,31,prepared,Himanshu Kapania,20,0.1304,0.0079,0.8616,neutral
+GRASIM_Q3FY26,1,32,prepared,Himanshu Kapania,11,0.7481,0.0077,0.2442,positive
+GRASIM_Q3FY26,1,33,prepared,Himanshu Kapania,25,0.9262,0.0083,0.0655,positive
+GRASIM_Q3FY26,1,34,prepared,Himanshu Kapania,39,0.1234,0.0091,0.8675,neutral
+GRASIM_Q3FY26,1,35,prepared,Himanshu Kapania,13,0.8514,0.007,0.1416,positive
+GRASIM_Q3FY26,1,36,prepared,Himanshu Kapania,17,0.7246,0.0101,0.2654,positive
+GRASIM_Q3FY26,1,37,prepared,Himanshu Kapania,37,0.1002,0.0146,0.8852,neutral
+GRASIM_Q3FY26,1,38,prepared,Himanshu Kapania,22,0.4918,0.0085,0.4997,neutral
+GRASIM_Q3FY26,1,39,prepared,Himanshu Kapania,18,0.9397,0.0116,0.0486,positive
+GRASIM_Q3FY26,1,40,prepared,Himanshu Kapania,25,0.1562,0.0084,0.8354,neutral
+GRASIM_Q3FY26,1,41,prepared,Himanshu Kapania,32,0.7572,0.0073,0.2355,positive
+GRASIM_Q3FY26,1,42,prepared,Himanshu Kapania,25,0.4719,0.0106,0.5175,neutral
+GRASIM_Q3FY26,1,43,prepared,Himanshu Kapania,18,0.5036,0.0078,0.4886,positive
+GRASIM_Q3FY26,1,44,prepared,Himanshu Kapania,32,0.9341,0.0288,0.037,positive
+GRASIM_Q3FY26,1,45,prepared,Himanshu Kapania,26,0.9481,0.0153,0.0366,positive
+GRASIM_Q3FY26,1,46,prepared,Himanshu Kapania,30,0.6601,0.011,0.3289,positive
+GRASIM_Q3FY26,1,47,prepared,Himanshu Kapania,21,0.9533,0.0165,0.0302,positive
+GRASIM_Q3FY26,1,48,prepared,Himanshu Kapania,35,0.1583,0.0088,0.833,neutral
+GRASIM_Q3FY26,1,49,prepared,Himanshu Kapania,42,0.5017,0.0068,0.4914,positive
+GRASIM_Q3FY26,1,50,prepared,Himanshu Kapania,27,0.2078,0.0077,0.7845,neutral
+GRASIM_Q3FY26,1,51,prepared,Himanshu Kapania,42,0.2316,0.0096,0.7587,neutral
+GRASIM_Q3FY26,1,52,prepared,Himanshu Kapania,20,0.9169,0.0076,0.0755,positive
+GRASIM_Q3FY26,1,53,prepared,Himanshu Kapania,21,0.4645,0.0107,0.5248,neutral
+GRASIM_Q3FY26,1,54,prepared,Himanshu Kapania,49,0.952,0.0135,0.0344,positive
+GRASIM_Q3FY26,1,55,prepared,Himanshu Kapania,33,0.8923,0.0099,0.0978,positive
+GRASIM_Q3FY26,1,56,prepared,Himanshu Kapania,24,0.7156,0.0094,0.275,positive
+GRASIM_Q3FY26,1,57,prepared,Himanshu Kapania,6,0.2672,0.01,0.7228,neutral
+GRASIM_Q3FY26,1,58,prepared,Himanshu Kapania,29,0.8968,0.0086,0.0946,positive
+GRASIM_Q3FY26,1,59,prepared,Himanshu Kapania,19,0.9363,0.0104,0.0532,positive
+GRASIM_Q3FY26,1,60,prepared,Himanshu Kapania,15,0.8826,0.0091,0.1083,positive
+GRASIM_Q3FY26,1,61,prepared,Himanshu Kapania,29,0.8656,0.0086,0.1258,positive
+GRASIM_Q3FY26,1,62,prepared,Himanshu Kapania,18,0.042,0.1654,0.7926,neutral
+GRASIM_Q3FY26,1,63,prepared,Himanshu Kapania,43,0.958,0.0197,0.0223,positive
+GRASIM_Q3FY26,1,64,prepared,Himanshu Kapania,33,0.9458,0.0139,0.0404,positive
+GRASIM_Q3FY26,1,65,prepared,Himanshu Kapania,11,0.7186,0.016,0.2654,positive
+GRASIM_Q3FY26,1,66,prepared,Himanshu Kapania,35,0.5859,0.3312,0.0829,positive
+GRASIM_Q3FY26,1,67,prepared,Himanshu Kapania,30,0.9191,0.0098,0.071,positive
+GRASIM_Q3FY26,1,68,prepared,Himanshu Kapania,29,0.3236,0.0166,0.6598,neutral
+GRASIM_Q3FY26,1,69,prepared,Himanshu Kapania,34,0.9472,0.0149,0.0379,positive
+GRASIM_Q3FY26,1,70,prepared,Himanshu Kapania,42,0.2901,0.0096,0.7003,neutral
+GRASIM_Q3FY26,1,71,prepared,Himanshu Kapania,33,0.401,0.008,0.591,neutral
+GRASIM_Q3FY26,1,72,prepared,Himanshu Kapania,47,0.8779,0.0074,0.1147,positive
+GRASIM_Q3FY26,1,73,prepared,Himanshu Kapania,23,0.0823,0.0195,0.8982,neutral
+GRASIM_Q3FY26,1,74,prepared,Himanshu Kapania,18,0.0111,0.9188,0.0702,negative
+GRASIM_Q3FY26,1,75,prepared,Himanshu Kapania,40,0.2856,0.0082,0.7062,neutral
+GRASIM_Q3FY26,1,76,prepared,Himanshu Kapania,16,0.1131,0.0115,0.8754,neutral
+GRASIM_Q3FY26,1,77,prepared,Himanshu Kapania,17,0.0468,0.0248,0.9284,neutral
+GRASIM_Q3FY26,1,78,prepared,Himanshu Kapania,19,0.2188,0.0075,0.7737,neutral
+GRASIM_Q3FY26,1,79,prepared,Himanshu Kapania,13,0.0385,0.014,0.9475,neutral
+GRASIM_Q3FY26,1,80,prepared,Himanshu Kapania,9,0.264,0.0106,0.7255,neutral
+GRASIM_Q3FY26,1,81,prepared,Himanshu Kapania,15,0.0321,0.0234,0.9445,neutral
+GRASIM_Q3FY26,1,82,prepared,Himanshu Kapania,45,0.4366,0.0088,0.5546,neutral
+GRASIM_Q3FY26,1,83,prepared,Himanshu Kapania,21,0.1727,0.0095,0.8178,neutral
+GRASIM_Q3FY26,1,84,prepared,Himanshu Kapania,26,0.6543,0.008,0.3377,positive
+GRASIM_Q3FY26,1,85,prepared,Himanshu Kapania,14,0.0745,0.0123,0.9131,neutral
+GRASIM_Q3FY26,1,86,prepared,Himanshu Kapania,10,0.0831,0.0201,0.8969,neutral
+GRASIM_Q3FY26,1,87,prepared,Himanshu Kapania,15,0.0289,0.1309,0.8402,neutral
+GRASIM_Q3FY26,1,88,prepared,Himanshu Kapania,11,0.1145,0.0096,0.8758,neutral
+GRASIM_Q3FY26,1,89,prepared,Himanshu Kapania,30,0.7768,0.007,0.2162,positive
+GRASIM_Q3FY26,1,90,prepared,Himanshu Kapania,17,0.1439,0.0101,0.846,neutral
+GRASIM_Q3FY26,1,91,prepared,Himanshu Kapania,19,0.9145,0.0108,0.0747,positive
+GRASIM_Q3FY26,1,92,prepared,Himanshu Kapania,16,0.9502,0.018,0.0319,positive
+GRASIM_Q3FY26,1,93,prepared,Himanshu Kapania,31,0.8861,0.0077,0.1062,positive
+GRASIM_Q3FY26,1,94,prepared,Himanshu Kapania,18,0.9067,0.0084,0.0849,positive
+GRASIM_Q3FY26,1,95,prepared,Himanshu Kapania,30,0.9268,0.0094,0.0637,positive
+GRASIM_Q3FY26,1,96,prepared,Himanshu Kapania,23,0.9046,0.0078,0.0876,positive
+GRASIM_Q3FY26,1,97,prepared,Himanshu Kapania,18,0.8656,0.0076,0.1268,positive
+GRASIM_Q3FY26,1,98,prepared,Himanshu Kapania,18,0.78,0.006,0.214,positive
+GRASIM_Q3FY26,1,99,prepared,Himanshu Kapania,28,0.3444,0.0091,0.6465,neutral
+GRASIM_Q3FY26,1,100,prepared,Himanshu Kapania,46,0.9554,0.021,0.0236,positive
+GRASIM_Q3FY26,1,101,prepared,Himanshu Kapania,15,0.9529,0.0256,0.0216,positive
+GRASIM_Q3FY26,1,102,prepared,Himanshu Kapania,27,0.9555,0.018,0.0265,positive
+GRASIM_Q3FY26,1,103,prepared,Himanshu Kapania,24,0.0592,0.0117,0.9291,neutral
+GRASIM_Q3FY26,2,0,prepared,Hemant Kumar Kadel,3,0.6476,0.0172,0.3352,positive
+GRASIM_Q3FY26,2,1,prepared,Hemant Kumar Kadel,3,0.1368,0.0298,0.8334,neutral
+GRASIM_Q3FY26,2,2,prepared,Hemant Kumar Kadel,10,0.2217,0.0155,0.7627,neutral
+GRASIM_Q3FY26,2,3,prepared,Hemant Kumar Kadel,8,0.1094,0.0105,0.8801,neutral
+GRASIM_Q3FY26,2,4,prepared,Hemant Kumar Kadel,31,0.9235,0.0149,0.0616,positive
+GRASIM_Q3FY26,2,5,prepared,Hemant Kumar Kadel,20,0.9507,0.0174,0.0319,positive
+GRASIM_Q3FY26,2,6,prepared,Hemant Kumar Kadel,15,0.9566,0.0196,0.0238,positive
+GRASIM_Q3FY26,2,7,prepared,Hemant Kumar Kadel,20,0.7737,0.0162,0.2101,positive
+GRASIM_Q3FY26,2,8,prepared,Hemant Kumar Kadel,11,0.9487,0.0156,0.0357,positive
+GRASIM_Q3FY26,2,9,prepared,Hemant Kumar Kadel,9,0.9575,0.018,0.0245,positive
+GRASIM_Q3FY26,2,10,prepared,Hemant Kumar Kadel,15,0.9568,0.0153,0.0278,positive
+GRASIM_Q3FY26,2,11,prepared,Hemant Kumar Kadel,23,0.9579,0.015,0.027,positive
+GRASIM_Q3FY26,2,12,prepared,Hemant Kumar Kadel,14,0.9244,0.009,0.0666,positive
+GRASIM_Q3FY26,2,13,prepared,Hemant Kumar Kadel,35,0.9339,0.0098,0.0563,positive
+GRASIM_Q3FY26,2,14,prepared,Hemant Kumar Kadel,25,0.894,0.0082,0.0978,positive
+GRASIM_Q3FY26,2,15,prepared,Hemant Kumar Kadel,10,0.751,0.0072,0.2419,positive
+GRASIM_Q3FY26,2,16,prepared,Hemant Kumar Kadel,19,0.9566,0.0138,0.0296,positive
+GRASIM_Q3FY26,2,17,prepared,Hemant Kumar Kadel,25,0.7938,0.0087,0.1976,positive
+GRASIM_Q3FY26,2,18,prepared,Hemant Kumar Kadel,18,0.96,0.0175,0.0225,positive
+GRASIM_Q3FY26,2,19,prepared,Hemant Kumar Kadel,10,0.1289,0.0075,0.8636,neutral
+GRASIM_Q3FY26,2,20,prepared,Hemant Kumar Kadel,15,0.0639,0.0102,0.9259,neutral
+GRASIM_Q3FY26,2,21,prepared,Hemant Kumar Kadel,27,0.9076,0.0107,0.0817,positive
+GRASIM_Q3FY26,2,22,prepared,Hemant Kumar Kadel,22,0.3769,0.0079,0.6152,neutral
+GRASIM_Q3FY26,2,23,prepared,Hemant Kumar Kadel,16,0.946,0.0131,0.0408,positive
+GRASIM_Q3FY26,2,24,prepared,Hemant Kumar Kadel,17,0.9559,0.014,0.0301,positive
+GRASIM_Q3FY26,2,25,prepared,Hemant Kumar Kadel,7,0.8723,0.0078,0.1199,positive
+GRASIM_Q3FY26,2,26,prepared,Hemant Kumar Kadel,8,0.0157,0.9577,0.0266,negative
+GRASIM_Q3FY26,2,27,prepared,Hemant Kumar Kadel,17,0.9443,0.0264,0.0293,positive
+GRASIM_Q3FY26,2,28,prepared,Hemant Kumar Kadel,13,0.9189,0.0571,0.024,positive
+GRASIM_Q3FY26,2,29,prepared,Hemant Kumar Kadel,28,0.1286,0.8407,0.0307,negative
+GRASIM_Q3FY26,2,30,prepared,Hemant Kumar Kadel,11,0.9364,0.0194,0.0441,positive
+GRASIM_Q3FY26,2,31,prepared,Hemant Kumar Kadel,9,0.0391,0.0204,0.9405,neutral
+GRASIM_Q3FY26,2,32,prepared,Hemant Kumar Kadel,22,0.0119,0.9704,0.0177,negative
+GRASIM_Q3FY26,2,33,prepared,Hemant Kumar Kadel,3,0.0346,0.048,0.9174,neutral
+GRASIM_Q3FY26,2,34,prepared,Hemant Kumar Kadel,11,0.3405,0.0106,0.6489,neutral
+GRASIM_Q3FY26,2,35,prepared,Hemant Kumar Kadel,18,0.9562,0.0171,0.0267,positive
+GRASIM_Q3FY26,2,36,prepared,Hemant Kumar Kadel,23,0.1957,0.7739,0.0304,negative
+GRASIM_Q3FY26,2,37,prepared,Hemant Kumar Kadel,21,0.0091,0.9741,0.0168,negative
+GRASIM_Q3FY26,2,38,prepared,Hemant Kumar Kadel,19,0.0298,0.9455,0.0247,negative
+GRASIM_Q3FY26,2,39,prepared,Hemant Kumar Kadel,20,0.6465,0.0097,0.3437,positive
+GRASIM_Q3FY26,2,40,prepared,Hemant Kumar Kadel,18,0.4686,0.0073,0.5241,neutral
+GRASIM_Q3FY26,2,41,prepared,Hemant Kumar Kadel,21,0.9585,0.0189,0.0226,positive
+GRASIM_Q3FY26,2,42,prepared,Hemant Kumar Kadel,17,0.9507,0.0173,0.0321,positive
+GRASIM_Q3FY26,2,43,prepared,Hemant Kumar Kadel,26,0.8354,0.0069,0.1578,positive
+GRASIM_Q3FY26,2,44,prepared,Hemant Kumar Kadel,30,0.8566,0.0109,0.1326,positive
+GRASIM_Q3FY26,2,45,prepared,Hemant Kumar Kadel,22,0.0461,0.0119,0.942,neutral
+GRASIM_Q3FY26,2,46,prepared,Hemant Kumar Kadel,35,0.9595,0.0173,0.0232,positive
+GRASIM_Q3FY26,2,47,prepared,Hemant Kumar Kadel,19,0.645,0.0082,0.3469,positive
+GRASIM_Q3FY26,2,48,prepared,Hemant Kumar Kadel,16,0.4078,0.0079,0.5843,neutral
+GRASIM_Q3FY26,2,49,prepared,Hemant Kumar Kadel,29,0.09,0.0094,0.9006,neutral
+GRASIM_Q3FY26,2,50,prepared,Hemant Kumar Kadel,14,0.1112,0.0105,0.8783,neutral
+GRASIM_Q3FY26,2,51,prepared,Hemant Kumar Kadel,55,0.9271,0.0095,0.0634,positive
+GRASIM_Q3FY26,2,52,prepared,Hemant Kumar Kadel,26,0.9059,0.0077,0.0864,positive
+GRASIM_Q3FY26,2,53,prepared,Hemant Kumar Kadel,21,0.3799,0.0107,0.6094,neutral
+GRASIM_Q3FY26,2,54,prepared,Hemant Kumar Kadel,10,0.0532,0.0131,0.9337,neutral
+GRASIM_Q3FY26,2,55,prepared,Hemant Kumar Kadel,17,0.2934,0.0075,0.6991,neutral
+GRASIM_Q3FY26,2,56,prepared,Hemant Kumar Kadel,33,0.0098,0.9708,0.0195,negative
+GRASIM_Q3FY26,2,57,prepared,Hemant Kumar Kadel,8,0.0412,0.0176,0.9412,neutral
+GRASIM_Q3FY26,5,0,qa,Himanshu Kapania,3,0.282,0.0167,0.7012,neutral
+GRASIM_Q3FY26,5,1,qa,Himanshu Kapania,18,0.0666,0.0442,0.8892,neutral
+GRASIM_Q3FY26,5,2,qa,Himanshu Kapania,41,0.8713,0.0377,0.0911,positive
+GRASIM_Q3FY26,5,3,qa,Himanshu Kapania,33,0.0826,0.0192,0.8982,neutral
+GRASIM_Q3FY26,5,4,qa,Himanshu Kapania,13,0.9451,0.0177,0.0372,positive
+GRASIM_Q3FY26,5,5,qa,Himanshu Kapania,46,0.9527,0.0144,0.0329,positive
+GRASIM_Q3FY26,5,6,qa,Himanshu Kapania,20,0.1313,0.0154,0.8533,neutral
+GRASIM_Q3FY26,5,7,qa,Himanshu Kapania,5,0.0391,0.0343,0.9266,neutral
+GRASIM_Q3FY26,5,8,qa,Himanshu Kapania,18,0.8496,0.0084,0.1421,positive
+GRASIM_Q3FY26,5,9,qa,Himanshu Kapania,29,0.9151,0.0093,0.0756,positive
+GRASIM_Q3FY26,5,10,qa,Himanshu Kapania,8,0.5211,0.0104,0.4685,positive
+GRASIM_Q3FY26,5,11,qa,Himanshu Kapania,5,0.2434,0.0089,0.7477,neutral
+GRASIM_Q3FY26,5,12,qa,Himanshu Kapania,8,0.1981,0.0077,0.7942,neutral
+GRASIM_Q3FY26,5,13,qa,Himanshu Kapania,7,0.0117,0.9094,0.079,negative
+GRASIM_Q3FY26,5,14,qa,Himanshu Kapania,13,0.0677,0.0113,0.921,neutral
+GRASIM_Q3FY26,5,15,qa,Himanshu Kapania,5,0.1378,0.0309,0.8313,neutral
+GRASIM_Q3FY26,5,16,qa,Himanshu Kapania,7,0.0882,0.0088,0.9029,neutral
+GRASIM_Q3FY26,5,17,qa,Himanshu Kapania,26,0.9341,0.0118,0.0542,positive
+GRASIM_Q3FY26,7,0,qa,Himanshu Kapania,9,0.0617,0.0254,0.9129,neutral
+GRASIM_Q3FY26,7,1,qa,Himanshu Kapania,31,0.3891,0.0218,0.5891,neutral
+GRASIM_Q3FY26,7,2,qa,Himanshu Kapania,13,0.0461,0.0204,0.9334,neutral
+GRASIM_Q3FY26,7,3,qa,Himanshu Kapania,19,0.0724,0.0131,0.9146,neutral
+GRASIM_Q3FY26,15,0,qa,Himanshu Kapania,19,0.1841,0.14,0.6759,neutral
+GRASIM_Q3FY26,15,1,qa,Himanshu Kapania,12,0.7617,0.0096,0.2287,positive
+GRASIM_Q3FY26,15,2,qa,Himanshu Kapania,28,0.9212,0.012,0.0668,positive
+GRASIM_Q3FY26,15,3,qa,Himanshu Kapania,5,0.0428,0.0295,0.9276,neutral
+GRASIM_Q3FY26,15,4,qa,Himanshu Kapania,48,0.0968,0.0533,0.85,neutral
+GRASIM_Q3FY26,15,5,qa,Himanshu Kapania,31,0.2516,0.026,0.7223,neutral
+GRASIM_Q3FY26,15,6,qa,Himanshu Kapania,12,0.0398,0.0394,0.9208,neutral
+GRASIM_Q3FY26,15,7,qa,Himanshu Kapania,4,0.2253,0.1089,0.6659,neutral
+GRASIM_Q3FY26,15,8,qa,Himanshu Kapania,24,0.915,0.0099,0.0751,positive
+GRASIM_Q3FY26,15,9,qa,Himanshu Kapania,13,0.0537,0.1542,0.7921,neutral
+GRASIM_Q3FY26,15,10,qa,Himanshu Kapania,17,0.1368,0.0131,0.85,neutral
+GRASIM_Q3FY26,15,11,qa,Himanshu Kapania,36,0.8346,0.0094,0.156,positive
+GRASIM_Q3FY26,15,12,qa,Himanshu Kapania,35,0.4683,0.0131,0.5186,neutral
+GRASIM_Q3FY26,15,13,qa,Himanshu Kapania,24,0.9351,0.0105,0.0544,positive
+GRASIM_Q3FY26,15,14,qa,Himanshu Kapania,6,0.3628,0.1572,0.48,neutral
+GRASIM_Q3FY26,15,15,qa,Himanshu Kapania,17,0.951,0.0175,0.0315,positive
+GRASIM_Q3FY26,28,0,qa,Himanshu Kapania,10,0.0347,0.0384,0.9269,neutral
+GRASIM_Q3FY26,32,0,qa,Himanshu Kapania,39,0.054,0.0581,0.8878,neutral
+GRASIM_Q3FY26,32,1,qa,Himanshu Kapania,5,0.113,0.0194,0.8676,neutral
+GRASIM_Q3FY26,32,2,qa,Himanshu Kapania,8,0.0248,0.0479,0.9272,neutral
+GRASIM_Q3FY26,32,3,qa,Himanshu Kapania,7,0.0195,0.0295,0.951,neutral
+GRASIM_Q3FY26,34,0,qa,Himanshu Kapania,9,0.2299,0.0108,0.7593,neutral
+GRASIM_Q3FY26,34,1,qa,Himanshu Kapania,42,0.0297,0.034,0.9363,neutral
+GRASIM_Q3FY26,34,2,qa,Himanshu Kapania,29,0.0402,0.0277,0.9321,neutral
+GRASIM_Q3FY26,36,0,qa,Himanshu Kapania,10,0.068,0.014,0.918,neutral
+GRASIM_Q3FY26,36,1,qa,Himanshu Kapania,29,0.7471,0.2181,0.0348,positive
+GRASIM_Q3FY26,36,2,qa,Himanshu Kapania,7,0.0536,0.0335,0.9128,neutral
+GRASIM_Q3FY26,36,3,qa,Himanshu Kapania,14,0.0382,0.0291,0.9327,neutral
+GRASIM_Q3FY26,36,4,qa,Himanshu Kapania,29,0.0683,0.018,0.9137,neutral
+GRASIM_Q3FY26,36,5,qa,Himanshu Kapania,11,0.5483,0.1012,0.3504,positive
+GRASIM_Q3FY26,40,0,qa,Himanshu Kapania,10,0.0501,0.0165,0.9334,neutral
+GRASIM_Q3FY26,40,1,qa,Himanshu Kapania,8,0.0477,0.0441,0.9082,neutral
+GRASIM_Q3FY26,40,2,qa,Himanshu Kapania,24,0.106,0.0507,0.8433,neutral
+GRASIM_Q3FY26,40,3,qa,Himanshu Kapania,36,0.9468,0.0114,0.0418,positive
+GRASIM_Q3FY26,42,0,qa,Himanshu Kapania,31,0.7087,0.011,0.2803,positive
+GRASIM_Q3FY26,44,0,qa,Himanshu Kapania,7,0.096,0.0128,0.8913,neutral
+GRASIM_Q3FY26,44,1,qa,Himanshu Kapania,5,0.0429,0.0157,0.9414,neutral
+GRASIM_Q3FY26,44,2,qa,Himanshu Kapania,13,0.0357,0.0428,0.9214,neutral
+GRASIM_Q3FY26,44,3,qa,Himanshu Kapania,7,0.7614,0.027,0.2116,positive
+GRASIM_Q3FY26,44,4,qa,Himanshu Kapania,39,0.1469,0.0254,0.8277,neutral
+GRASIM_Q3FY26,44,5,qa,Himanshu Kapania,33,0.9459,0.0132,0.0409,positive
+GRASIM_Q3FY26,44,6,qa,Himanshu Kapania,20,0.8306,0.0102,0.1591,positive
+GRASIM_Q3FY26,44,7,qa,Himanshu Kapania,24,0.0217,0.7029,0.2754,negative
+GRASIM_Q3FY26,46,0,qa,Himanshu Kapania,6,0.0328,0.0655,0.9017,neutral
+GRASIM_Q3FY26,46,1,qa,Himanshu Kapania,24,0.2321,0.0101,0.7578,neutral
+GRASIM_Q3FY26,46,2,qa,Himanshu Kapania,35,0.0279,0.2898,0.6823,neutral
+GRASIM_Q3FY26,49,0,qa,Himanshu Kapania,10,0.0499,0.0465,0.9036,neutral
+GRASIM_Q3FY26,49,1,qa,Himanshu Kapania,19,0.6824,0.207,0.1106,positive
+GRASIM_Q3FY26,49,2,qa,Himanshu Kapania,7,0.0328,0.1171,0.8502,neutral
+GRASIM_Q3FY26,54,0,qa,Himanshu Kapania,20,0.1471,0.0148,0.8381,neutral
+GRASIM_Q3FY26,54,1,qa,Himanshu Kapania,58,0.0254,0.9376,0.037,negative
+GRASIM_Q3FY26,54,2,qa,Himanshu Kapania,17,0.0424,0.02,0.9376,neutral
+GRASIM_Q3FY26,56,0,qa,Himanshu Kapania,5,0.1392,0.0123,0.8485,neutral
+GRASIM_Q3FY26,56,1,qa,Himanshu Kapania,3,0.0451,0.0387,0.9161,neutral
+GRASIM_Q3FY26,56,2,qa,Himanshu Kapania,19,0.9438,0.013,0.0432,positive
+GRASIM_Q3FY26,66,0,qa,Himanshu Kapania,32,0.1226,0.026,0.8515,neutral
+GRASIM_Q3FY26,66,1,qa,Himanshu Kapania,13,0.1777,0.0106,0.8116,neutral
+GRASIM_Q3FY26,66,2,qa,Himanshu Kapania,12,0.027,0.026,0.9471,neutral
+GRASIM_Q3FY26,66,3,qa,Himanshu Kapania,42,0.0671,0.0817,0.8512,neutral
+GRASIM_Q3FY26,68,0,qa,Himanshu Kapania,5,0.2773,0.013,0.7097,neutral
+GRASIM_Q3FY26,71,0,qa,Himanshu Kapania,10,0.8213,0.0118,0.1669,positive
+GRASIM_Q3FY26,71,1,qa,Himanshu Kapania,8,0.0234,0.1031,0.8735,neutral

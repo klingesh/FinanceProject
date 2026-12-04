@@ -1,0 +1,2 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,DN,management,,prepared,False,8,15,3,595.72,1673.19,2435

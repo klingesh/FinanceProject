@@ -1,0 +1,146 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,180,182,173,0.0,62.94,180
+1,Prashant Soni,management,HEAD OF FINANCE,prepared,False,130,132,129,64.37,106.38,130
+2,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,prepared,True,684,692,647,109.45,524.56,693
+3,Moderator,moderator,,qa,False,23,25,20,526.73,552.54,78
+4,Lavina Quadros,analyst,,qa,False,66,66,64,554.47,575.38,65
+5,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,151,150,140,576.91,651.42,145
+6,Lavina Quadros,analyst,,qa,False,64,65,63,653.95,674.32,64
+7,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,97,96,94,674.5,717.68,98
+8,Lavina Quadros,analyst,,qa,False,11,11,11,720.7,722.4,11
+9,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+10,Moderator,moderator,,qa,False,15,15,15,725.73,735.09,31
+11,Ashish,analyst,,qa,False,67,68,61,737.64,759.02,64
+12,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,6,6,6,762.01,763.25,6
+13,Ashish,analyst,,qa,False,52,53,39,766.01,786.53,52
+14,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,87,87,85,788.09,830.25,90
+15,Ashish,analyst,,qa,False,59,59,52,833.09,851.55,63
+16,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,55,55,55,852.65,874.27,55
+17,Ashish,analyst,,qa,False,57,55,49,876.72,893.35,57
+18,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,31,31,30,893.61,907.87,31
+19,Ashish,analyst,,qa,False,20,20,16,909.83,914.19,19
+20,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,48,49,45,915.3,936.44,45
+21,Ashish,analyst,,qa,False,3,3,0,,,0
+22,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,16,17,17,948.35,955.69,17
+23,Ashish,analyst,,qa,False,24,24,20,957.74,963.6,21
+24,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,31,31,28,964.1,978.46,29
+25,Ashish,analyst,,qa,False,16,16,13,981.55,986.97,13
+26,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,3,3,3,992.94,994.02,3
+27,Ashish,analyst,,qa,False,19,19,16,995.54,1002.08,16
+28,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,85,84,75,1003.88,1049.15,92
+29,Ashish,analyst,,qa,False,25,25,21,1050.96,1057.8,25
+30,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,25,25,24,1058.28,1067.62,24
+31,Ashish,analyst,,qa,False,8,8,7,1068.26,1072.24,7
+32,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,2,2,2,,,0
+33,Moderator,moderator,,qa,False,17,17,16,1075.61,1080.78,17
+34,Vishal Periwal,analyst,,qa,False,22,22,21,1083.0,1092.14,22
+35,Moderator,moderator,,qa,False,27,27,26,1092.14,1098.0,27
+36,Vishal Periwal,analyst,,qa,False,3,3,2,,,0
+37,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,4,4,3,1106.52,1107.54,4
+38,Vishal Periwal,analyst,,qa,False,6,6,6,1108.99,1110.43,6
+39,Moderator,moderator,,qa,False,4,4,1,,,0
+40,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,0,,,0
+41,Vishal Periwal,analyst,,qa,False,64,66,62,1112.73,1135.35,66
+42,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,36,37,36,1136.43,1153.76,36
+43,Vishal Periwal,analyst,,qa,False,13,13,11,1155.54,1159.48,13
+44,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,1,,,0
+45,Vishal Periwal,analyst,,qa,False,41,39,37,1161.79,1177.38,44
+46,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,43,42,39,1178.54,1201.09,48
+47,Vishal Periwal,analyst,,qa,False,81,82,79,1202.61,1231.21,84
+48,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,159,162,154,1231.21,1301.19,154
+49,Vishal Periwal,analyst,,qa,False,48,51,44,1302.95,1317.8,48
+50,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,58,63,60,1320.68,1346.24,63
+51,Vishal Periwal,analyst,,qa,False,17,17,14,1348.25,1352.67,16
+52,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,109,114,110,1353.95,1399.81,113
+53,Vishal Periwal,analyst,,qa,False,8,8,8,1402.39,1405.76,11
+54,Moderator,moderator,,qa,False,20,20,17,1408.39,1418.09,36
+55,Nirmal,analyst,,qa,False,7,7,7,1420.84,1422.5,7
+56,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,1,,,0
+57,Nirmal,analyst,,qa,False,40,40,40,1425.22,1442.66,40
+58,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,103,106,100,1445.98,1500.84,111
+59,Nirmal,analyst,,qa,False,46,47,44,1502.35,1516.19,47
+60,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,8,8,8,1517.78,1519.92,8
+61,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,172,171,159,1520.87,1593.26,170
+62,Nirmal,analyst,,qa,False,37,36,31,1593.58,1613.73,35
+63,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,73,73,72,1614.9,1638.32,74
+64,Nirmal,analyst,,qa,False,32,35,33,1639.98,1652.16,33
+65,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,50,50,50,1652.42,1675.07,50
+66,Nirmal,analyst,,qa,False,6,6,6,1677.71,1678.69,6
+67,Moderator,moderator,,qa,False,15,15,13,1688.52,1692.4,15
+68,Raman KV,analyst,,qa,False,6,6,6,1697.53,1698.75,6
+69,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,1,,,0
+70,Raman KV,analyst,,qa,False,71,69,65,1702.29,1736.27,68
+71,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,5,5,1,,,0
+72,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,629,639,621,1741.23,1990.36,635
+73,Raman KV,analyst,,qa,False,44,45,43,1991.69,2007.85,45
+74,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,24,24,19,2009.87,2018.17,20
+75,Raman KV,analyst,,qa,False,15,16,16,2019.11,2026.44,16
+76,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,3,3,1,,,0
+77,Raman KV,analyst,,qa,False,57,56,50,2027.44,2050.96,50
+78,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,79,80,74,2051.72,2085.0,77
+79,Raman KV,analyst,,qa,False,31,30,29,2087.44,2097.28,29
+80,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,9,7,6,2098.57,2101.71,11
+81,Raman KV,analyst,,qa,False,10,10,10,2102.71,2105.19,10
+82,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,113,114,113,2105.47,2147.87,118
+83,Raman KV,analyst,,qa,False,6,6,6,2149.57,2151.39,8
+84,Moderator,moderator,,qa,False,13,13,12,2153.98,2159.67,13
+85,Nikhil Nigania,analyst,,qa,False,49,50,48,2162.16,2177.18,48
+86,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,11,11,10,2179.04,2184.66,12
+87,Nikhil Nigania,analyst,,qa,False,42,43,41,2187.79,2201.05,43
+88,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,32,33,32,2201.75,2213.31,33
+89,Nikhil Nigania,analyst,,qa,False,62,61,59,2216.51,2235.6,61
+90,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,90,91,86,2236.84,2268.36,89
+91,Nikhil Nigania,analyst,,qa,False,23,24,21,2270.99,2278.91,22
+92,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,1,1,0,,,0
+93,Nikhil Nigania,analyst,,qa,False,62,63,61,2279.65,2303.26,66
+94,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,19,19,18,2303.84,2310.66,19
+95,Nikhil Nigania,analyst,,qa,False,14,14,13,2314.66,2320.08,14
+96,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,51,51,48,2320.4,2346.77,52
+97,Nikhil Nigania,analyst,,qa,False,19,19,19,2349.02,2353.9,19
+98,Moderator,moderator,,qa,False,47,47,43,2357.12,2392.92,69
+99,Aditya Sahu,analyst,,qa,False,8,8,4,2397.92,2398.54,4
+100,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,2,2,1,,,0
+101,Aditya Sahu,analyst,,qa,False,71,72,60,2402.49,2429.07,69
+102,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,164,162,157,2433.13,2510.76,165
+103,Aditya Sahu,analyst,,qa,False,44,44,42,2512.4,2531.14,50
+104,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,213,211,204,2531.97,2626.67,220
+105,Aditya Sahu,analyst,,qa,False,22,22,20,2627.83,2634.65,20
+106,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,30,29,26,2636.32,2648.39,30
+107,Aditya Sahu,analyst,,qa,False,4,4,4,2649.29,2650.35,4
+108,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,4,4,4,2651.18,2651.92,4
+109,Moderator,moderator,,qa,False,11,11,7,2659.16,2661.68,10
+110,Darshan Parmar,analyst,,qa,False,36,36,35,2665.7,2684.76,40
+111,Prashant Soni,management,HEAD OF FINANCE,qa,False,18,18,18,2687.1,2699.68,18
+112,Darshan Parmar,analyst,,qa,False,79,79,66,2700.1,2744.63,80
+113,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,19,21,18,2748.74,2757.4,21
+114,Moderator,moderator,,qa,False,12,12,11,2768.52,2772.74,12
+115,Mahesh Patil,analyst,,qa,False,82,83,76,2774.99,2803.5,87
+116,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,51,51,45,2803.78,2832.24,49
+117,Prashant Soni,management,HEAD OF FINANCE,qa,False,121,120,106,2836.17,2887.43,122
+118,Mahesh Patil,analyst,,qa,False,10,12,6,2895.23,2898.93,8
+119,Prashant Soni,management,HEAD OF FINANCE,qa,False,5,5,5,2904.59,2907.27,5
+120,Mahesh Patil,analyst,,qa,False,23,23,20,2907.97,2916.26,25
+121,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,29,29,25,2917.25,2930.67,28
+122,Mahesh Patil,analyst,,qa,False,86,83,79,2931.44,2971.61,84
+123,Moderator,moderator,,qa,False,41,41,41,2981.55,3008.0,57
+124,Ashish,analyst,,qa,False,56,56,51,3012.87,3036.56,61
+125,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,4,4,3,3038.31,3039.15,3
+126,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,254,255,246,3040.53,3145.53,252
+127,Ashish,analyst,,qa,False,15,15,13,3147.41,3151.69,15
+128,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,24,23,20,3152.68,3161.74,23
+129,Ashish,analyst,,qa,False,25,26,18,3164.09,3172.03,26
+130,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,165,166,160,3174.4,3243.0,168
+131,Ashish,analyst,,qa,False,9,9,0,,,0
+132,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,3,3,0,,,0
+133,Ashish,analyst,,qa,False,3,3,0,,,0
+134,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,70,70,66,3255.15,3287.26,72
+135,Ashish,analyst,,qa,False,36,35,34,3289.6,3300.3,38
+136,Raj Kumar Jain,management,HEAD ENERGY SOLUTIONS PLATFORM,qa,False,17,17,17,3301.93,3306.39,17
+137,Moderator,moderator,,qa,False,12,12,11,3317.85,3332.26,24
+138,Mohit Pandey,analyst,,qa,False,33,35,35,3336.34,3351.14,35
+139,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,163,163,155,3353.37,3428.65,159
+140,Mohit Pandey,analyst,,qa,False,26,26,26,3431.62,3444.82,27
+141,Kandarp Patel,management,CHIEF EXECUTIVE OFFICER,qa,True,111,111,101,3445.75,3491.62,109
+142,Moderator,moderator,,qa,False,32,33,31,3503.65,3512.63,33
+143,Ashok Jagetiya,management,CHIEF FINANCIAL OFFICER,qa,True,37,37,35,3514.7,3527.38,36
+144,Moderator,moderator,,qa,False,24,24,20,3529.78,3535.92,23

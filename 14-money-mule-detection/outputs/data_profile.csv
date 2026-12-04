@@ -1,0 +1,19 @@
+item,value
+n_transactions,5078345
+n_accounts,515088
+n_laundering,5177
+laundering_one_in_n,980.9435966776125
+first_timestamp,2022-09-01 00:00:00
+last_timestamp,2022-09-18 16:18:00
+n_days,18
+split_day_i,6
+split_day_j,8
+split_score,0.1494276186434755
+n_self_transfers,591212
+n_currencies,15
+n_payment_formats,7
+n_attempts,370
+n_listed_pattern_tx,3209
+n_unmatched_pattern_tx,0
+n_pattern_rows,3209
+pattern_rows_all_laundering,True

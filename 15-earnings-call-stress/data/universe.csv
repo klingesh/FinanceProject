@@ -1,0 +1,85 @@
+symbol,company,industry,isin,index
+ADANIENT,Adani Enterprises Ltd.,Metals & Mining,INE423A01024,NIFTY 50
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,INE742F01042,NIFTY 50
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,INE437A01024,NIFTY 50
+AXISBANK,Axis Bank Ltd.,Financial Services,INE238A01034,NIFTY 50
+BSE,BSE Ltd.,Financial Services,INE118H01025,NIFTY 50
+BAJFINANCE,Bajaj Finance Ltd.,Financial Services,INE296A01032,NIFTY 50
+BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,INE918I01026,NIFTY 50
+BEL,Bharat Electronics Ltd.,Capital Goods,INE263A01024,NIFTY 50
+CIPLA,Cipla Ltd.,Healthcare,INE059A01026,NIFTY 50
+COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,INE522F01014,NIFTY 50
+DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,INE089A01031,NIFTY 50
+ETERNAL,Eternal Ltd.,Consumer Services,INE758T01015,NIFTY 50
+GRASIM,Grasim Industries Ltd.,Construction Materials,INE047A01021,NIFTY 50
+HCLTECH,HCL Technologies Ltd.,Information Technology,INE860A01027,NIFTY 50
+HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,INE795G01014,NIFTY 50
+HINDALCO,Hindalco Industries Ltd.,Metals & Mining,INE038A01020,NIFTY 50
+HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,INE030A01027,NIFTY 50
+INDIGO,InterGlobe Aviation Ltd.,Services,INE646L01027,NIFTY 50
+JSWSTEEL,JSW Steel Ltd.,Metals & Mining,INE019A01038,NIFTY 50
+JIOFIN,Jio Financial Services Ltd.,Financial Services,INE758E01017,NIFTY 50
+KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,INE237A01036,NIFTY 50
+M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,INE101A01026,NIFTY 50
+MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,INE027H01010,NIFTY 50
+NTPC,NTPC Ltd.,Power,INE733E01010,NIFTY 50
+NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,INE239A01024,NIFTY 50
+ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,INE213A01029,NIFTY 50
+POWERGRID,Power Grid Corporation of India Ltd.,Power,INE752E01010,NIFTY 50
+SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,INE123W01016,NIFTY 50
+SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,INE721A01047,NIFTY 50
+SBIN,State Bank of India,Financial Services,INE062A01020,NIFTY 50
+TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,INE192A01025,NIFTY 50
+TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,INE155A01022,NIFTY 50
+TATASTEEL,Tata Steel Ltd.,Metals & Mining,INE081A01020,NIFTY 50
+TECHM,Tech Mahindra Ltd.,Information Technology,INE669C01036,NIFTY 50
+TRENT,Trent Ltd.,Consumer Services,INE849A01020,NIFTY 50
+ABB,ABB India Ltd.,Capital Goods,INE117A01022,NIFTY Next 50
+ADANIENSOL,Adani Energy Solutions Ltd.,Power,INE931S01010,NIFTY Next 50
+ADANIGREEN,Adani Green Energy Ltd.,Power,INE364U01010,NIFTY Next 50
+ADANIPOWER,Adani Power Ltd.,Power,INE814H01029,NIFTY Next 50
+AMBUJACEM,Ambuja Cements Ltd.,Construction Materials,INE079A01024,NIFTY Next 50
+DMART,Avenue Supermarts Ltd.,Consumer Services,INE192R01011,NIFTY Next 50
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,Financial Services,INE118A01012,NIFTY Next 50
+BANKBARODA,Bank of Baroda,Financial Services,INE028A01039,NIFTY Next 50
+BPCL,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,INE029A01011,NIFTY Next 50
+BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,INE323A01026,NIFTY Next 50
+BRITANNIA,Britannia Industries Ltd.,Fast Moving Consumer Goods,INE216A01030,NIFTY Next 50
+CGPOWER,CG Power and Industrial Solutions Ltd.,Capital Goods,INE067A01029,NIFTY Next 50
+CANBK,Canara Bank,Financial Services,INE476A01022,NIFTY Next 50
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,Financial Services,INE121A01024,NIFTY Next 50
+CUMMINSIND,Cummins India Ltd.,Capital Goods,INE298A01020,NIFTY Next 50
+DLF,DLF Ltd.,Realty,INE271C01023,NIFTY Next 50
+DIVISLAB,Divi's Laboratories Ltd.,Healthcare,INE361B01024,NIFTY Next 50
+GAIL,GAIL (India) Ltd.,Oil Gas & Consumable Fuels,INE129A01019,NIFTY Next 50
+GODREJCP,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,INE102D01028,NIFTY Next 50
+HDFCAMC,HDFC Asset Management Company Ltd.,Financial Services,INE127D01025,NIFTY Next 50
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,INE066F01020,NIFTY Next 50
+HINDZINC,Hindustan Zinc Ltd.,Metals & Mining,INE267A01025,NIFTY Next 50
+POWERINDIA,Hitachi Energy India Ltd.,Capital Goods,INE07Y701011,NIFTY Next 50
+HYUNDAI,Hyundai Motor India Ltd.,Automobile and Auto Components,INE0V6F01027,NIFTY Next 50
+IOC,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,INE242A01010,NIFTY Next 50
+IRFC,Indian Railway Finance Corporation Ltd.,Financial Services,INE053F01010,NIFTY Next 50
+JINDALSTEL,Jindal Steel Ltd.,Metals & Mining,INE749A01030,NIFTY Next 50
+LTM,LTM Ltd.,Information Technology,INE214T01019,NIFTY Next 50
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,Capital Goods,INE249Z01020,NIFTY Next 50
+MUTHOOTFIN,Muthoot Finance Ltd.,Financial Services,INE414G01012,NIFTY Next 50
+PIDILITIND,Pidilite Industries Ltd.,Chemicals,INE318A01026,NIFTY Next 50
+POLYCAB,Polycab India Ltd.,Capital Goods,INE455K01017,NIFTY Next 50
+PFC,Power Finance Corporation Ltd.,Financial Services,INE134E01011,NIFTY Next 50
+PNB,Punjab National Bank,Financial Services,INE160A01022,NIFTY Next 50
+MOTHERSON,Samvardhana Motherson International Ltd.,Automobile and Auto Components,INE775A01035,NIFTY Next 50
+ENRIN,Siemens Energy India Ltd.,Capital Goods,INE1NPP01017,NIFTY Next 50
+SIEMENS,Siemens Ltd.,Capital Goods,INE003A01024,NIFTY Next 50
+SOLARINDS,Solar Industries India Ltd.,Chemicals,INE343H01029,NIFTY Next 50
+TATACAP,Tata Capital Ltd.,Financial Services,INE976I01016,NIFTY Next 50
+TMCV,Tata Motors Ltd.,Capital Goods,INE1TAE01010,NIFTY Next 50
+TATAPOWER,Tata Power Co. Ltd.,Power,INE245A01021,NIFTY Next 50
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,Healthcare,INE685A01028,NIFTY Next 50
+UNIONBANK,Union Bank of India,Financial Services,INE692A01016,NIFTY Next 50
+VBL,Varun Beverages Ltd.,Fast Moving Consumer Goods,INE200M01039,NIFTY Next 50
+VAML,Vedanta Aluminium Metal Ltd.,Metals & Mining,INE1CDF01017,NIFTY Next 50
+VEDL,Vedanta Ltd.,Metals & Mining,INE205A01025,NIFTY Next 50
+IDEA,Vodafone Idea Ltd.,Telecommunication,INE669E01016,NIFTY Next 50
+WIPRO,Wipro Ltd.,Information Technology,INE075A01022,NIFTY Next 50
+ZYDUSLIFE,Zydus Lifesciences Ltd.,Healthcare,INE010B01027,NIFTY Next 50

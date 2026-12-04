@@ -1,0 +1,72 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,130,131,127,6.1,60.04,131
+1,Badal Bagri,management,GROUP CHIEF FINANCIAL OFFICER – DLF LIMITED,prepared,True,508,513,482,61.95,313.44,502
+2,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",prepared,True,494,502,480,315.78,578.14,518
+3,Moderator,moderator,,qa,False,28,30,28,580.88,632.86,115
+4,Puneet,analyst,,qa,False,62,63,62,636.1,660.69,66
+5,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,8,8,6,663.1,666.05,7
+6,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,4,4,3,666.57,667.23,3
+7,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,294,295,275,667.77,811.71,293
+8,Puneet,analyst,,qa,False,48,48,48,813.43,828.19,48
+9,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,116,116,109,829.74,883.55,115
+10,Puneet,analyst,,qa,False,38,40,38,885.66,898.64,39
+11,Badal Bagri,management,GROUP CHIEF FINANCIAL OFFICER – DLF LIMITED,qa,True,106,106,104,900.02,938.16,106
+12,Puneet,analyst,,qa,False,24,24,22,939.34,949.02,23
+13,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,125,126,118,950.98,1001.49,131
+14,Puneet,analyst,,qa,False,18,18,16,1002.92,1007.94,17
+15,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,73,74,72,1009.04,1043.17,74
+16,Puneet,analyst,,qa,False,7,7,6,1044.71,1046.83,8
+17,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,62,63,55,1048.69,1072.87,60
+18,Moderator,moderator,,qa,False,14,14,0,,,0
+19,Abhinav Sinha,analyst,,qa,False,43,43,11,1077.9,1113.25,16
+20,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,119,121,118,1115.46,1164.24,130
+21,Abhinav Sinha,analyst,,qa,False,33,33,30,1164.24,1180.38,35
+22,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,79,81,78,1180.86,1220.0,82
+23,Abhinav Sinha,analyst,,qa,False,43,43,41,1224.47,1239.84,42
+24,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,120,120,116,1242.5,1301.36,119
+25,Abhinav Sinha,analyst,,qa,False,16,16,16,1304.75,1309.35,16
+26,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,1,1,1,,,0
+27,Abhinav Sinha,analyst,,qa,False,4,4,2,,,0
+28,Moderator,moderator,,qa,False,14,14,13,1320.65,1325.35,14
+29,Akash Gupta,analyst,,qa,False,75,75,74,1332.86,1359.66,74
+30,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,93,93,92,1361.76,1401.64,93
+31,Akash Gupta,analyst,,qa,False,37,37,35,1403.57,1421.26,37
+32,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,110,110,107,1422.01,1460.73,110
+33,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,152,153,152,1462.32,1533.98,158
+34,Moderator,moderator,,qa,False,15,15,11,1544.53,1548.39,13
+35,Rahul Jain,analyst,,qa,False,61,60,59,1553.96,1574.72,59
+36,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,208,209,208,1576.58,1651.14,213
+37,Moderator,moderator,,qa,False,15,15,10,1662.86,1667.22,12
+38,Pritesh Sheth,analyst,,qa,False,68,68,65,1672.45,1700.35,67
+39,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,66,66,61,1701.98,1722.04,68
+40,Pritesh Sheth,analyst,,qa,False,85,85,83,1724.05,1754.64,87
+41,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,138,140,136,1755.15,1824.17,147
+42,Pritesh Sheth,analyst,,qa,False,89,89,88,1825.87,1860.81,89
+43,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,150,150,145,1863.58,1930.77,153
+44,Moderator,moderator,,qa,False,15,16,12,1941.86,1946.54,14
+45,Samir Jasuja,analyst,,qa,False,91,91,87,1951.0,1985.6,96
+46,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,23,23,22,1985.98,1995.16,23
+47,Samir Jasuja,analyst,,qa,False,3,3,2,,,0
+48,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,110,112,102,1996.96,2053.19,117
+49,Samir Jasuja,analyst,,qa,False,21,21,20,2056.02,2062.68,21
+50,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,54,58,53,2063.46,2086.96,56
+51,Samir Jasuja,analyst,,qa,False,62,61,60,2089.91,2111.87,61
+52,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,457,460,445,2113.7,2342.22,515
+53,Samir Jasuja,analyst,,qa,False,138,137,133,2344.12,2390.02,135
+54,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,15,15,12,2390.42,2395.08,13
+55,Samir Jasuja,analyst,,qa,False,3,3,3,2395.72,2396.72,3
+56,Samir Jasuja,analyst,,qa,False,13,13,11,2399.88,2402.08,11
+57,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,183,186,169,2402.26,2457.69,193
+58,Moderator,moderator,,qa,False,12,12,10,2465.91,2470.13,11
+59,Parvez Qazi,analyst,,qa,False,36,36,35,2476.75,2489.99,36
+60,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,306,304,289,2495.65,2633.94,301
+61,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,30,31,30,2635.0,2648.26,31
+62,Parvez Qazi,analyst,,qa,False,16,16,15,2649.56,2655.5,17
+63,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,7,7,7,2656.7,2664.32,7
+64,Parvez Qazi,analyst,,qa,False,13,13,13,2664.32,2669.79,13
+65,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,7,7,6,2670.39,2672.59,7
+66,Moderator,moderator,,qa,False,22,22,19,2682.48,2687.8,20
+67,Ashok Tyagi,management,MANAGING DIRECTOR DLF LIMITED,qa,True,237,237,236,2689.39,2779.45,253
+68,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,2,2,2,,,0
+69,Aakash Ohri,management,MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,2,2,2,,,0
+70,Moderator,moderator,,qa,False,28,28,26,2785.0,2794.32,27

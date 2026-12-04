@@ -1,0 +1,11 @@
+sentence,expected,p_pos,p_neg,p_neu,label
+Our revenue grew 25 percent and margins expanded to a record high this quarter.,positive,0.9551,0.0157,0.0292,positive
+Net profit rose sharply on strong demand across all segments.,positive,0.9565,0.0219,0.0216,positive
+We are very pleased with the strong order inflow and healthy cash generation.,positive,0.9465,0.0153,0.0382,positive
+Profit after tax increased by 18 percent compared with last year.,positive,0.9585,0.0173,0.0242,positive
+Margins declined sharply because raw material costs rose and demand weakened.,negative,0.0111,0.972,0.0169,negative
+The company reported a net loss due to large impairment charges.,negative,0.0082,0.9421,0.0497,negative
+Sales fell 12 percent as exports collapsed in the quarter.,negative,0.0069,0.9754,0.0177,negative
+Bad loans increased and we had to raise provisions significantly.,negative,0.2001,0.7477,0.0522,negative
+The board meeting will be held on the fifteenth of the month.,neutral,0.0174,0.0585,0.9241,neutral
+The presentation is available on our website.,neutral,0.0306,0.0177,0.9516,neutral

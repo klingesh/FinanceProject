@@ -1,0 +1,278 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+DIVISLAB_Q4FY26,1,0,prepared,M. Satish Choudhury,6,0.2467,0.0245,0.7288,neutral
+DIVISLAB_Q4FY26,1,1,prepared,M. Satish Choudhury,3,0.0493,0.0371,0.9136,neutral
+DIVISLAB_Q4FY26,1,2,prepared,M. Satish Choudhury,13,0.0376,0.0176,0.9448,neutral
+DIVISLAB_Q4FY26,1,3,prepared,M. Satish Choudhury,20,0.0865,0.0115,0.902,neutral
+DIVISLAB_Q4FY26,1,4,prepared,M. Satish Choudhury,9,0.1338,0.0165,0.8497,neutral
+DIVISLAB_Q4FY26,1,5,prepared,M. Satish Choudhury,8,0.0568,0.0189,0.9243,neutral
+DIVISLAB_Q4FY26,1,6,prepared,M. Satish Choudhury,8,0.0329,0.0236,0.9436,neutral
+DIVISLAB_Q4FY26,1,7,prepared,M. Satish Choudhury,6,0.0318,0.0218,0.9463,neutral
+DIVISLAB_Q4FY26,1,8,prepared,M. Satish Choudhury,38,0.0382,0.0159,0.9458,neutral
+DIVISLAB_Q4FY26,1,9,prepared,M. Satish Choudhury,25,0.0275,0.0196,0.9529,neutral
+DIVISLAB_Q4FY26,1,10,prepared,M. Satish Choudhury,33,0.0172,0.0421,0.9407,neutral
+DIVISLAB_Q4FY26,1,11,prepared,M. Satish Choudhury,29,0.0529,0.0176,0.9295,neutral
+DIVISLAB_Q4FY26,1,12,prepared,M. Satish Choudhury,13,0.5985,0.0287,0.3728,positive
+DIVISLAB_Q4FY26,1,13,prepared,M. Satish Choudhury,25,0.0339,0.8063,0.1598,negative
+DIVISLAB_Q4FY26,1,14,prepared,M. Satish Choudhury,26,0.0207,0.0306,0.9487,neutral
+DIVISLAB_Q4FY26,1,15,prepared,M. Satish Choudhury,8,0.084,0.0145,0.9015,neutral
+DIVISLAB_Q4FY26,1,16,prepared,M. Satish Choudhury,5,0.05,0.0285,0.9215,neutral
+DIVISLAB_Q4FY26,1,17,prepared,M. Satish Choudhury,4,0.0505,0.023,0.9265,neutral
+DIVISLAB_Q4FY26,2,0,prepared,Dr. Kiran S. Divi,18,0.5169,0.0161,0.4669,positive
+DIVISLAB_Q4FY26,2,1,prepared,Dr. Kiran S. Divi,6,0.2385,0.0159,0.7456,neutral
+DIVISLAB_Q4FY26,2,2,prepared,Dr. Kiran S. Divi,10,0.7367,0.0212,0.2421,positive
+DIVISLAB_Q4FY26,2,3,prepared,Dr. Kiran S. Divi,32,0.1175,0.0102,0.8723,neutral
+DIVISLAB_Q4FY26,2,4,prepared,Dr. Kiran S. Divi,30,0.2022,0.014,0.7838,neutral
+DIVISLAB_Q4FY26,2,5,prepared,Dr. Kiran S. Divi,16,0.8469,0.0074,0.1457,positive
+DIVISLAB_Q4FY26,2,6,prepared,Dr. Kiran S. Divi,7,0.0452,0.0259,0.929,neutral
+DIVISLAB_Q4FY26,2,7,prepared,Dr. Kiran S. Divi,16,0.9553,0.021,0.0237,positive
+DIVISLAB_Q4FY26,2,8,prepared,Dr. Kiran S. Divi,20,0.9533,0.0139,0.0328,positive
+DIVISLAB_Q4FY26,2,9,prepared,Dr. Kiran S. Divi,16,0.9459,0.0116,0.0425,positive
+DIVISLAB_Q4FY26,2,10,prepared,Dr. Kiran S. Divi,17,0.6856,0.0083,0.3061,positive
+DIVISLAB_Q4FY26,2,11,prepared,Dr. Kiran S. Divi,15,0.8799,0.009,0.111,positive
+DIVISLAB_Q4FY26,2,12,prepared,Dr. Kiran S. Divi,10,0.8733,0.009,0.1178,positive
+DIVISLAB_Q4FY26,2,13,prepared,Dr. Kiran S. Divi,14,0.9044,0.008,0.0876,positive
+DIVISLAB_Q4FY26,2,14,prepared,Dr. Kiran S. Divi,35,0.8668,0.0069,0.1263,positive
+DIVISLAB_Q4FY26,2,15,prepared,Dr. Kiran S. Divi,16,0.8892,0.0097,0.1011,positive
+DIVISLAB_Q4FY26,2,16,prepared,Dr. Kiran S. Divi,16,0.8517,0.0082,0.1401,positive
+DIVISLAB_Q4FY26,2,17,prepared,Dr. Kiran S. Divi,21,0.8715,0.0072,0.1212,positive
+DIVISLAB_Q4FY26,2,18,prepared,Dr. Kiran S. Divi,32,0.9381,0.0122,0.0498,positive
+DIVISLAB_Q4FY26,2,19,prepared,Dr. Kiran S. Divi,39,0.9409,0.0133,0.0458,positive
+DIVISLAB_Q4FY26,2,20,prepared,Dr. Kiran S. Divi,7,0.1324,0.0109,0.8567,neutral
+DIVISLAB_Q4FY26,2,21,prepared,Dr. Kiran S. Divi,24,0.7477,0.0076,0.2447,positive
+DIVISLAB_Q4FY26,2,22,prepared,Dr. Kiran S. Divi,23,0.6194,0.0074,0.3732,positive
+DIVISLAB_Q4FY26,2,23,prepared,Dr. Kiran S. Divi,17,0.6075,0.0094,0.383,positive
+DIVISLAB_Q4FY26,2,24,prepared,Dr. Kiran S. Divi,43,0.8833,0.0109,0.1058,positive
+DIVISLAB_Q4FY26,2,25,prepared,Dr. Kiran S. Divi,16,0.2345,0.2021,0.5634,neutral
+DIVISLAB_Q4FY26,2,26,prepared,Dr. Kiran S. Divi,26,0.9541,0.0155,0.0304,positive
+DIVISLAB_Q4FY26,2,27,prepared,Dr. Kiran S. Divi,20,0.2005,0.013,0.7864,neutral
+DIVISLAB_Q4FY26,2,28,prepared,Dr. Kiran S. Divi,9,0.0814,0.0174,0.9012,neutral
+DIVISLAB_Q4FY26,3,0,prepared,Nilima Prasad Divi,21,0.7576,0.0129,0.2295,positive
+DIVISLAB_Q4FY26,3,1,prepared,Nilima Prasad Divi,24,0.8676,0.0106,0.1218,positive
+DIVISLAB_Q4FY26,3,2,prepared,Nilima Prasad Divi,37,0.0694,0.0172,0.9134,neutral
+DIVISLAB_Q4FY26,3,3,prepared,Nilima Prasad Divi,24,0.0107,0.9624,0.0269,negative
+DIVISLAB_Q4FY26,3,4,prepared,Nilima Prasad Divi,19,0.0086,0.9712,0.0202,negative
+DIVISLAB_Q4FY26,3,5,prepared,Nilima Prasad Divi,23,0.9436,0.0191,0.0373,positive
+DIVISLAB_Q4FY26,3,6,prepared,Nilima Prasad Divi,25,0.0113,0.9573,0.0314,negative
+DIVISLAB_Q4FY26,3,7,prepared,Nilima Prasad Divi,15,0.9427,0.0286,0.0288,positive
+DIVISLAB_Q4FY26,3,8,prepared,Nilima Prasad Divi,24,0.9222,0.0137,0.0642,positive
+DIVISLAB_Q4FY26,3,9,prepared,Nilima Prasad Divi,27,0.9463,0.0124,0.0413,positive
+DIVISLAB_Q4FY26,3,10,prepared,Nilima Prasad Divi,15,0.7893,0.0077,0.203,positive
+DIVISLAB_Q4FY26,3,11,prepared,Nilima Prasad Divi,23,0.9379,0.014,0.048,positive
+DIVISLAB_Q4FY26,3,12,prepared,Nilima Prasad Divi,33,0.3249,0.176,0.4991,neutral
+DIVISLAB_Q4FY26,3,13,prepared,Nilima Prasad Divi,10,0.0769,0.016,0.9072,neutral
+DIVISLAB_Q4FY26,3,14,prepared,Nilima Prasad Divi,13,0.3077,0.0146,0.6777,neutral
+DIVISLAB_Q4FY26,3,15,prepared,Nilima Prasad Divi,21,0.944,0.0135,0.0425,positive
+DIVISLAB_Q4FY26,3,16,prepared,Nilima Prasad Divi,15,0.9483,0.0142,0.0375,positive
+DIVISLAB_Q4FY26,3,17,prepared,Nilima Prasad Divi,22,0.9526,0.0181,0.0294,positive
+DIVISLAB_Q4FY26,3,18,prepared,Nilima Prasad Divi,10,0.2314,0.0581,0.7105,neutral
+DIVISLAB_Q4FY26,3,19,prepared,Nilima Prasad Divi,24,0.1742,0.0587,0.7671,neutral
+DIVISLAB_Q4FY26,3,20,prepared,Nilima Prasad Divi,33,0.7249,0.0092,0.2658,positive
+DIVISLAB_Q4FY26,3,21,prepared,Nilima Prasad Divi,16,0.0425,0.0222,0.9353,neutral
+DIVISLAB_Q4FY26,3,22,prepared,Nilima Prasad Divi,13,0.104,0.0219,0.8741,neutral
+DIVISLAB_Q4FY26,3,23,prepared,Nilima Prasad Divi,22,0.2432,0.6432,0.1136,negative
+DIVISLAB_Q4FY26,3,24,prepared,Nilima Prasad Divi,11,0.0583,0.0326,0.9091,neutral
+DIVISLAB_Q4FY26,3,25,prepared,Nilima Prasad Divi,13,0.9051,0.0203,0.0746,positive
+DIVISLAB_Q4FY26,3,26,prepared,Nilima Prasad Divi,24,0.5665,0.41,0.0235,positive
+DIVISLAB_Q4FY26,3,27,prepared,Nilima Prasad Divi,31,0.2662,0.694,0.0398,negative
+DIVISLAB_Q4FY26,3,28,prepared,Nilima Prasad Divi,19,0.0893,0.8945,0.0162,negative
+DIVISLAB_Q4FY26,3,29,prepared,Nilima Prasad Divi,24,0.9289,0.0499,0.0212,positive
+DIVISLAB_Q4FY26,3,30,prepared,Nilima Prasad Divi,38,0.0472,0.9121,0.0407,negative
+DIVISLAB_Q4FY26,3,31,prepared,Nilima Prasad Divi,24,0.0517,0.0168,0.9315,neutral
+DIVISLAB_Q4FY26,3,32,prepared,Nilima Prasad Divi,21,0.1875,0.7646,0.0478,negative
+DIVISLAB_Q4FY26,3,33,prepared,Nilima Prasad Divi,23,0.1537,0.011,0.8353,neutral
+DIVISLAB_Q4FY26,3,34,prepared,Nilima Prasad Divi,17,0.1129,0.0249,0.8621,neutral
+DIVISLAB_Q4FY26,3,35,prepared,Nilima Prasad Divi,8,0.1263,0.0179,0.8559,neutral
+DIVISLAB_Q4FY26,3,36,prepared,Nilima Prasad Divi,22,0.3159,0.6619,0.0222,negative
+DIVISLAB_Q4FY26,3,37,prepared,Nilima Prasad Divi,22,0.3,0.0158,0.6842,neutral
+DIVISLAB_Q4FY26,3,38,prepared,Nilima Prasad Divi,13,0.0473,0.0179,0.9348,neutral
+DIVISLAB_Q4FY26,3,39,prepared,Nilima Prasad Divi,24,0.0205,0.0463,0.9332,neutral
+DIVISLAB_Q4FY26,4,0,prepared,M. Satish Choudhury,3,0.171,0.0196,0.8093,neutral
+DIVISLAB_Q4FY26,4,1,prepared,M. Satish Choudhury,13,0.0679,0.0119,0.9202,neutral
+DIVISLAB_Q4FY26,7,0,qa,Nilima Prasad Divi,12,0.0787,0.0132,0.9081,neutral
+DIVISLAB_Q4FY26,7,1,qa,Nilima Prasad Divi,25,0.0326,0.0782,0.8892,neutral
+DIVISLAB_Q4FY26,7,2,qa,Nilima Prasad Divi,26,0.0312,0.1331,0.8356,neutral
+DIVISLAB_Q4FY26,7,3,qa,Nilima Prasad Divi,29,0.0147,0.9226,0.0627,negative
+DIVISLAB_Q4FY26,7,4,qa,Nilima Prasad Divi,6,0.0365,0.0421,0.9214,neutral
+DIVISLAB_Q4FY26,7,5,qa,Nilima Prasad Divi,8,0.1008,0.018,0.8812,neutral
+DIVISLAB_Q4FY26,7,6,qa,Nilima Prasad Divi,29,0.073,0.0141,0.9129,neutral
+DIVISLAB_Q4FY26,7,7,qa,Nilima Prasad Divi,18,0.0515,0.7754,0.173,negative
+DIVISLAB_Q4FY26,7,8,qa,Nilima Prasad Divi,12,0.0378,0.0657,0.8966,neutral
+DIVISLAB_Q4FY26,7,9,qa,Nilima Prasad Divi,37,0.1507,0.0163,0.833,neutral
+DIVISLAB_Q4FY26,7,10,qa,Nilima Prasad Divi,10,0.0829,0.0169,0.9002,neutral
+DIVISLAB_Q4FY26,7,11,qa,Nilima Prasad Divi,23,0.0676,0.0699,0.8625,neutral
+DIVISLAB_Q4FY26,9,0,qa,Dr. Kiran S. Divi,10,0.4875,0.0094,0.5031,neutral
+DIVISLAB_Q4FY26,9,1,qa,Dr. Kiran S. Divi,21,0.0484,0.0241,0.9275,neutral
+DIVISLAB_Q4FY26,11,0,qa,Nilima Prasad Divi,16,0.0898,0.0158,0.8944,neutral
+DIVISLAB_Q4FY26,11,1,qa,Nilima Prasad Divi,28,0.661,0.0104,0.3285,positive
+DIVISLAB_Q4FY26,11,2,qa,Nilima Prasad Divi,10,0.3197,0.0181,0.6621,neutral
+DIVISLAB_Q4FY26,11,3,qa,Nilima Prasad Divi,22,0.2051,0.0089,0.786,neutral
+DIVISLAB_Q4FY26,11,4,qa,Nilima Prasad Divi,31,0.9286,0.0123,0.0591,positive
+DIVISLAB_Q4FY26,13,0,qa,Nilima Prasad Divi,22,0.1551,0.0247,0.8201,neutral
+DIVISLAB_Q4FY26,13,1,qa,Nilima Prasad Divi,23,0.0457,0.067,0.8873,neutral
+DIVISLAB_Q4FY26,18,0,qa,Nilima Prasad Divi,17,0.1955,0.0462,0.7583,neutral
+DIVISLAB_Q4FY26,18,1,qa,Nilima Prasad Divi,19,0.4051,0.0148,0.5801,neutral
+DIVISLAB_Q4FY26,18,2,qa,Nilima Prasad Divi,38,0.7437,0.0093,0.247,positive
+DIVISLAB_Q4FY26,18,3,qa,Nilima Prasad Divi,33,0.1655,0.0651,0.7694,neutral
+DIVISLAB_Q4FY26,18,4,qa,Nilima Prasad Divi,28,0.0525,0.0194,0.9281,neutral
+DIVISLAB_Q4FY26,20,0,qa,Nilima Prasad Divi,6,0.0273,0.0357,0.937,neutral
+DIVISLAB_Q4FY26,20,1,qa,Nilima Prasad Divi,6,0.0654,0.0126,0.922,neutral
+DIVISLAB_Q4FY26,20,2,qa,Nilima Prasad Divi,16,0.1388,0.0099,0.8513,neutral
+DIVISLAB_Q4FY26,20,3,qa,Nilima Prasad Divi,25,0.1034,0.0107,0.8859,neutral
+DIVISLAB_Q4FY26,20,4,qa,Nilima Prasad Divi,29,0.0082,0.9682,0.0236,negative
+DIVISLAB_Q4FY26,20,5,qa,Nilima Prasad Divi,6,0.0914,0.0243,0.8843,neutral
+DIVISLAB_Q4FY26,20,6,qa,Nilima Prasad Divi,16,0.9519,0.0131,0.0349,positive
+DIVISLAB_Q4FY26,20,7,qa,Nilima Prasad Divi,7,0.1058,0.7105,0.1837,negative
+DIVISLAB_Q4FY26,20,8,qa,Nilima Prasad Divi,9,0.041,0.0315,0.9275,neutral
+DIVISLAB_Q4FY26,21,0,qa,Dr. Kiran S. Divi,32,0.0245,0.8947,0.0809,negative
+DIVISLAB_Q4FY26,21,1,qa,Dr. Kiran S. Divi,37,0.6261,0.0136,0.3603,positive
+DIVISLAB_Q4FY26,21,2,qa,Dr. Kiran S. Divi,9,0.0598,0.015,0.9252,neutral
+DIVISLAB_Q4FY26,21,3,qa,Dr. Kiran S. Divi,17,0.0685,0.0154,0.9161,neutral
+DIVISLAB_Q4FY26,21,4,qa,Dr. Kiran S. Divi,37,0.6543,0.0117,0.3341,positive
+DIVISLAB_Q4FY26,21,5,qa,Dr. Kiran S. Divi,6,0.0106,0.9611,0.0283,negative
+DIVISLAB_Q4FY26,21,6,qa,Dr. Kiran S. Divi,14,0.2739,0.0112,0.7149,neutral
+DIVISLAB_Q4FY26,21,7,qa,Dr. Kiran S. Divi,5,0.0363,0.0595,0.9041,neutral
+DIVISLAB_Q4FY26,21,8,qa,Dr. Kiran S. Divi,15,0.0483,0.0127,0.939,neutral
+DIVISLAB_Q4FY26,21,9,qa,Dr. Kiran S. Divi,14,0.3193,0.0162,0.6645,neutral
+DIVISLAB_Q4FY26,21,10,qa,Dr. Kiran S. Divi,9,0.0678,0.0628,0.8695,neutral
+DIVISLAB_Q4FY26,23,0,qa,Nilima Prasad Divi,21,0.3183,0.0147,0.6669,neutral
+DIVISLAB_Q4FY26,23,1,qa,Nilima Prasad Divi,8,0.0605,0.2544,0.6852,neutral
+DIVISLAB_Q4FY26,23,2,qa,Nilima Prasad Divi,14,0.1111,0.0733,0.8156,neutral
+DIVISLAB_Q4FY26,23,3,qa,Nilima Prasad Divi,24,0.1597,0.2664,0.5739,neutral
+DIVISLAB_Q4FY26,23,4,qa,Nilima Prasad Divi,11,0.8187,0.1393,0.042,positive
+DIVISLAB_Q4FY26,23,5,qa,Nilima Prasad Divi,34,0.0383,0.0384,0.9233,neutral
+DIVISLAB_Q4FY26,25,0,qa,Dr. Kiran S. Divi,10,0.0311,0.4553,0.5136,neutral
+DIVISLAB_Q4FY26,25,1,qa,Dr. Kiran S. Divi,28,0.1262,0.0218,0.852,neutral
+DIVISLAB_Q4FY26,25,2,qa,Dr. Kiran S. Divi,7,0.0499,0.0518,0.8983,neutral
+DIVISLAB_Q4FY26,25,3,qa,Dr. Kiran S. Divi,8,0.0309,0.0316,0.9375,neutral
+DIVISLAB_Q4FY26,25,4,qa,Dr. Kiran S. Divi,8,0.0414,0.0788,0.8798,neutral
+DIVISLAB_Q4FY26,25,5,qa,Dr. Kiran S. Divi,13,0.0258,0.1797,0.7945,neutral
+DIVISLAB_Q4FY26,25,6,qa,Dr. Kiran S. Divi,14,0.0342,0.0526,0.9132,neutral
+DIVISLAB_Q4FY26,25,7,qa,Dr. Kiran S. Divi,22,0.1412,0.0106,0.8482,neutral
+DIVISLAB_Q4FY26,25,8,qa,Dr. Kiran S. Divi,16,0.0705,0.5768,0.3527,negative
+DIVISLAB_Q4FY26,28,0,qa,Dr. Kiran S. Divi,29,0.4737,0.0404,0.4858,neutral
+DIVISLAB_Q4FY26,28,1,qa,Dr. Kiran S. Divi,27,0.1272,0.0208,0.852,neutral
+DIVISLAB_Q4FY26,28,2,qa,Dr. Kiran S. Divi,18,0.0261,0.0725,0.9014,neutral
+DIVISLAB_Q4FY26,28,3,qa,Dr. Kiran S. Divi,13,0.0196,0.4583,0.5222,neutral
+DIVISLAB_Q4FY26,28,4,qa,Dr. Kiran S. Divi,14,0.0588,0.0273,0.9139,neutral
+DIVISLAB_Q4FY26,28,5,qa,Dr. Kiran S. Divi,18,0.2404,0.0105,0.7491,neutral
+DIVISLAB_Q4FY26,30,0,qa,Dr. Kiran S. Divi,11,0.2438,0.0149,0.7413,neutral
+DIVISLAB_Q4FY26,30,1,qa,Dr. Kiran S. Divi,38,0.0709,0.0218,0.9073,neutral
+DIVISLAB_Q4FY26,32,0,qa,Nilima Prasad Divi,15,0.5688,0.0191,0.4121,positive
+DIVISLAB_Q4FY26,32,1,qa,Nilima Prasad Divi,32,0.2364,0.01,0.7536,neutral
+DIVISLAB_Q4FY26,32,2,qa,Nilima Prasad Divi,18,0.0707,0.1033,0.826,neutral
+DIVISLAB_Q4FY26,35,0,qa,Dr. Kiran S. Divi,7,0.9309,0.0162,0.0529,positive
+DIVISLAB_Q4FY26,35,1,qa,Dr. Kiran S. Divi,18,0.9468,0.0136,0.0396,positive
+DIVISLAB_Q4FY26,37,0,qa,Dr. Kiran S. Divi,7,0.0422,0.0213,0.9366,neutral
+DIVISLAB_Q4FY26,37,1,qa,Dr. Kiran S. Divi,26,0.1424,0.0104,0.8473,neutral
+DIVISLAB_Q4FY26,37,2,qa,Dr. Kiran S. Divi,9,0.0621,0.0202,0.9177,neutral
+DIVISLAB_Q4FY26,39,0,qa,Dr. Kiran S. Divi,3,0.0905,0.0535,0.8561,neutral
+DIVISLAB_Q4FY26,41,0,qa,Dr. Kiran S. Divi,16,0.036,0.0352,0.9288,neutral
+DIVISLAB_Q4FY26,41,1,qa,Dr. Kiran S. Divi,62,0.2929,0.0255,0.6817,neutral
+DIVISLAB_Q4FY26,41,2,qa,Dr. Kiran S. Divi,18,0.0393,0.028,0.9328,neutral
+DIVISLAB_Q4FY26,41,3,qa,Dr. Kiran S. Divi,18,0.2226,0.0115,0.7658,neutral
+DIVISLAB_Q4FY26,43,0,qa,Nilima Prasad Divi,21,0.0477,0.3761,0.5762,neutral
+DIVISLAB_Q4FY26,43,1,qa,Nilima Prasad Divi,20,0.4768,0.0869,0.4364,positive
+DIVISLAB_Q4FY26,45,0,qa,Nilima Prasad Divi,20,0.1092,0.0161,0.8747,neutral
+DIVISLAB_Q4FY26,45,1,qa,Nilima Prasad Divi,18,0.1664,0.4148,0.4188,neutral
+DIVISLAB_Q4FY26,45,2,qa,Nilima Prasad Divi,24,0.2285,0.0092,0.7623,neutral
+DIVISLAB_Q4FY26,47,0,qa,Nilima Prasad Divi,32,0.0613,0.0219,0.9168,neutral
+DIVISLAB_Q4FY26,47,1,qa,Nilima Prasad Divi,8,0.0732,0.0121,0.9147,neutral
+DIVISLAB_Q4FY26,47,2,qa,Nilima Prasad Divi,6,0.6153,0.0414,0.3434,positive
+DIVISLAB_Q4FY26,47,3,qa,Nilima Prasad Divi,28,0.1933,0.1321,0.6746,neutral
+DIVISLAB_Q4FY26,47,4,qa,Nilima Prasad Divi,8,0.1388,0.0222,0.839,neutral
+DIVISLAB_Q4FY26,47,5,qa,Nilima Prasad Divi,5,0.9306,0.0272,0.0422,positive
+DIVISLAB_Q4FY26,47,6,qa,Nilima Prasad Divi,15,0.1788,0.0109,0.8103,neutral
+DIVISLAB_Q4FY26,51,0,qa,Dr. Kiran S. Divi,7,0.0359,0.046,0.918,neutral
+DIVISLAB_Q4FY26,53,0,qa,Dr. Kiran S. Divi,13,0.1485,0.0076,0.8439,neutral
+DIVISLAB_Q4FY26,53,1,qa,Dr. Kiran S. Divi,46,0.0771,0.0122,0.9107,neutral
+DIVISLAB_Q4FY26,53,2,qa,Dr. Kiran S. Divi,22,0.1723,0.0083,0.8194,neutral
+DIVISLAB_Q4FY26,53,3,qa,Dr. Kiran S. Divi,9,0.1908,0.0121,0.7971,neutral
+DIVISLAB_Q4FY26,53,4,qa,Dr. Kiran S. Divi,15,0.6463,0.011,0.3427,positive
+DIVISLAB_Q4FY26,55,0,qa,Dr. Kiran S. Divi,7,0.0274,0.0584,0.9142,neutral
+DIVISLAB_Q4FY26,57,0,qa,Dr. Kiran S. Divi,14,0.0301,0.0165,0.9534,neutral
+DIVISLAB_Q4FY26,57,1,qa,Dr. Kiran S. Divi,36,0.1248,0.0141,0.8611,neutral
+DIVISLAB_Q4FY26,57,2,qa,Dr. Kiran S. Divi,17,0.0729,0.0116,0.9155,neutral
+DIVISLAB_Q4FY26,57,3,qa,Dr. Kiran S. Divi,20,0.5159,0.0088,0.4753,positive
+DIVISLAB_Q4FY26,57,4,qa,Dr. Kiran S. Divi,16,0.0564,0.0162,0.9274,neutral
+DIVISLAB_Q4FY26,57,5,qa,Dr. Kiran S. Divi,8,0.1043,0.0172,0.8784,neutral
+DIVISLAB_Q4FY26,59,0,qa,Nilima Prasad Divi,7,0.0336,0.0446,0.9218,neutral
+DIVISLAB_Q4FY26,61,0,qa,Nilima Prasad Divi,17,0.0206,0.9468,0.0326,negative
+DIVISLAB_Q4FY26,65,0,qa,Nilima Prasad Divi,3,0.0403,0.0453,0.9144,neutral
+DIVISLAB_Q4FY26,65,1,qa,Nilima Prasad Divi,7,0.02,0.7152,0.2649,negative
+DIVISLAB_Q4FY26,65,2,qa,Nilima Prasad Divi,6,0.0356,0.2702,0.6942,neutral
+DIVISLAB_Q4FY26,73,0,qa,Dr. Kiran S. Divi,7,0.0275,0.0889,0.8836,neutral
+DIVISLAB_Q4FY26,75,0,qa,Dr. Kiran S. Divi,17,0.0563,0.0224,0.9213,neutral
+DIVISLAB_Q4FY26,77,0,qa,Dr. Kiran S. Divi,8,0.1081,0.0132,0.8787,neutral
+DIVISLAB_Q4FY26,77,1,qa,Dr. Kiran S. Divi,14,0.0473,0.0156,0.9371,neutral
+DIVISLAB_Q4FY26,77,2,qa,Dr. Kiran S. Divi,22,0.0373,0.0261,0.9367,neutral
+DIVISLAB_Q4FY26,77,3,qa,Dr. Kiran S. Divi,15,0.0201,0.0342,0.9457,neutral
+DIVISLAB_Q4FY26,77,4,qa,Dr. Kiran S. Divi,26,0.0954,0.011,0.8935,neutral
+DIVISLAB_Q4FY26,79,0,qa,Dr. Kiran S. Divi,8,0.0373,0.2606,0.7022,neutral
+DIVISLAB_Q4FY26,79,1,qa,Dr. Kiran S. Divi,47,0.0457,0.0532,0.9012,neutral
+DIVISLAB_Q4FY26,79,2,qa,Dr. Kiran S. Divi,12,0.0299,0.1003,0.8698,neutral
+DIVISLAB_Q4FY26,79,3,qa,Dr. Kiran S. Divi,6,0.0458,0.0951,0.8591,neutral
+DIVISLAB_Q4FY26,81,0,qa,Dr. Kiran S. Divi,12,0.2925,0.0212,0.6863,neutral
+DIVISLAB_Q4FY26,81,1,qa,Dr. Kiran S. Divi,7,0.1295,0.0091,0.8614,neutral
+DIVISLAB_Q4FY26,81,2,qa,Dr. Kiran S. Divi,14,0.4523,0.0119,0.5359,neutral
+DIVISLAB_Q4FY26,81,3,qa,Dr. Kiran S. Divi,24,0.049,0.0125,0.9386,neutral
+DIVISLAB_Q4FY26,81,4,qa,Dr. Kiran S. Divi,13,0.0359,0.0377,0.9263,neutral
+DIVISLAB_Q4FY26,81,5,qa,Dr. Kiran S. Divi,6,0.1205,0.0285,0.8509,neutral
+DIVISLAB_Q4FY26,83,0,qa,Dr. Kiran S. Divi,63,0.8633,0.0126,0.124,positive
+DIVISLAB_Q4FY26,83,1,qa,Dr. Kiran S. Divi,10,0.0861,0.0219,0.8921,neutral
+DIVISLAB_Q4FY26,83,2,qa,Dr. Kiran S. Divi,8,0.1692,0.0092,0.8216,neutral
+DIVISLAB_Q4FY26,85,0,qa,Dr. Kiran S. Divi,10,0.2072,0.0088,0.784,neutral
+DIVISLAB_Q4FY26,85,1,qa,Dr. Kiran S. Divi,19,0.1322,0.0095,0.8583,neutral
+DIVISLAB_Q4FY26,85,2,qa,Dr. Kiran S. Divi,16,0.0378,0.0248,0.9375,neutral
+DIVISLAB_Q4FY26,85,3,qa,Dr. Kiran S. Divi,8,0.4029,0.0355,0.5616,neutral
+DIVISLAB_Q4FY26,85,4,qa,Dr. Kiran S. Divi,22,0.7671,0.0127,0.2203,positive
+DIVISLAB_Q4FY26,85,5,qa,Dr. Kiran S. Divi,26,0.0731,0.0155,0.9114,neutral
+DIVISLAB_Q4FY26,85,6,qa,Dr. Kiran S. Divi,25,0.1118,0.0133,0.8749,neutral
+DIVISLAB_Q4FY26,89,0,qa,Nilima Prasad Divi,8,0.0315,0.073,0.8955,neutral
+DIVISLAB_Q4FY26,92,0,qa,Dr. Kiran S. Divi,5,0.0584,0.1975,0.7441,neutral
+DIVISLAB_Q4FY26,92,1,qa,Dr. Kiran S. Divi,18,0.0833,0.0098,0.9069,neutral
+DIVISLAB_Q4FY26,92,2,qa,Dr. Kiran S. Divi,35,0.4186,0.0094,0.572,neutral
+DIVISLAB_Q4FY26,92,3,qa,Dr. Kiran S. Divi,5,0.0273,0.1497,0.823,neutral
+DIVISLAB_Q4FY26,92,4,qa,Dr. Kiran S. Divi,23,0.0255,0.1178,0.8566,neutral
+DIVISLAB_Q4FY26,92,5,qa,Dr. Kiran S. Divi,12,0.0203,0.0315,0.9482,neutral
+DIVISLAB_Q4FY26,92,6,qa,Dr. Kiran S. Divi,20,0.022,0.0913,0.8867,neutral
+DIVISLAB_Q4FY26,92,7,qa,Dr. Kiran S. Divi,38,0.0896,0.0199,0.8905,neutral
+DIVISLAB_Q4FY26,92,8,qa,Dr. Kiran S. Divi,27,0.5601,0.0218,0.4181,positive
+DIVISLAB_Q4FY26,92,9,qa,Dr. Kiran S. Divi,18,0.1545,0.011,0.8345,neutral
+DIVISLAB_Q4FY26,92,10,qa,Dr. Kiran S. Divi,35,0.0291,0.3704,0.6005,neutral
+DIVISLAB_Q4FY26,92,11,qa,Dr. Kiran S. Divi,8,0.1102,0.0582,0.8315,neutral
+DIVISLAB_Q4FY26,94,0,qa,Dr. Kiran S. Divi,9,0.0262,0.3951,0.5787,neutral
+DIVISLAB_Q4FY26,94,1,qa,Dr. Kiran S. Divi,14,0.0539,0.0205,0.9256,neutral
+DIVISLAB_Q4FY26,94,2,qa,Dr. Kiran S. Divi,14,0.0601,0.0255,0.9144,neutral
+DIVISLAB_Q4FY26,94,3,qa,Dr. Kiran S. Divi,23,0.0839,0.0136,0.9025,neutral
+DIVISLAB_Q4FY26,94,4,qa,Dr. Kiran S. Divi,23,0.0397,0.0184,0.9418,neutral
+DIVISLAB_Q4FY26,94,5,qa,Dr. Kiran S. Divi,92,0.5153,0.0394,0.4453,positive
+DIVISLAB_Q4FY26,98,0,qa,Nilima Prasad Divi,16,0.0321,0.1333,0.8346,neutral
+DIVISLAB_Q4FY26,98,1,qa,Nilima Prasad Divi,27,0.9244,0.0116,0.064,positive
+DIVISLAB_Q4FY26,100,0,qa,Nilima Prasad Divi,10,0.0566,0.0863,0.8572,neutral
+DIVISLAB_Q4FY26,102,0,qa,Nilima Prasad Divi,20,0.8709,0.0078,0.1213,positive
+DIVISLAB_Q4FY26,102,1,qa,Nilima Prasad Divi,28,0.0395,0.0398,0.9207,neutral
+DIVISLAB_Q4FY26,102,2,qa,Nilima Prasad Divi,8,0.0349,0.0224,0.9427,neutral
+DIVISLAB_Q4FY26,102,3,qa,Nilima Prasad Divi,25,0.0458,0.0577,0.8964,neutral
+DIVISLAB_Q4FY26,102,4,qa,Nilima Prasad Divi,7,0.0414,0.0523,0.9063,neutral
+DIVISLAB_Q4FY26,102,5,qa,Nilima Prasad Divi,4,0.0949,0.0265,0.8785,neutral
+DIVISLAB_Q4FY26,102,6,qa,Nilima Prasad Divi,3,0.1635,0.0226,0.8139,neutral
+DIVISLAB_Q4FY26,102,7,qa,Nilima Prasad Divi,10,0.0243,0.5457,0.4301,negative
+DIVISLAB_Q4FY26,102,8,qa,Nilima Prasad Divi,18,0.0877,0.029,0.8834,neutral
+DIVISLAB_Q4FY26,104,0,qa,Dr. Kiran S. Divi,11,0.0412,0.0379,0.9209,neutral
+DIVISLAB_Q4FY26,104,1,qa,Dr. Kiran S. Divi,36,0.045,0.0163,0.9387,neutral
+DIVISLAB_Q4FY26,104,2,qa,Dr. Kiran S. Divi,31,0.0394,0.0125,0.9481,neutral
+DIVISLAB_Q4FY26,104,3,qa,Dr. Kiran S. Divi,6,0.0269,0.0241,0.949,neutral
+DIVISLAB_Q4FY26,104,4,qa,Dr. Kiran S. Divi,44,0.0588,0.0783,0.8629,neutral
+DIVISLAB_Q4FY26,106,0,qa,Dr. Kiran S. Divi,14,0.1163,0.0381,0.8456,neutral
+DIVISLAB_Q4FY26,106,1,qa,Dr. Kiran S. Divi,12,0.0694,0.0172,0.9134,neutral
+DIVISLAB_Q4FY26,106,2,qa,Dr. Kiran S. Divi,24,0.865,0.0068,0.1282,positive
+DIVISLAB_Q4FY26,110,0,qa,Nilima Prasad Divi,5,0.0393,0.0606,0.9001,neutral
+DIVISLAB_Q4FY26,112,0,qa,Nilima Prasad Divi,18,0.1963,0.0122,0.7915,neutral
+DIVISLAB_Q4FY26,112,1,qa,Nilima Prasad Divi,32,0.0374,0.0526,0.91,neutral
+DIVISLAB_Q4FY26,112,2,qa,Nilima Prasad Divi,7,0.0505,0.0354,0.9141,neutral
+DIVISLAB_Q4FY26,113,0,qa,Dr. Kiran S. Divi,20,0.0624,0.0141,0.9235,neutral
+DIVISLAB_Q4FY26,113,1,qa,Dr. Kiran S. Divi,25,0.0483,0.0158,0.9359,neutral
+DIVISLAB_Q4FY26,113,2,qa,Dr. Kiran S. Divi,27,0.0276,0.1183,0.8541,neutral
+DIVISLAB_Q4FY26,113,3,qa,Dr. Kiran S. Divi,23,0.617,0.0097,0.3733,positive
+DIVISLAB_Q4FY26,115,0,qa,M. Satish Choudhury,14,0.7758,0.0102,0.214,positive
+DIVISLAB_Q4FY26,115,1,qa,M. Satish Choudhury,14,0.1127,0.0111,0.8763,neutral

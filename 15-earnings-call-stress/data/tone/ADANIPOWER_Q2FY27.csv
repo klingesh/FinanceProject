@@ -1,0 +1,269 @@
+call_id,turn,sentence,section,speaker,n_words,p_pos,p_neg,p_neu,label
+ADANIPOWER_Q2FY27,2,0,prepared,Shersingh B. Khyalia,3,0.1915,0.0207,0.7878,neutral
+ADANIPOWER_Q2FY27,2,1,prepared,Shersingh B. Khyalia,7,0.1318,0.0235,0.8447,neutral
+ADANIPOWER_Q2FY27,2,2,prepared,Shersingh B. Khyalia,6,0.2385,0.0159,0.7456,neutral
+ADANIPOWER_Q2FY27,2,3,prepared,Shersingh B. Khyalia,15,0.0294,0.018,0.9527,neutral
+ADANIPOWER_Q2FY27,2,4,prepared,Shersingh B. Khyalia,8,0.0956,0.0303,0.8741,neutral
+ADANIPOWER_Q2FY27,2,5,prepared,Shersingh B. Khyalia,10,0.1128,0.0228,0.8644,neutral
+ADANIPOWER_Q2FY27,2,6,prepared,Shersingh B. Khyalia,8,0.0463,0.0203,0.9334,neutral
+ADANIPOWER_Q2FY27,2,7,prepared,Shersingh B. Khyalia,11,0.0777,0.885,0.0373,negative
+ADANIPOWER_Q2FY27,2,8,prepared,Shersingh B. Khyalia,11,0.8745,0.0107,0.1148,positive
+ADANIPOWER_Q2FY27,2,9,prepared,Shersingh B. Khyalia,12,0.9568,0.018,0.0252,positive
+ADANIPOWER_Q2FY27,2,10,prepared,Shersingh B. Khyalia,25,0.9561,0.0182,0.0256,positive
+ADANIPOWER_Q2FY27,2,11,prepared,Shersingh B. Khyalia,16,0.7371,0.0104,0.2524,positive
+ADANIPOWER_Q2FY27,2,12,prepared,Shersingh B. Khyalia,7,0.0585,0.0131,0.9284,neutral
+ADANIPOWER_Q2FY27,2,13,prepared,Shersingh B. Khyalia,11,0.7024,0.0079,0.2897,positive
+ADANIPOWER_Q2FY27,2,14,prepared,Shersingh B. Khyalia,15,0.1193,0.012,0.8687,neutral
+ADANIPOWER_Q2FY27,2,15,prepared,Shersingh B. Khyalia,12,0.6066,0.0093,0.3841,positive
+ADANIPOWER_Q2FY27,2,16,prepared,Shersingh B. Khyalia,21,0.8214,0.1582,0.0204,positive
+ADANIPOWER_Q2FY27,2,17,prepared,Shersingh B. Khyalia,15,0.892,0.0094,0.0986,positive
+ADANIPOWER_Q2FY27,2,18,prepared,Shersingh B. Khyalia,12,0.9501,0.0237,0.0262,positive
+ADANIPOWER_Q2FY27,2,19,prepared,Shersingh B. Khyalia,9,0.2644,0.0093,0.7264,neutral
+ADANIPOWER_Q2FY27,2,20,prepared,Shersingh B. Khyalia,21,0.958,0.0144,0.0276,positive
+ADANIPOWER_Q2FY27,2,21,prepared,Shersingh B. Khyalia,13,0.9127,0.0102,0.077,positive
+ADANIPOWER_Q2FY27,2,22,prepared,Shersingh B. Khyalia,8,0.9516,0.0229,0.0255,positive
+ADANIPOWER_Q2FY27,2,23,prepared,Shersingh B. Khyalia,11,0.9565,0.0185,0.0249,positive
+ADANIPOWER_Q2FY27,2,24,prepared,Shersingh B. Khyalia,10,0.9581,0.0193,0.0226,positive
+ADANIPOWER_Q2FY27,2,25,prepared,Shersingh B. Khyalia,12,0.9512,0.0125,0.0362,positive
+ADANIPOWER_Q2FY27,2,26,prepared,Shersingh B. Khyalia,10,0.9572,0.0194,0.0234,positive
+ADANIPOWER_Q2FY27,2,27,prepared,Shersingh B. Khyalia,11,0.9549,0.0192,0.0258,positive
+ADANIPOWER_Q2FY27,2,28,prepared,Shersingh B. Khyalia,12,0.9563,0.0185,0.0252,positive
+ADANIPOWER_Q2FY27,2,29,prepared,Shersingh B. Khyalia,22,0.0314,0.0455,0.9231,neutral
+ADANIPOWER_Q2FY27,2,30,prepared,Shersingh B. Khyalia,16,0.8753,0.012,0.1127,positive
+ADANIPOWER_Q2FY27,2,31,prepared,Shersingh B. Khyalia,10,0.9379,0.0128,0.0493,positive
+ADANIPOWER_Q2FY27,2,32,prepared,Shersingh B. Khyalia,18,0.9462,0.0128,0.0409,positive
+ADANIPOWER_Q2FY27,2,33,prepared,Shersingh B. Khyalia,21,0.9142,0.0102,0.0756,positive
+ADANIPOWER_Q2FY27,2,34,prepared,Shersingh B. Khyalia,11,0.0709,0.0101,0.919,neutral
+ADANIPOWER_Q2FY27,2,35,prepared,Shersingh B. Khyalia,15,0.7853,0.0068,0.2079,positive
+ADANIPOWER_Q2FY27,2,36,prepared,Shersingh B. Khyalia,15,0.8498,0.0094,0.1408,positive
+ADANIPOWER_Q2FY27,2,37,prepared,Shersingh B. Khyalia,15,0.527,0.0076,0.4654,positive
+ADANIPOWER_Q2FY27,2,38,prepared,Shersingh B. Khyalia,14,0.8753,0.0065,0.1182,positive
+ADANIPOWER_Q2FY27,2,39,prepared,Shersingh B. Khyalia,17,0.9197,0.0121,0.0682,positive
+ADANIPOWER_Q2FY27,2,40,prepared,Shersingh B. Khyalia,10,0.1474,0.0073,0.8453,neutral
+ADANIPOWER_Q2FY27,2,41,prepared,Shersingh B. Khyalia,14,0.3495,0.0096,0.6409,neutral
+ADANIPOWER_Q2FY27,2,42,prepared,Shersingh B. Khyalia,12,0.9208,0.0111,0.0681,positive
+ADANIPOWER_Q2FY27,2,43,prepared,Shersingh B. Khyalia,13,0.3214,0.0074,0.6712,neutral
+ADANIPOWER_Q2FY27,2,44,prepared,Shersingh B. Khyalia,5,0.0455,0.0139,0.9406,neutral
+ADANIPOWER_Q2FY27,2,45,prepared,Shersingh B. Khyalia,10,0.0345,0.0149,0.9506,neutral
+ADANIPOWER_Q2FY27,2,46,prepared,Shersingh B. Khyalia,12,0.3114,0.0089,0.6797,neutral
+ADANIPOWER_Q2FY27,2,47,prepared,Shersingh B. Khyalia,9,0.039,0.0147,0.9463,neutral
+ADANIPOWER_Q2FY27,2,48,prepared,Shersingh B. Khyalia,13,0.0589,0.0143,0.9268,neutral
+ADANIPOWER_Q2FY27,2,49,prepared,Shersingh B. Khyalia,18,0.4614,0.0084,0.5302,neutral
+ADANIPOWER_Q2FY27,2,50,prepared,Shersingh B. Khyalia,17,0.8146,0.0064,0.179,positive
+ADANIPOWER_Q2FY27,2,51,prepared,Shersingh B. Khyalia,14,0.3562,0.0097,0.634,neutral
+ADANIPOWER_Q2FY27,2,52,prepared,Shersingh B. Khyalia,15,0.8536,0.006,0.1405,positive
+ADANIPOWER_Q2FY27,2,53,prepared,Shersingh B. Khyalia,14,0.8209,0.0071,0.172,positive
+ADANIPOWER_Q2FY27,2,54,prepared,Shersingh B. Khyalia,9,0.0788,0.0149,0.9064,neutral
+ADANIPOWER_Q2FY27,2,55,prepared,Shersingh B. Khyalia,7,0.0272,0.0225,0.9503,neutral
+ADANIPOWER_Q2FY27,2,56,prepared,Shersingh B. Khyalia,4,0.0583,0.024,0.9177,neutral
+ADANIPOWER_Q2FY27,3,0,prepared,Dilip Jha,7,0.1968,0.0202,0.783,neutral
+ADANIPOWER_Q2FY27,3,1,prepared,Dilip Jha,14,0.0938,0.0301,0.876,neutral
+ADANIPOWER_Q2FY27,3,2,prepared,Dilip Jha,15,0.0619,0.0128,0.9253,neutral
+ADANIPOWER_Q2FY27,3,3,prepared,Dilip Jha,23,0.64,0.3237,0.0363,positive
+ADANIPOWER_Q2FY27,3,4,prepared,Dilip Jha,12,0.9462,0.0141,0.0397,positive
+ADANIPOWER_Q2FY27,3,5,prepared,Dilip Jha,26,0.9416,0.0412,0.0172,positive
+ADANIPOWER_Q2FY27,3,6,prepared,Dilip Jha,10,0.689,0.2867,0.0243,positive
+ADANIPOWER_Q2FY27,3,7,prepared,Dilip Jha,25,0.9553,0.0267,0.018,positive
+ADANIPOWER_Q2FY27,3,8,prepared,Dilip Jha,9,0.9557,0.018,0.0263,positive
+ADANIPOWER_Q2FY27,3,9,prepared,Dilip Jha,18,0.9569,0.0183,0.0248,positive
+ADANIPOWER_Q2FY27,3,10,prepared,Dilip Jha,15,0.9095,0.0156,0.0748,positive
+ADANIPOWER_Q2FY27,3,11,prepared,Dilip Jha,21,0.9621,0.0183,0.0196,positive
+ADANIPOWER_Q2FY27,3,12,prepared,Dilip Jha,18,0.0101,0.9712,0.0187,negative
+ADANIPOWER_Q2FY27,3,13,prepared,Dilip Jha,14,0.9553,0.0223,0.0224,positive
+ADANIPOWER_Q2FY27,3,14,prepared,Dilip Jha,16,0.9572,0.0168,0.026,positive
+ADANIPOWER_Q2FY27,3,15,prepared,Dilip Jha,5,0.9465,0.0237,0.0298,positive
+ADANIPOWER_Q2FY27,3,16,prepared,Dilip Jha,5,0.0326,0.0301,0.9373,neutral
+ADANIPOWER_Q2FY27,3,17,prepared,Dilip Jha,16,0.9568,0.0147,0.0285,positive
+ADANIPOWER_Q2FY27,3,18,prepared,Dilip Jha,6,0.1233,0.0274,0.8493,neutral
+ADANIPOWER_Q2FY27,3,19,prepared,Dilip Jha,4,0.7487,0.0975,0.1538,positive
+ADANIPOWER_Q2FY27,3,20,prepared,Dilip Jha,5,0.0389,0.0574,0.9037,neutral
+ADANIPOWER_Q2FY27,3,21,prepared,Dilip Jha,14,0.9058,0.0211,0.0732,positive
+ADANIPOWER_Q2FY27,3,22,prepared,Dilip Jha,14,0.8236,0.0277,0.1487,positive
+ADANIPOWER_Q2FY27,3,23,prepared,Dilip Jha,42,0.2056,0.7707,0.0237,negative
+ADANIPOWER_Q2FY27,3,24,prepared,Dilip Jha,13,0.0907,0.0198,0.8895,neutral
+ADANIPOWER_Q2FY27,3,25,prepared,Dilip Jha,9,0.0281,0.039,0.9329,neutral
+ADANIPOWER_Q2FY27,3,26,prepared,Dilip Jha,8,0.0812,0.0102,0.9087,neutral
+ADANIPOWER_Q2FY27,3,27,prepared,Dilip Jha,21,0.9555,0.025,0.0195,positive
+ADANIPOWER_Q2FY27,3,28,prepared,Dilip Jha,20,0.953,0.0162,0.0308,positive
+ADANIPOWER_Q2FY27,3,29,prepared,Dilip Jha,13,0.9393,0.0152,0.0455,positive
+ADANIPOWER_Q2FY27,3,30,prepared,Dilip Jha,21,0.1153,0.8684,0.0163,negative
+ADANIPOWER_Q2FY27,3,31,prepared,Dilip Jha,10,0.9563,0.0173,0.0264,positive
+ADANIPOWER_Q2FY27,3,32,prepared,Dilip Jha,19,0.9577,0.0186,0.0237,positive
+ADANIPOWER_Q2FY27,3,33,prepared,Dilip Jha,28,0.0288,0.96,0.0112,negative
+ADANIPOWER_Q2FY27,3,34,prepared,Dilip Jha,8,0.0269,0.0829,0.8902,neutral
+ADANIPOWER_Q2FY27,3,35,prepared,Dilip Jha,21,0.9504,0.0263,0.0233,positive
+ADANIPOWER_Q2FY27,3,36,prepared,Dilip Jha,10,0.9524,0.018,0.0296,positive
+ADANIPOWER_Q2FY27,3,37,prepared,Dilip Jha,28,0.803,0.1028,0.0942,positive
+ADANIPOWER_Q2FY27,3,38,prepared,Dilip Jha,26,0.9489,0.0344,0.0167,positive
+ADANIPOWER_Q2FY27,3,39,prepared,Dilip Jha,18,0.9082,0.048,0.0438,positive
+ADANIPOWER_Q2FY27,3,40,prepared,Dilip Jha,8,0.2863,0.0128,0.7009,neutral
+ADANIPOWER_Q2FY27,3,41,prepared,Dilip Jha,8,0.0687,0.0263,0.905,neutral
+ADANIPOWER_Q2FY27,3,42,prepared,Dilip Jha,9,0.0473,0.0127,0.94,neutral
+ADANIPOWER_Q2FY27,3,43,prepared,Dilip Jha,17,0.0339,0.019,0.9471,neutral
+ADANIPOWER_Q2FY27,3,44,prepared,Dilip Jha,19,0.326,0.6513,0.0227,negative
+ADANIPOWER_Q2FY27,3,45,prepared,Dilip Jha,20,0.3184,0.6581,0.0235,negative
+ADANIPOWER_Q2FY27,3,46,prepared,Dilip Jha,19,0.0179,0.8207,0.1614,negative
+ADANIPOWER_Q2FY27,3,47,prepared,Dilip Jha,25,0.9319,0.0118,0.0563,positive
+ADANIPOWER_Q2FY27,3,48,prepared,Dilip Jha,25,0.9463,0.0122,0.0415,positive
+ADANIPOWER_Q2FY27,3,49,prepared,Dilip Jha,13,0.9513,0.0223,0.0263,positive
+ADANIPOWER_Q2FY27,3,50,prepared,Dilip Jha,15,0.957,0.0149,0.0281,positive
+ADANIPOWER_Q2FY27,3,51,prepared,Dilip Jha,16,0.9553,0.0165,0.0282,positive
+ADANIPOWER_Q2FY27,3,52,prepared,Dilip Jha,8,0.931,0.0122,0.0568,positive
+ADANIPOWER_Q2FY27,3,53,prepared,Dilip Jha,20,0.9596,0.0134,0.027,positive
+ADANIPOWER_Q2FY27,3,54,prepared,Dilip Jha,16,0.8778,0.0089,0.1133,positive
+ADANIPOWER_Q2FY27,3,55,prepared,Dilip Jha,8,0.7358,0.014,0.2502,positive
+ADANIPOWER_Q2FY27,3,56,prepared,Dilip Jha,10,0.0629,0.0185,0.9186,neutral
+ADANIPOWER_Q2FY27,6,0,qa,Shersingh B. Khyalia,15,0.0214,0.0719,0.9067,neutral
+ADANIPOWER_Q2FY27,6,1,qa,Shersingh B. Khyalia,19,0.6432,0.0114,0.3453,positive
+ADANIPOWER_Q2FY27,6,2,qa,Shersingh B. Khyalia,20,0.8646,0.0262,0.1093,positive
+ADANIPOWER_Q2FY27,6,3,qa,Shersingh B. Khyalia,32,0.0466,0.0164,0.9371,neutral
+ADANIPOWER_Q2FY27,6,4,qa,Shersingh B. Khyalia,14,0.1112,0.3655,0.5232,neutral
+ADANIPOWER_Q2FY27,6,5,qa,Shersingh B. Khyalia,14,0.4313,0.0637,0.505,neutral
+ADANIPOWER_Q2FY27,6,6,qa,Shersingh B. Khyalia,30,0.4245,0.5486,0.027,negative
+ADANIPOWER_Q2FY27,6,7,qa,Shersingh B. Khyalia,45,0.1203,0.715,0.1647,negative
+ADANIPOWER_Q2FY27,8,0,qa,Shersingh B. Khyalia,21,0.0431,0.0274,0.9296,neutral
+ADANIPOWER_Q2FY27,8,1,qa,Shersingh B. Khyalia,18,0.0394,0.0341,0.9265,neutral
+ADANIPOWER_Q2FY27,8,2,qa,Shersingh B. Khyalia,21,0.0588,0.9058,0.0354,negative
+ADANIPOWER_Q2FY27,8,3,qa,Shersingh B. Khyalia,15,0.9167,0.0123,0.071,positive
+ADANIPOWER_Q2FY27,8,4,qa,Shersingh B. Khyalia,33,0.044,0.3388,0.6172,neutral
+ADANIPOWER_Q2FY27,8,5,qa,Shersingh B. Khyalia,9,0.1806,0.1228,0.6966,neutral
+ADANIPOWER_Q2FY27,8,6,qa,Shersingh B. Khyalia,6,0.0856,0.0326,0.8818,neutral
+ADANIPOWER_Q2FY27,10,0,qa,Shersingh B. Khyalia,19,0.1088,0.0113,0.8799,neutral
+ADANIPOWER_Q2FY27,10,1,qa,Shersingh B. Khyalia,14,0.058,0.056,0.886,neutral
+ADANIPOWER_Q2FY27,10,2,qa,Shersingh B. Khyalia,9,0.0716,0.0375,0.891,neutral
+ADANIPOWER_Q2FY27,12,0,qa,Shersingh B. Khyalia,9,0.0737,0.0122,0.914,neutral
+ADANIPOWER_Q2FY27,12,1,qa,Shersingh B. Khyalia,18,0.0333,0.0148,0.9519,neutral
+ADANIPOWER_Q2FY27,12,2,qa,Shersingh B. Khyalia,17,0.5633,0.0086,0.4281,positive
+ADANIPOWER_Q2FY27,12,3,qa,Shersingh B. Khyalia,23,0.0577,0.0252,0.9171,neutral
+ADANIPOWER_Q2FY27,15,0,qa,Shersingh B. Khyalia,13,0.7846,0.0107,0.2047,positive
+ADANIPOWER_Q2FY27,15,1,qa,Shersingh B. Khyalia,9,0.0305,0.0383,0.9312,neutral
+ADANIPOWER_Q2FY27,15,2,qa,Shersingh B. Khyalia,24,0.8215,0.0113,0.1672,positive
+ADANIPOWER_Q2FY27,15,3,qa,Shersingh B. Khyalia,6,0.531,0.0137,0.4554,positive
+ADANIPOWER_Q2FY27,15,4,qa,Shersingh B. Khyalia,13,0.3501,0.0233,0.6266,neutral
+ADANIPOWER_Q2FY27,15,5,qa,Shersingh B. Khyalia,11,0.0208,0.6675,0.3117,negative
+ADANIPOWER_Q2FY27,15,6,qa,Shersingh B. Khyalia,26,0.9465,0.025,0.0284,positive
+ADANIPOWER_Q2FY27,15,7,qa,Shersingh B. Khyalia,17,0.0702,0.1729,0.7569,neutral
+ADANIPOWER_Q2FY27,15,8,qa,Shersingh B. Khyalia,19,0.0249,0.0634,0.9117,neutral
+ADANIPOWER_Q2FY27,15,9,qa,Shersingh B. Khyalia,18,0.0996,0.0093,0.8911,neutral
+ADANIPOWER_Q2FY27,15,10,qa,Shersingh B. Khyalia,19,0.5197,0.0139,0.4665,positive
+ADANIPOWER_Q2FY27,17,0,qa,Dilip Jha,15,0.3313,0.6226,0.0461,negative
+ADANIPOWER_Q2FY27,17,1,qa,Dilip Jha,21,0.0222,0.9451,0.0327,negative
+ADANIPOWER_Q2FY27,17,2,qa,Dilip Jha,32,0.2883,0.5854,0.1263,negative
+ADANIPOWER_Q2FY27,22,0,qa,Shersingh B. Khyalia,7,0.0396,0.0347,0.9257,neutral
+ADANIPOWER_Q2FY27,22,1,qa,Shersingh B. Khyalia,10,0.0448,0.0148,0.9404,neutral
+ADANIPOWER_Q2FY27,22,2,qa,Shersingh B. Khyalia,7,0.0245,0.0437,0.9318,neutral
+ADANIPOWER_Q2FY27,24,0,qa,Shersingh B. Khyalia,21,0.0491,0.0147,0.9362,neutral
+ADANIPOWER_Q2FY27,24,1,qa,Shersingh B. Khyalia,27,0.0211,0.3223,0.6565,neutral
+ADANIPOWER_Q2FY27,24,2,qa,Shersingh B. Khyalia,10,0.0358,0.0376,0.9266,neutral
+ADANIPOWER_Q2FY27,24,3,qa,Shersingh B. Khyalia,11,0.0316,0.0281,0.9404,neutral
+ADANIPOWER_Q2FY27,24,4,qa,Shersingh B. Khyalia,7,0.447,0.0147,0.5383,neutral
+ADANIPOWER_Q2FY27,24,5,qa,Shersingh B. Khyalia,21,0.0419,0.0162,0.9419,neutral
+ADANIPOWER_Q2FY27,24,6,qa,Shersingh B. Khyalia,12,0.0685,0.8608,0.0707,negative
+ADANIPOWER_Q2FY27,28,0,qa,Shersingh B. Khyalia,16,0.2071,0.0087,0.7841,neutral
+ADANIPOWER_Q2FY27,28,1,qa,Shersingh B. Khyalia,32,0.4206,0.5175,0.0619,negative
+ADANIPOWER_Q2FY27,28,2,qa,Shersingh B. Khyalia,7,0.1339,0.0149,0.8512,neutral
+ADANIPOWER_Q2FY27,30,0,qa,Shersingh B. Khyalia,18,0.1224,0.0074,0.8702,neutral
+ADANIPOWER_Q2FY27,30,1,qa,Shersingh B. Khyalia,11,0.0587,0.01,0.9313,neutral
+ADANIPOWER_Q2FY27,30,2,qa,Shersingh B. Khyalia,19,0.9289,0.0124,0.0587,positive
+ADANIPOWER_Q2FY27,30,3,qa,Shersingh B. Khyalia,27,0.8929,0.0093,0.0978,positive
+ADANIPOWER_Q2FY27,30,4,qa,Shersingh B. Khyalia,14,0.7589,0.0081,0.233,positive
+ADANIPOWER_Q2FY27,32,0,qa,Nishit Dave,34,0.0279,0.0446,0.9274,neutral
+ADANIPOWER_Q2FY27,32,1,qa,Nishit Dave,33,0.0449,0.0759,0.8791,neutral
+ADANIPOWER_Q2FY27,32,2,qa,Nishit Dave,18,0.0789,0.0214,0.8997,neutral
+ADANIPOWER_Q2FY27,32,3,qa,Nishit Dave,28,0.7921,0.0177,0.1902,positive
+ADANIPOWER_Q2FY27,32,4,qa,Nishit Dave,21,0.0441,0.0327,0.9232,neutral
+ADANIPOWER_Q2FY27,32,5,qa,Nishit Dave,10,0.0481,0.0242,0.9277,neutral
+ADANIPOWER_Q2FY27,32,6,qa,Nishit Dave,16,0.1868,0.4875,0.3257,negative
+ADANIPOWER_Q2FY27,32,7,qa,Nishit Dave,16,0.0423,0.0263,0.9314,neutral
+ADANIPOWER_Q2FY27,32,8,qa,Nishit Dave,6,0.1163,0.0231,0.8605,neutral
+ADANIPOWER_Q2FY27,32,9,qa,Nishit Dave,12,0.1999,0.0277,0.7724,neutral
+ADANIPOWER_Q2FY27,35,0,qa,Shersingh B. Khyalia,13,0.0307,0.1495,0.8198,neutral
+ADANIPOWER_Q2FY27,35,1,qa,Shersingh B. Khyalia,15,0.0743,0.0156,0.9101,neutral
+ADANIPOWER_Q2FY27,35,2,qa,Shersingh B. Khyalia,17,0.1253,0.0129,0.8618,neutral
+ADANIPOWER_Q2FY27,35,3,qa,Shersingh B. Khyalia,26,0.0952,0.0191,0.8857,neutral
+ADANIPOWER_Q2FY27,35,4,qa,Shersingh B. Khyalia,14,0.2031,0.0848,0.7121,neutral
+ADANIPOWER_Q2FY27,35,5,qa,Shersingh B. Khyalia,23,0.0962,0.0148,0.889,neutral
+ADANIPOWER_Q2FY27,37,0,qa,Shersingh B. Khyalia,4,0.0325,0.0212,0.9463,neutral
+ADANIPOWER_Q2FY27,39,0,qa,Shersingh B. Khyalia,41,0.0293,0.1859,0.7848,neutral
+ADANIPOWER_Q2FY27,39,1,qa,Shersingh B. Khyalia,13,0.3623,0.0295,0.6082,neutral
+ADANIPOWER_Q2FY27,39,2,qa,Shersingh B. Khyalia,34,0.0349,0.4413,0.5238,neutral
+ADANIPOWER_Q2FY27,39,3,qa,Shersingh B. Khyalia,13,0.1083,0.0134,0.8783,neutral
+ADANIPOWER_Q2FY27,41,0,qa,Shersingh B. Khyalia,7,0.0498,0.0916,0.8586,neutral
+ADANIPOWER_Q2FY27,41,1,qa,Shersingh B. Khyalia,43,0.163,0.0581,0.7789,neutral
+ADANIPOWER_Q2FY27,41,2,qa,Shersingh B. Khyalia,23,0.0294,0.0737,0.8969,neutral
+ADANIPOWER_Q2FY27,41,3,qa,Shersingh B. Khyalia,32,0.0715,0.0385,0.8899,neutral
+ADANIPOWER_Q2FY27,41,4,qa,Shersingh B. Khyalia,11,0.0439,0.0364,0.9197,neutral
+ADANIPOWER_Q2FY27,44,0,qa,Nishit Dave,19,0.8354,0.0104,0.1541,positive
+ADANIPOWER_Q2FY27,44,1,qa,Nishit Dave,22,0.0518,0.1488,0.7994,neutral
+ADANIPOWER_Q2FY27,44,2,qa,Nishit Dave,10,0.8478,0.0083,0.1438,positive
+ADANIPOWER_Q2FY27,44,3,qa,Nishit Dave,4,0.0432,0.0644,0.8924,neutral
+ADANIPOWER_Q2FY27,44,4,qa,Nishit Dave,18,0.3277,0.0142,0.6581,neutral
+ADANIPOWER_Q2FY27,44,5,qa,Nishit Dave,25,0.9429,0.0124,0.0447,positive
+ADANIPOWER_Q2FY27,44,6,qa,Nishit Dave,26,0.9575,0.0142,0.0283,positive
+ADANIPOWER_Q2FY27,44,7,qa,Nishit Dave,16,0.6365,0.0151,0.3484,positive
+ADANIPOWER_Q2FY27,44,8,qa,Nishit Dave,46,0.792,0.0075,0.2005,positive
+ADANIPOWER_Q2FY27,44,9,qa,Nishit Dave,7,0.1012,0.0093,0.8895,neutral
+ADANIPOWER_Q2FY27,44,10,qa,Nishit Dave,9,0.0306,0.0205,0.9489,neutral
+ADANIPOWER_Q2FY27,44,11,qa,Nishit Dave,14,0.2058,0.0076,0.7866,neutral
+ADANIPOWER_Q2FY27,44,12,qa,Nishit Dave,14,0.8879,0.0885,0.0236,positive
+ADANIPOWER_Q2FY27,44,13,qa,Nishit Dave,22,0.9575,0.0173,0.0252,positive
+ADANIPOWER_Q2FY27,46,0,qa,Nishit Dave,17,0.065,0.0117,0.9233,neutral
+ADANIPOWER_Q2FY27,46,1,qa,Nishit Dave,9,0.0915,0.0212,0.8874,neutral
+ADANIPOWER_Q2FY27,48,0,qa,Nishit Dave,15,0.1297,0.0089,0.8614,neutral
+ADANIPOWER_Q2FY27,48,1,qa,Nishit Dave,9,0.396,0.0108,0.5933,neutral
+ADANIPOWER_Q2FY27,48,2,qa,Nishit Dave,9,0.4521,0.0096,0.5383,neutral
+ADANIPOWER_Q2FY27,48,3,qa,Nishit Dave,14,0.1106,0.0096,0.8798,neutral
+ADANIPOWER_Q2FY27,51,0,qa,Nishit Dave,13,0.0282,0.0384,0.9334,neutral
+ADANIPOWER_Q2FY27,51,1,qa,Nishit Dave,19,0.6104,0.327,0.0626,positive
+ADANIPOWER_Q2FY27,51,2,qa,Nishit Dave,7,0.9579,0.0193,0.0228,positive
+ADANIPOWER_Q2FY27,51,3,qa,Nishit Dave,16,0.9626,0.0155,0.022,positive
+ADANIPOWER_Q2FY27,51,4,qa,Nishit Dave,25,0.9305,0.0107,0.0588,positive
+ADANIPOWER_Q2FY27,51,5,qa,Nishit Dave,38,0.8624,0.0093,0.1283,positive
+ADANIPOWER_Q2FY27,54,0,qa,Shersingh B. Khyalia,20,0.057,0.0104,0.9326,neutral
+ADANIPOWER_Q2FY27,54,1,qa,Shersingh B. Khyalia,14,0.0408,0.0163,0.9429,neutral
+ADANIPOWER_Q2FY27,54,2,qa,Shersingh B. Khyalia,21,0.043,0.0176,0.9394,neutral
+ADANIPOWER_Q2FY27,54,3,qa,Shersingh B. Khyalia,12,0.0321,0.0202,0.9477,neutral
+ADANIPOWER_Q2FY27,54,4,qa,Shersingh B. Khyalia,16,0.2192,0.0075,0.7733,neutral
+ADANIPOWER_Q2FY27,54,5,qa,Shersingh B. Khyalia,28,0.0475,0.0148,0.9376,neutral
+ADANIPOWER_Q2FY27,56,0,qa,Shersingh B. Khyalia,11,0.0462,0.0233,0.9305,neutral
+ADANIPOWER_Q2FY27,56,1,qa,Shersingh B. Khyalia,24,0.0696,0.0147,0.9157,neutral
+ADANIPOWER_Q2FY27,59,0,qa,Shersingh B. Khyalia,8,0.0618,0.0192,0.9189,neutral
+ADANIPOWER_Q2FY27,61,0,qa,Shersingh B. Khyalia,6,0.0224,0.0268,0.9508,neutral
+ADANIPOWER_Q2FY27,63,0,qa,Shersingh B. Khyalia,7,0.0943,0.1831,0.7227,neutral
+ADANIPOWER_Q2FY27,65,0,qa,Shersingh B. Khyalia,21,0.0592,0.0142,0.9266,neutral
+ADANIPOWER_Q2FY27,65,1,qa,Shersingh B. Khyalia,10,0.1196,0.0116,0.8687,neutral
+ADANIPOWER_Q2FY27,68,0,qa,Dilip Jha,11,0.6155,0.337,0.0475,positive
+ADANIPOWER_Q2FY27,68,1,qa,Dilip Jha,20,0.0555,0.1507,0.7939,neutral
+ADANIPOWER_Q2FY27,68,2,qa,Dilip Jha,17,0.0574,0.8095,0.1331,negative
+ADANIPOWER_Q2FY27,68,3,qa,Dilip Jha,29,0.887,0.0718,0.0412,positive
+ADANIPOWER_Q2FY27,68,4,qa,Dilip Jha,22,0.8126,0.0134,0.174,positive
+ADANIPOWER_Q2FY27,68,5,qa,Dilip Jha,8,0.1002,0.6856,0.2142,negative
+ADANIPOWER_Q2FY27,68,6,qa,Dilip Jha,19,0.0524,0.0263,0.9213,neutral
+ADANIPOWER_Q2FY27,68,7,qa,Dilip Jha,19,0.9349,0.016,0.0492,positive
+ADANIPOWER_Q2FY27,68,8,qa,Dilip Jha,19,0.7216,0.0108,0.2676,positive
+ADANIPOWER_Q2FY27,68,9,qa,Dilip Jha,16,0.7597,0.0186,0.2218,positive
+ADANIPOWER_Q2FY27,70,0,qa,Dilip Jha,21,0.9559,0.0163,0.0278,positive
+ADANIPOWER_Q2FY27,70,1,qa,Dilip Jha,10,0.944,0.015,0.041,positive
+ADANIPOWER_Q2FY27,70,2,qa,Dilip Jha,27,0.9433,0.0257,0.0309,positive
+ADANIPOWER_Q2FY27,70,3,qa,Dilip Jha,23,0.9074,0.0156,0.077,positive
+ADANIPOWER_Q2FY27,73,0,qa,Shersingh B. Khyalia,9,0.071,0.0365,0.8925,neutral
+ADANIPOWER_Q2FY27,73,1,qa,Shersingh B. Khyalia,24,0.5994,0.0114,0.3892,positive
+ADANIPOWER_Q2FY27,73,2,qa,Shersingh B. Khyalia,16,0.9189,0.0099,0.0712,positive
+ADANIPOWER_Q2FY27,73,3,qa,Shersingh B. Khyalia,21,0.4099,0.01,0.5801,neutral
+ADANIPOWER_Q2FY27,73,4,qa,Shersingh B. Khyalia,11,0.087,0.016,0.8971,neutral
+ADANIPOWER_Q2FY27,73,5,qa,Shersingh B. Khyalia,19,0.0292,0.0462,0.9247,neutral
+ADANIPOWER_Q2FY27,75,0,qa,Shersingh B. Khyalia,63,0.3948,0.0121,0.5931,neutral
+ADANIPOWER_Q2FY27,76,0,qa,Dilip Jha,21,0.3473,0.0084,0.6443,neutral
+ADANIPOWER_Q2FY27,76,1,qa,Dilip Jha,7,0.9401,0.014,0.0459,positive
+ADANIPOWER_Q2FY27,76,2,qa,Dilip Jha,11,0.6778,0.0093,0.3128,positive
+ADANIPOWER_Q2FY27,76,3,qa,Dilip Jha,6,0.4319,0.0091,0.559,neutral
+ADANIPOWER_Q2FY27,76,4,qa,Dilip Jha,21,0.2465,0.0078,0.7457,neutral
+ADANIPOWER_Q2FY27,78,0,qa,Dilip Jha,17,0.0933,0.0138,0.8929,neutral
+ADANIPOWER_Q2FY27,80,0,qa,Nishit Dave,7,0.1211,0.0274,0.8515,neutral
+ADANIPOWER_Q2FY27,80,1,qa,Nishit Dave,10,0.1772,0.2095,0.6133,neutral
+ADANIPOWER_Q2FY27,82,0,qa,Shersingh B. Khyalia,39,0.0275,0.3075,0.665,neutral
+ADANIPOWER_Q2FY27,82,1,qa,Shersingh B. Khyalia,36,0.3704,0.0111,0.6186,neutral
+ADANIPOWER_Q2FY27,85,0,qa,Dilip Jha,13,0.7997,0.0111,0.1892,positive
+ADANIPOWER_Q2FY27,85,1,qa,Dilip Jha,28,0.8065,0.0097,0.1838,positive
+ADANIPOWER_Q2FY27,85,2,qa,Dilip Jha,5,0.2714,0.0156,0.713,neutral
+ADANIPOWER_Q2FY27,85,3,qa,Dilip Jha,4,0.1311,0.0332,0.8356,neutral

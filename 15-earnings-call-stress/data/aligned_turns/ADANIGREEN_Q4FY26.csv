@@ -1,0 +1,98 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,103,105,100,0.0,43.87,104
+1,Sudhanshu Bansal,host,,prepared,False,167,168,161,45.71,103.02,170
+2,Sagar Adani,management,Executive Director – Adani Green Energy Limited,prepared,False,571,581,561,107.74,411.67,588
+3,Moderator,moderator,,qa,False,12,12,11,414.53,442.05,72
+4,Manish Somaiya,analyst,,qa,False,80,80,73,447.98,487.81,80
+5,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,307,307,301,489.4,599.1,307
+6,Manish Somaiya,analyst,,qa,False,30,30,28,600.62,614.06,29
+7,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,129,130,115,615.72,666.68,124
+8,Manish Somaiya,analyst,,qa,False,21,21,20,667.6,673.99,20
+9,Manish Somaiya,analyst,,qa,False,8,8,8,674.23,678.67,8
+10,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,119,118,109,678.67,722.95,117
+11,Manish Somaiya,analyst,,qa,False,52,53,48,726.0,748.35,51
+12,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,183,188,177,755.39,840.92,187
+13,Moderator,moderator,,qa,False,13,13,1,,,0
+14,Mohit Kumar,analyst,,qa,False,47,48,4,851.85,891.94,33
+15,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,108,108,99,893.51,931.11,108
+16,Mohit Kumar,analyst,,qa,False,74,75,60,932.48,966.57,70
+17,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,475,482,470,968.34,1156.26,495
+18,Mohit Kumar,analyst,,qa,False,42,42,37,1157.56,1170.98,37
+19,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,171,172,151,1185.76,1246.29,171
+20,Moderator,moderator,,qa,False,12,12,11,1253.84,1257.42,11
+21,Nikhil Nigania,analyst,,qa,False,79,81,72,1263.49,1291.54,83
+22,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,193,195,174,1295.27,1361.67,182
+23,Nikhil Nigania,analyst,,qa,False,49,49,47,1364.74,1379.08,48
+24,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,212,213,204,1380.11,1451.35,211
+25,Nikhil Nigania,analyst,,qa,False,46,46,45,1453.49,1466.71,47
+26,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,119,120,118,1467.39,1510.01,119
+27,Nikhil Nigania,analyst,,qa,False,53,53,53,1512.24,1533.25,55
+28,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,69,69,68,1534.21,1557.83,68
+29,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,53,53,50,1562.6,1580.58,51
+30,Nikhil Nigania,analyst,,qa,False,37,37,37,1582.9,1594.4,37
+31,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,379,380,372,1595.58,1735.16,380
+32,Nikhil Nigania,analyst,,qa,False,60,60,58,1737.36,1759.87,73
+33,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,369,374,361,1762.74,1899.35,378
+34,Moderator,moderator,,qa,False,13,13,12,1908.41,1912.91,13
+35,Pritesh Chheda,analyst,,qa,False,82,83,60,1916.13,1955.29,103
+36,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,360,361,339,1956.56,2100.12,395
+37,Pritesh Chheda,analyst,,qa,False,13,13,3,2113.51,2115.89,5
+38,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,17,17,17,2116.55,2121.81,17
+39,Moderator,moderator,,qa,False,13,13,13,2130.43,2135.03,13
+40,Bhavik Shah,analyst,,qa,False,66,66,56,2138.1,2159.92,70
+41,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,28,28,22,2160.86,2168.0,25
+42,Bhavik Shah,analyst,,qa,False,29,29,28,2168.78,2179.88,33
+43,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,7,7,7,2181.1,2184.1,7
+44,Bhavik Shah,analyst,,qa,False,51,51,48,2186.14,2203.16,52
+45,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,49,49,46,2205.33,2229.75,52
+46,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,70,70,61,2232.89,2258.55,70
+47,Bhavik Shah,analyst,,qa,False,22,22,21,2259.58,2265.0,22
+48,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,46,46,46,2266.34,2282.87,46
+49,Moderator,moderator,,qa,False,15,15,14,2290.63,2296.15,15
+50,Sabri Hazarika,analyst,,qa,False,50,50,50,2298.47,2316.76,51
+51,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,10,10,10,2317.9,2319.52,10
+52,Sabri Hazarika,analyst,,qa,False,32,32,31,2320.28,2330.66,34
+53,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,3,3,3,2331.33,2332.21,3
+54,Sabri Hazarika,analyst,,qa,False,52,52,52,2332.89,2354.45,59
+55,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,167,167,165,2355.6,2421.15,170
+56,Sabri Hazarika,analyst,,qa,False,80,80,74,2421.29,2447.95,82
+57,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,7,7,7,2449.63,2452.05,7
+58,Sabri Hazarika,analyst,,qa,False,4,4,3,2452.95,2455.9,3
+59,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,135,135,133,2457.29,2510.54,142
+60,Sabri Hazarika,analyst,,qa,False,21,21,17,2511.11,2516.47,21
+61,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,16,16,14,2517.35,2524.51,17
+62,Sabri Hazarika,analyst,,qa,False,6,6,6,2525.45,2526.65,6
+63,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,5,5,4,2526.67,2527.91,7
+64,Moderator,moderator,,qa,False,12,12,12,2529.67,2539.09,18
+65,Nikhil Abhyankar,analyst,,qa,False,44,44,40,2543.14,2557.51,45
+66,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,45,45,45,2557.81,2575.27,45
+67,Nikhil Abhyankar,analyst,,qa,False,26,26,26,2575.9,2588.82,30
+68,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,304,306,298,2588.86,2707.96,310
+69,Moderator,moderator,,qa,False,12,12,12,2717.27,2721.83,12
+70,Anuj Upadhyay,analyst,,qa,False,96,98,91,2728.61,2762.72,93
+71,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,208,208,205,2763.65,2834.22,211
+72,Anuj Upadhyay,analyst,,qa,False,39,41,37,2836.39,2849.99,44
+73,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,44,44,44,2852.01,2866.19,46
+74,Moderator,moderator,,qa,False,11,11,11,2874.4,2878.2,11
+75,Puneet,analyst,,qa,False,101,104,102,2884.84,2920.88,103
+76,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,143,143,134,2921.65,2969.86,142
+77,Puneet,analyst,,qa,False,14,14,14,2970.69,2974.47,14
+78,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,93,93,82,2995.81,3048.91,109
+79,Puneet,analyst,,qa,False,30,30,27,3049.62,3063.44,32
+80,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,118,118,115,3064.58,3108.08,117
+81,Puneet,analyst,,qa,False,21,21,21,3108.64,3114.88,21
+82,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,8,10,6,3115.9,3117.78,6
+83,Puneet,analyst,,qa,False,44,44,36,3119.48,3132.68,46
+84,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,4,4,3,3133.34,3134.34,5
+85,Puneet,analyst,,qa,False,71,71,67,3135.15,3166.45,78
+86,Saurabh Shah,management,Chief Financial Officer – Adani Green Energy Limited,qa,True,114,115,104,3167.94,3226.23,133
+87,Puneet,analyst,,qa,False,44,44,41,3226.94,3244.16,42
+88,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,32,32,31,3250.2,3260.04,33
+89,Puneet,analyst,,qa,False,36,36,31,3261.35,3276.93,36
+90,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,16,16,10,3278.15,3282.39,10
+91,Puneet,analyst,,qa,False,10,10,10,3284.0,3286.54,10
+92,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,22,22,19,3288.06,3295.32,21
+93,Puneet,analyst,,qa,False,1,1,1,,,0
+94,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,13,13,13,3298.5,3301.44,13
+95,Moderator,moderator,,qa,False,11,11,11,3318.04,3320.4,11
+96,Sagar Adani,management,Executive Director – Adani Green Energy Limited,qa,False,13,13,13,3321.54,3324.2,13

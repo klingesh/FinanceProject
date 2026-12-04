@@ -1,0 +1,22 @@
+numpy
+pandas
+scipy
+matplotlib
+requests
+beautifulsoup4
+lxml
+PyMuPDF
+yfinance==1.7.0
+librosa==0.11.0
+praat-parselmouth==0.4.7
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+nvidia-cublas-cu12==12.9.2.10   # cuBLAS DLLs for CTranslate2 on the GPU (Windows)
+transformers==5.24.0
+torch==2.13.0                   # CPU build is enough (FinBERT runs on the CPU)
+rapidfuzz==3.14.6
+statsmodels==0.15.0
+nbformat
+nbconvert
+ipykernel
+# also needed on PATH: ffmpeg and ffprobe (audio decoding)

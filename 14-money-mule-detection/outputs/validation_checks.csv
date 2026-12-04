@@ -1,0 +1,14 @@
+check,observed,expected,passed
+unique held-out row ids,863900.0,863900.0,True
+held-out transfer count,863900.0,863900.0,True
+held-out laundering count,1611.0,1611.0,True
+rules sklearn average precision,0.002886785615195125,0.0028867856151951,True
+rules sklearn F1,0.0041941447531801,0.0041941447531801,True
+hgb_tx sklearn average precision,0.15527641088285135,0.1552764108828513,True
+hgb_tx sklearn F1,0.2583135391923991,0.258313539192399,True
+hgb_graph sklearn average precision,0.40546746087150365,0.4054674608715035,True
+hgb_graph sklearn F1,0.4191270860077022,0.4191270860077022,True
+gnn sklearn average precision,0.5931905370139218,0.5931905370139217,True
+gnn sklearn F1,0.6096376540903997,0.6096376540903996,True
+partially overlapping accounts,0.5,0.5,True
+disjoint accounts,0.0,0.0,True

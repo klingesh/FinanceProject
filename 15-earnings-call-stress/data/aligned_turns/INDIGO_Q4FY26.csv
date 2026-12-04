@@ -1,0 +1,82 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Operator,moderator,,prepared,False,80,83,83,0.14,40.53,105
+1,Richa Chhabra,management,HEAD OF INVESTOR RELATIONS,prepared,False,133,135,133,45.89,98.48,135
+2,Rahul Bhatia,management,MANAGING DIRECTOR,prepared,True,566,569,497,100.08,378.71,517
+3,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,prepared,True,2432,2462,2228,378.95,1437.9,2484
+4,Richa Chhabra,management,HEAD OF INVESTOR RELATIONS,prepared,False,41,43,43,1440.91,1455.06,43
+5,Moderator,moderator,,qa,False,13,13,11,1458.92,1491.05,85
+6,Binay Singh,analyst,,qa,False,74,75,72,1496.89,1520.9,74
+7,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,518,519,499,1524.62,1707.99,519
+8,Binay Singh,analyst,,qa,False,22,22,21,1710.16,1717.08,22
+9,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,91,93,72,1717.42,1760.29,92
+10,Moderator,moderator,,qa,False,11,11,11,1761.89,1764.65,11
+11,Arvind Sharma,analyst,,qa,False,63,65,61,1768.85,1794.78,72
+12,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,170,171,167,1798.16,1861.29,172
+13,Arvind Sharma,analyst,,qa,False,9,9,5,1863.88,1865.7,5
+14,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,67,68,67,1867.74,1884.4,68
+15,Arvind Sharma,analyst,,qa,False,48,48,41,1886.63,1904.99,45
+16,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,300,300,287,1907.79,2006.0,293
+17,Moderator,moderator,,qa,False,11,11,7,2009.41,2012.27,10
+18,Amyn Pirani,analyst,,qa,False,107,109,94,2017.73,2062.86,110
+19,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,273,276,263,2066.59,2160.23,271
+20,Amyn Pirani,analyst,,qa,False,26,27,23,2164.99,2177.27,25
+21,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,111,113,99,2179.77,2218.96,112
+22,Moderator,moderator,,qa,False,11,11,11,2225.7,2229.08,11
+23,Achal Kumar,analyst,,qa,False,71,72,70,2234.89,2257.05,74
+24,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,148,149,125,2262.43,2302.39,130
+25,Achal Kumar,analyst,,qa,False,69,69,62,2306.79,2326.52,68
+26,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,141,142,87,2326.82,2387.01,89
+27,Moderator,moderator,,qa,False,12,12,12,2391.19,2394.47,12
+28,Aditya Mongia,analyst,,qa,False,92,92,83,2403.25,2434.35,89
+29,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,113,113,109,2438.04,2479.14,112
+30,Aditya Mongia,analyst,,qa,False,69,69,63,2484.12,2509.81,65
+31,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,288,288,216,2509.95,2618.22,232
+32,Moderator,moderator,,qa,False,12,12,11,2627.91,2631.11,12
+33,Moderator,moderator,,qa,False,11,11,5,2638.46,2639.3,5
+34,Moderator,moderator,,qa,False,9,9,8,2645.8,2648.1,8
+35,Pramod Kumar,analyst,,qa,False,9,9,8,2650.44,2651.62,8
+36,Moderator,moderator,,qa,False,8,8,7,2652.46,2653.8,7
+37,Pramod Kumar,analyst,,qa,False,42,44,31,2654.02,2666.54,39
+38,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,8,8,1,,,0
+39,Pramod Kumar,analyst,,qa,False,25,25,22,2674.16,2682.9,24
+40,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,73,77,61,2682.9,2722.87,67
+41,Pramod Kumar,analyst,,qa,False,52,51,49,2724.32,2744.39,54
+42,Moderator,moderator,,qa,False,8,8,7,2744.71,2746.41,7
+43,Pramod Kumar,analyst,,qa,False,17,16,15,2747.74,2754.95,18
+44,Moderator,moderator,,qa,False,8,8,8,2755.61,2757.25,8
+45,Pramod Kumar,analyst,,qa,False,20,20,18,2758.54,2764.66,23
+46,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,65,66,62,2765.82,2790.07,67
+47,Moderator,moderator,,qa,False,11,11,8,2796.39,2798.87,10
+48,Krupashankar,analyst,,qa,False,66,66,48,2804.79,2827.03,59
+49,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,17,17,17,2829.89,2836.07,17
+50,Krupashankar,analyst,,qa,False,21,21,19,2838.11,2846.31,20
+51,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,57,57,54,2849.63,2870.11,54
+52,Krupashankar,analyst,,qa,False,28,28,26,2873.84,2885.58,26
+53,Moderator,moderator,,qa,False,33,33,29,2892.94,2917.04,36
+54,Prateek Kumar,analyst,,qa,False,51,51,41,2922.16,2937.33,48
+55,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,31,31,25,2938.49,2946.19,33
+56,Prateek Kumar,analyst,,qa,False,50,50,46,2950.81,2971.33,47
+57,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,17,17,14,2973.14,2978.69,16
+58,Moderator,moderator,,qa,False,12,12,8,2984.64,2987.72,10
+59,Ankur Periwal,analyst,,qa,False,92,93,93,2992.37,3027.93,93
+60,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,92,92,73,3035.08,3063.81,84
+61,Ankur Periwal,analyst,,qa,False,47,48,46,3063.95,3079.49,54
+62,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,149,151,147,3081.48,3130.52,151
+63,Moderator,moderator,,qa,False,12,12,8,3136.31,3139.55,9
+64,Sabri Hazarika,analyst,,qa,False,17,18,16,3142.43,3151.79,18
+65,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,17,18,17,3155.62,3161.13,18
+66,Sabri Hazarika,analyst,,qa,False,129,129,126,3162.01,3203.55,128
+67,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,46,46,45,3205.56,3222.1,49
+68,Moderator,moderator,,qa,False,12,12,11,3230.4,3234.28,12
+69,Jinesh Joshi,analyst,,qa,False,49,49,49,3238.68,3257.21,49
+70,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,120,124,118,3261.44,3301.1,128
+71,Jinesh Joshi,analyst,,qa,False,104,104,104,3302.77,3339.19,108
+72,Gaurav Negi,management,CHIEF FINANCIAL OFFICER,qa,True,216,219,205,3342.7,3419.78,222
+73,Moderator,moderator,,qa,False,13,13,11,3423.63,3426.67,12
+74,Karan Khanna,analyst,,qa,False,45,46,46,3430.59,3445.95,46
+75,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,44,44,39,3447.12,3460.56,42
+76,Karan Khanna,analyst,,qa,False,32,33,30,3461.92,3473.82,32
+77,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,114,116,110,3474.14,3525.91,116
+78,Karan Khanna,analyst,,qa,False,74,74,70,3527.61,3553.49,73
+79,Rahul Bhatia,management,MANAGING DIRECTOR,qa,True,49,49,48,3554.86,3568.05,48
+80,Moderator,moderator,,qa,False,68,68,38,3569.08,3582.03,38

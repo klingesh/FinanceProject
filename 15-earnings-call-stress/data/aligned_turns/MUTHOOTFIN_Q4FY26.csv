@@ -1,0 +1,118 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,89,90,84,0.0,31.04,90
+1,Sanket Chheda,host,,prepared,False,51,53,50,33.67,54.03,52
+2,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",prepared,True,678,685,516,56.56,452.81,652
+3,Moderator,moderator,,qa,False,24,26,15,456.13,496.9,17
+4,Shubham Gupta,analyst,,qa,False,57,57,52,502.35,523.33,56
+5,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,186,186,144,523.33,600.48,163
+6,Shubham Gupta,analyst,,qa,False,8,8,8,610.94,613.0,8
+7,Moderator,moderator,,qa,False,17,17,17,614.44,622.75,17
+8,Rushabh Doshi,analyst,,qa,False,152,152,139,625.05,685.65,144
+9,Rushabh Doshi,analyst,,qa,False,25,25,22,687.21,700.3,22
+10,Rushabh Doshi,analyst,,qa,False,25,25,17,700.92,707.3,20
+11,Rushabh Doshi,analyst,,qa,False,2,2,2,,,0
+12,Moderator,moderator,,qa,False,15,15,15,712.97,719.18,15
+13,Abhijit Tibrewal,analyst,,qa,False,206,206,197,719.28,803.48,206
+14,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,641,642,512,805.1,1053.49,585
+15,Abhijit Tibrewal,analyst,,qa,False,52,52,44,1056.01,1088.96,69
+16,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,115,115,95,1091.51,1135.93,106
+17,Abhijit Tibrewal,analyst,,qa,False,30,30,26,1138.15,1147.82,28
+18,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,27,27,24,1148.32,1157.42,28
+19,Abhijit Tibrewal,analyst,,qa,False,26,26,25,1158.72,1164.12,26
+20,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,2,2,2,,,0
+21,Moderator,moderator,,qa,False,14,14,14,1167.02,1173.84,14
+22,Piran Engineer,analyst,,qa,False,100,101,85,1176.44,1222.37,107
+23,Piran Engineer,analyst,,qa,False,34,34,31,1224.67,1239.12,35
+24,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,23,23,19,1239.5,1246.1,19
+25,Piran Engineer,analyst,,qa,False,13,13,12,1248.36,1252.72,12
+26,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,2,2,0,,,0
+27,Piran Engineer,analyst,,qa,False,57,57,50,1255.43,1280.54,52
+28,Piran Engineer,analyst,,qa,False,115,115,103,1282.28,1326.15,110
+29,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,56,56,54,1326.25,1346.31,54
+30,Piran Engineer,analyst,,qa,False,101,102,91,1348.22,1402.11,130
+31,Piran Engineer,analyst,,qa,False,13,13,12,1404.13,1406.85,12
+32,Moderator,moderator,,qa,False,15,15,15,1409.04,1416.48,15
+33,Rajiv Mehta,analyst,,qa,False,109,110,109,1418.15,1459.1,117
+34,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,363,367,301,1459.72,1598.83,322
+35,Rajiv Mehta,analyst,,qa,False,259,259,244,1601.96,1692.92,274
+36,Rajiv Mehta,analyst,,qa,False,27,27,24,1694.65,1710.67,25
+37,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,71,71,45,1710.71,1737.33,46
+38,Rajiv Mehta,analyst,,qa,False,96,96,86,1740.03,1776.75,92
+39,Rajiv Mehta,analyst,,qa,False,10,10,6,1779.66,1780.86,6
+40,Moderator,moderator,,qa,False,15,15,15,1785.32,1791.61,15
+41,Shanskar,analyst,,qa,False,54,54,51,1796.55,1819.69,56
+42,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,52,52,48,1820.33,1837.68,52
+43,Shanskar,analyst,,qa,False,30,30,27,1839.63,1851.27,29
+44,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,50,50,50,1852.3,1869.27,50
+45,Shanskar,analyst,,qa,False,3,3,3,1871.33,1872.41,3
+46,Moderator,moderator,,qa,False,16,16,16,1875.34,1881.99,16
+47,Jyoti Khatri,analyst,,qa,False,68,69,64,1893.21,1920.47,67
+48,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,45,45,42,1923.71,1942.48,45
+49,Jyoti Khatri,analyst,,qa,False,16,16,14,1945.82,1954.82,14
+50,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,26,26,26,1956.0,1966.78,28
+51,Jyoti Khatri,analyst,,qa,False,39,39,39,1969.16,1985.36,44
+52,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,57,59,57,1986.47,2009.61,61
+53,Jyoti Khatri,analyst,,qa,False,6,6,3,2013.74,2016.44,3
+54,Moderator,moderator,,qa,False,14,14,12,2017.65,2022.88,12
+55,Nischint Chawathe,analyst,,qa,False,22,22,22,2023.93,2032.41,24
+56,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,18,19,9,2040.17,2045.2,10
+57,Nischint Chawathe,analyst,,qa,False,32,33,30,2047.67,2060.75,36
+58,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,62,62,58,2061.3,2083.31,62
+59,Nischint Chawathe,analyst,,qa,False,8,8,7,2084.29,2086.45,8
+60,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,6,6,5,2087.65,2089.21,5
+61,Nischint Chawathe,analyst,,qa,False,25,25,24,2090.59,2096.47,25
+62,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,3,3,3,2096.49,2097.29,3
+63,Nischint Chawathe,analyst,,qa,False,78,79,69,2099.04,2129.9,76
+64,Nischint Chawathe,analyst,,qa,False,28,31,30,2130.52,2138.39,31
+65,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,1,1,0,,,0
+66,Nischint Chawathe,analyst,,qa,False,40,41,40,2138.91,2149.01,41
+67,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,53,56,33,2149.58,2168.59,37
+68,Nischint Chawathe,analyst,,qa,False,75,75,71,2177.74,2203.84,83
+69,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,46,46,29,2207.47,2223.87,31
+70,Nischint Chawathe,analyst,,qa,False,12,12,10,2225.35,2232.28,12
+71,Moderator,moderator,,qa,False,15,15,14,2234.0,2240.89,15
+72,Vikram Subramanian,analyst,,qa,False,256,260,241,2246.83,2356.41,272
+73,Vikram Subramanian,analyst,,qa,False,97,98,88,2359.09,2402.55,89
+74,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,9,9,8,2402.81,2405.53,9
+75,Vikram Subramanian,analyst,,qa,False,1,1,1,,,0
+76,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,71,72,67,2412.87,2438.12,67
+77,Vikram Subramanian,analyst,,qa,False,336,337,313,2441.86,2585.18,336
+78,Vikram Subramanian,analyst,,qa,False,6,6,3,2590.25,2594.0,5
+79,Moderator,moderator,,qa,False,14,14,13,2594.06,2599.96,14
+80,Shreepal Doshi,analyst,,qa,False,127,127,109,2602.63,2658.25,133
+81,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,24,24,13,2659.07,2666.79,17
+82,Shreepal Doshi,analyst,,qa,False,11,11,10,2667.69,2671.23,10
+83,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,31,31,21,2672.33,2682.69,30
+84,Shreepal Doshi,analyst,,qa,False,25,25,11,2685.19,2698.93,17
+85,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,33,33,16,2698.93,2708.71,22
+86,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,80,80,67,2711.49,2741.67,75
+87,Shreepal Doshi,analyst,,qa,False,71,71,64,2743.5,2772.1,69
+88,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,170,170,145,2772.85,2840.5,149
+89,Shreepal Doshi,analyst,,qa,False,187,187,168,2853.52,2923.11,173
+90,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,9,9,0,,,0
+91,Shreepal Doshi,analyst,,qa,False,14,14,11,2926.63,2929.67,13
+92,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,1,1,0,,,0
+93,Shreepal Doshi,analyst,,qa,False,3,3,3,2931.78,2932.68,5
+94,Moderator,moderator,,qa,False,15,15,14,2933.67,2939.63,15
+95,Sheelkumar Shah,analyst,,qa,False,26,26,26,2946.26,2957.28,27
+96,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,17,17,14,2958.63,2967.66,17
+97,Sheelkumar Shah,analyst,,qa,False,18,18,14,2968.08,2975.22,15
+98,Sheelkumar Shah,analyst,,qa,False,18,18,11,2975.74,2979.77,12
+99,Sheelkumar Shah,analyst,,qa,False,26,26,16,2981.55,2989.43,17
+100,Sheelkumar Shah,analyst,,qa,False,34,34,25,2991.1,3000.78,27
+101,Sheelkumar Shah,analyst,,qa,False,3,3,1,,,0
+102,Moderator,moderator,,qa,False,14,14,13,3005.2,3011.4,14
+103,Rakesh Kumar,analyst,,qa,False,85,86,81,3018.07,3064.64,96
+104,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,119,119,59,3065.07,3095.15,63
+105,Rakesh Kumar,analyst,,qa,False,203,203,187,3110.89,3189.12,199
+106,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,114,114,99,3189.3,3221.62,104
+107,Rakesh Kumar,analyst,,qa,False,28,28,26,3222.59,3233.62,33
+108,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,34,34,26,3235.22,3248.72,42
+109,Rakesh Kumar,analyst,,qa,False,126,126,111,3252.87,3299.29,131
+110,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,27,28,22,3299.63,3308.11,23
+111,Rakesh Kumar,analyst,,qa,False,106,107,104,3310.09,3347.74,121
+112,Rakesh Kumar,analyst,,qa,False,34,34,31,3349.64,3361.48,31
+113,Rakesh Kumar,analyst,,qa,False,7,7,5,3362.55,3366.77,5
+114,Moderator,moderator,,qa,False,24,24,24,3367.13,3377.17,24
+115,George A. Muthoot,management,"MANAGING DIRECTOR, MUTHOOT FINANCE",qa,True,182,182,35,3379.83,3457.13,38
+116,Moderator,moderator,,qa,False,26,26,26,3460.14,3467.78,26

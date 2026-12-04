@@ -1,0 +1,77 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,95,96,96,0.0,33.2,96
+1,Nidhi Verma,management,"HEAD, INVESTOR RELATIONS & CORPORATE COMMUNICATIONS",prepared,False,152,153,147,34.81,100.2,157
+2,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,prepared,True,1038,1058,1016,101.2,644.27,1062
+3,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,prepared,True,192,195,187,645.38,723.88,192
+4,Nidhi Verma,management,"HEAD, INVESTOR RELATIONS & CORPORATE COMMUNICATIONS",prepared,False,13,14,11,727.5,730.42,11
+5,Moderator,moderator,,qa,False,26,28,27,732.05,762.39,85
+6,Abneesh Roy,analyst,,qa,False,186,189,186,764.5,835.33,190
+7,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,447,453,440,837.03,1030.37,450
+8,Abneesh Roy,analyst,,qa,False,133,134,127,1032.32,1085.53,133
+9,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,354,353,344,1087.18,1224.83,353
+10,Abneesh Roy,analyst,,qa,False,9,9,6,1226.39,1228.01,7
+11,Moderator,moderator,,qa,False,16,16,15,1229.1,1234.5,16
+12,Vivek M.,analyst,,qa,False,125,122,122,1236.38,1271.28,126
+13,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,70,72,72,1274.32,1298.48,72
+14,Vivek M.,analyst,,qa,False,62,61,61,1301.42,1322.2,62
+15,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,73,74,72,1323.84,1350.76,73
+16,Vivek M.,analyst,,qa,False,41,41,41,1352.99,1364.85,41
+17,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,117,119,116,1366.31,1406.63,118
+18,Vivek M.,analyst,,qa,False,21,22,18,1408.05,1415.71,19
+19,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,125,124,122,1416.85,1469.7,125
+20,Vivek M.,analyst,,qa,False,75,75,69,1471.88,1495.39,69
+21,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,qa,True,104,105,96,1498.12,1530.48,100
+22,Vivek M.,analyst,,qa,False,11,11,11,1532.82,1536.18,11
+23,Moderator,moderator,,qa,False,16,16,16,1538.48,1543.54,16
+24,Mihir Shah,analyst,,qa,False,67,67,63,1555.28,1575.98,63
+25,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,268,265,255,1577.49,1673.78,266
+26,Mihir Shah,analyst,,qa,False,80,81,75,1675.53,1705.89,78
+27,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,98,100,100,1707.48,1746.07,100
+28,Mihir Shah,analyst,,qa,False,74,73,67,1748.34,1773.96,73
+29,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,41,41,41,1775.32,1790.1,41
+30,Mihir Shah,analyst,,qa,False,84,83,73,1791.5,1821.64,83
+31,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,151,153,145,1822.88,1882.26,148
+32,Mihir Shah,analyst,,qa,False,16,16,16,1884.0,1887.94,16
+33,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,0,,,0
+34,Moderator,moderator,,qa,False,16,16,15,1897.25,1904.63,22
+35,Aditya Soman,analyst,,qa,False,100,100,87,1907.71,1942.37,94
+36,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,91,97,95,1944.41,1982.87,96
+37,Aditya Soman,analyst,,qa,False,7,7,3,1985.6,1986.82,4
+38,Moderator,moderator,,qa,False,17,17,16,1988.24,1994.32,16
+39,Nihal Mahesh Jham,analyst,,qa,False,102,105,92,1999.83,2030.72,106
+40,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,qa,True,143,146,137,2032.72,2077.29,147
+41,Nihal Mahesh Jham,analyst,,qa,False,7,7,5,2082.2,2085.74,5
+42,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,qa,True,2,2,0,,,0
+43,Moderator,moderator,,qa,False,17,17,15,2086.75,2092.15,15
+44,Percy Panthaki,analyst,,qa,False,58,57,57,2094.71,2117.99,57
+45,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,qa,True,203,202,185,2119.92,2187.45,198
+46,Percy Panthaki,analyst,,qa,False,51,54,50,2190.14,2210.05,51
+47,Ashish Goenka,management,GROUP CHIEF FINANCIAL OFFICER,qa,True,47,47,42,2212.73,2229.05,47
+48,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,16,16,14,2229.45,2239.01,17
+49,Percy Panthaki,analyst,,qa,False,73,73,71,2241.07,2273.56,71
+50,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,203,204,196,2274.58,2363.18,204
+51,Percy Panthaki,analyst,,qa,False,10,10,9,2365.9,2368.2,9
+52,Moderator,moderator,,qa,False,17,17,15,2370.01,2375.96,17
+53,Manoj Menon,analyst,,qa,False,179,178,158,2376.82,2428.83,170
+54,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,518,521,499,2429.51,2636.1,518
+55,Manoj Menon,analyst,,qa,False,52,54,50,2637.81,2654.25,54
+56,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,128,127,124,2654.39,2704.85,126
+57,Manoj Menon,analyst,,qa,False,12,12,12,2706.39,2708.97,12
+58,Moderator,moderator,,qa,False,17,17,16,2710.35,2716.42,18
+59,Anurag Dayal,analyst,,qa,False,76,76,70,2718.08,2741.65,79
+60,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,96,96,95,2743.08,2780.83,95
+61,Anurag Dayal,analyst,,qa,False,29,29,28,2785.95,2793.87,28
+62,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,46,48,44,2795.33,2814.6,46
+63,Anurag Dayal,analyst,,qa,False,7,7,4,2816.61,2817.41,4
+64,Moderator,moderator,,qa,False,18,18,18,2819.14,2825.73,18
+65,Bharat Sheth,analyst,,qa,False,84,85,76,2826.29,2857.58,84
+66,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,175,178,165,2859.32,2926.29,178
+67,Bharat Sheth,analyst,,qa,False,7,7,6,2928.29,2929.93,6
+68,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,2,2,0,,,0
+69,Moderator,moderator,,qa,False,6,6,2,,,0
+70,Nidhi Verma,management,"HEAD, INVESTOR RELATIONS & CORPORATE COMMUNICATIONS",qa,False,102,102,90,2935.29,2975.68,95
+71,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,100,100,95,2976.12,3015.37,101
+72,Nidhi Verma,management,"HEAD, INVESTOR RELATIONS & CORPORATE COMMUNICATIONS",qa,False,24,24,20,3016.28,3024.68,20
+73,Sunil D’Souza,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER,qa,True,131,130,127,3027.74,3093.14,131
+74,Nidhi Verma,management,"HEAD, INVESTOR RELATIONS & CORPORATE COMMUNICATIONS",qa,False,72,71,64,3094.63,3119.98,69
+75,Moderator,moderator,,qa,False,25,25,25,3121.31,3129.26,25

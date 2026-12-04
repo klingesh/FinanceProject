@@ -1,0 +1,67 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,101,102,100,0.18,35.78,102
+1,Sabri Hazarika,host,,prepared,False,117,113,108,39.47,89.81,123
+2,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,prepared,True,878,872,792,94.52,502.75,891
+3,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,prepared,True,301,306,290,504.38,668.45,309
+4,Moderator,moderator,,qa,False,28,28,28,670.86,705.99,84
+5,Manish Somaiya,analyst,,qa,False,43,43,43,708.19,724.55,43
+6,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,149,149,139,729.76,807.01,146
+7,Manish Somaiya,analyst,,qa,False,58,58,58,808.25,843.82,62
+8,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,135,138,136,846.64,938.34,147
+9,Manish Somaiya,analyst,,qa,False,15,16,15,940.6,947.32,15
+10,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,57,58,55,948.86,972.63,55
+11,Manish Somaiya,analyst,,qa,False,102,105,103,975.97,1035.18,111
+12,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,193,196,191,1037.14,1138.22,193
+13,Manish Somaiya,analyst,,qa,False,27,27,26,1144.4,1155.06,26
+14,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,258,260,249,1157.24,1303.88,267
+15,Manish Somaiya,analyst,,qa,False,27,27,26,1309.25,1317.61,27
+16,Moderator,moderator,,qa,False,18,18,18,1321.66,1328.38,18
+17,Mohit Kumar,analyst,,qa,False,51,51,45,1329.39,1350.54,48
+18,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,25,25,22,1353.48,1367.79,26
+19,Mohit Kumar,analyst,,qa,False,5,5,0,,,0
+20,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,51,51,46,1370.96,1409.09,56
+21,Mohit Kumar,analyst,,qa,False,47,47,46,1410.53,1431.6,46
+22,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,7,7,7,1434.87,1436.13,7
+23,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,80,81,72,1437.51,1463.55,81
+24,Mohit Kumar,analyst,,qa,False,22,22,18,1464.8,1472.58,20
+25,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,41,41,39,1473.14,1489.01,42
+26,Mohit Kumar,analyst,,qa,False,46,46,43,1491.03,1511.85,45
+27,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,38,38,34,1514.98,1532.32,39
+28,Mohit Kumar,analyst,,qa,False,31,31,27,1533.21,1541.85,28
+29,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,85,85,84,1543.66,1576.03,88
+30,Mohit Kumar,analyst,,qa,False,38,40,39,1577.89,1590.83,41
+31,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,14,15,14,1595.09,1599.89,15
+32,Mohit Kumar,analyst,,qa,False,8,8,8,1601.55,1603.87,8
+33,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,9,9,9,1604.93,1609.73,12
+34,Mohit Kumar,analyst,,qa,False,9,9,6,1613.24,1623.24,18
+35,Moderator,moderator,,qa,False,17,17,17,1628.04,1634.56,17
+36,Deval Shah,analyst,,qa,False,107,107,103,1635.99,1678.46,107
+37,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,6,6,6,1681.1,1682.58,6
+38,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,89,90,86,1683.91,1711.67,88
+39,Deval Shah,analyst,,qa,False,1,1,0,,,0
+40,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,233,234,225,1718.24,1819.18,245
+41,Deval Shah,analyst,,qa,False,21,21,19,1821.8,1829.18,20
+42,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,61,61,57,1829.56,1859.37,57
+43,Deval Shah,analyst,,qa,False,4,4,3,1860.96,1862.84,3
+44,Moderator,moderator,,qa,False,18,18,17,1868.13,1884.69,49
+45,Nirav Shah,analyst,,qa,False,53,53,50,1886.79,1906.78,51
+46,Moderator,moderator,,qa,False,7,7,7,1908.42,1910.44,7
+47,Nirav Shah,analyst,,qa,False,38,38,36,1910.78,1926.26,43
+48,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,113,113,103,1928.24,1977.27,107
+49,Nirav Shah,analyst,,qa,False,70,70,66,1979.08,2002.97,77
+50,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,15,15,13,2007.72,2014.82,14
+51,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,47,47,42,2016.46,2031.0,50
+52,Nirav Shah,analyst,,qa,False,24,24,24,2033.23,2040.81,27
+53,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,9,10,9,2042.11,2047.05,12
+54,Nirav Shah,analyst,,qa,False,10,10,10,2049.75,2053.03,10
+55,Arun Bansal,management,CHIEF EXECUTIVE OFFICER – ADANI AIRPORT HOLDINGS LIMITED,qa,True,15,15,12,2054.75,2058.19,12
+56,Nirav Shah,analyst,,qa,False,12,12,9,2060.99,2064.23,13
+57,Moderator,moderator,,qa,False,19,19,18,2065.47,2085.49,50
+58,Sabri Hazarika,host,,qa,False,94,94,90,2087.52,2121.85,92
+59,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,188,190,175,2122.53,2210.49,185
+60,Sabri Hazarika,host,,qa,False,35,35,35,2213.68,2225.06,36
+61,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,23,23,23,2225.22,2230.68,23
+62,Sabri Hazarika,host,,qa,False,10,10,6,2232.8,2233.96,6
+63,Moderator,moderator,,qa,False,23,23,23,2237.1,2245.0,23
+64,Robbie Singh,management,CHIEF FINANCIAL OFFICER – ADANI ENTERPRISES LIMITED,qa,True,45,46,44,2248.28,2262.14,46
+65,Moderator,moderator,,qa,False,23,23,22,2264.23,2271.74,23

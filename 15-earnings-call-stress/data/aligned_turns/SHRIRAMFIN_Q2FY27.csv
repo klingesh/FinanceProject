@@ -1,0 +1,164 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Moderator,moderator,,prepared,False,97,99,94,0.05,36.83,97
+1,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,prepared,False,950,972,70,38.57,606.62,90
+2,Parag Sharma,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – SHRIRAM FINANCE LIMITED,prepared,True,494,499,436,642.03,1016.0,557
+3,Moderator,moderator,,qa,False,28,28,26,1016.0,1056.29,84
+4,Chintan,analyst,,qa,False,88,89,89,1058.25,1104.82,89
+5,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,128,128,11,1135.0,1141.81,12
+6,Chintan,analyst,,qa,False,36,36,33,1188.78,1198.8,35
+7,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,3,3,0,,,0
+8,Chintan,analyst,,qa,False,1,1,1,,,0
+9,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,49,49,6,1204.09,1205.35,6
+10,Chintan,analyst,,qa,False,79,79,79,1227.44,1258.38,89
+11,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,60,60,0,,,0
+12,Chintan,analyst,,qa,False,17,16,14,1261.14,1293.14,14
+13,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,69,69,3,1299.34,1300.36,3
+14,Chintan,analyst,,qa,False,75,74,74,1337.07,1362.57,78
+15,Parag Sharma,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – SHRIRAM FINANCE LIMITED,qa,True,110,110,104,1364.52,1417.66,112
+16,Chintan,analyst,,qa,False,57,58,56,1420.37,1440.43,63
+17,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,86,86,0,,,0
+18,Chintan,analyst,,qa,False,12,12,11,1443.39,1493.7,13
+19,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,2,2,2,,,0
+20,Chintan,analyst,,qa,False,2,2,0,,,0
+21,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,18,18,18,1497.1,1502.88,18
+22,Chintan,analyst,,qa,False,7,7,7,1505.27,1506.73,7
+23,Moderator,moderator,,qa,False,17,17,13,1508.98,1515.04,19
+24,Zhixuan Gao,analyst,,qa,False,3,3,0,,,0
+25,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,1,1,1,,,0
+26,Zhixuan Gao,analyst,,qa,False,48,48,38,1523.01,1545.45,42
+27,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,72,72,7,1546.25,1573.49,7
+28,Zhixuan Gao,analyst,,qa,False,42,42,30,1588.02,1603.76,32
+29,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,69,70,38,1605.85,1628.31,41
+30,Zhixuan Gao,analyst,,qa,False,6,6,2,,,0
+31,Moderator,moderator,,qa,False,18,18,14,1650.64,1655.58,15
+32,Piran Engineer,analyst,,qa,False,39,39,36,1657.55,1673.71,39
+33,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,7,7,5,1675.02,1677.04,8
+34,Piran Engineer,analyst,,qa,False,38,38,30,1678.52,1692.94,40
+35,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,4,4,3,1694.16,1695.36,3
+36,Piran Engineer,analyst,,qa,False,2,2,0,,,0
+37,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,67,67,43,1695.74,1725.6,44
+38,Piran Engineer,analyst,,qa,False,61,64,47,1736.56,1753.86,48
+39,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,34,34,8,1754.89,1758.65,8
+40,Piran Engineer,analyst,,qa,False,28,28,24,1779.64,1789.06,24
+41,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,9,9,0,,,0
+42,Piran Engineer,analyst,,qa,False,12,12,9,1801.54,1804.52,9
+43,Moderator,moderator,,qa,False,18,18,16,1807.62,1813.66,18
+44,Raghav Garg,analyst,,qa,False,40,40,38,1815.94,1829.44,40
+45,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,26,26,26,1831.83,1837.81,26
+46,Raghav Garg,analyst,,qa,False,16,16,16,1839.94,1846.18,16
+47,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,18,18,16,1848.6,1854.52,17
+48,Raghav Garg,analyst,,qa,False,10,10,9,1859.21,1861.81,9
+49,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,1,1,1,,,0
+50,Raghav Garg,analyst,,qa,False,61,63,53,1865.32,1887.94,61
+51,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,37,38,26,1888.16,1901.47,26
+52,Raghav Garg,analyst,,qa,False,30,31,28,1911.75,1921.93,29
+53,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,13,13,11,1923.71,1927.71,12
+54,Raghav Garg,analyst,,qa,False,8,8,6,1928.92,1933.73,7
+55,Moderator,moderator,,qa,False,17,17,15,1933.73,1940.7,17
+56,Dheeraj Mali,analyst,,qa,False,59,59,59,1942.28,1966.05,59
+57,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,22,22,15,1970.35,1973.61,15
+58,Dheeraj Mali,analyst,,qa,False,39,39,34,1975.26,1991.42,39
+59,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,61,61,25,1993.52,2013.79,25
+60,Dheeraj Mali,analyst,,qa,False,9,9,6,2021.72,2023.56,6
+61,Moderator,moderator,,qa,False,17,17,15,2027.31,2031.96,17
+62,Kunal Shah,analyst,,qa,False,110,112,101,2037.59,2075.74,106
+63,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,187,188,83,2077.66,2172.0,96
+64,Kunal Shah,analyst,,qa,False,122,127,122,2173.61,2218.15,126
+65,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,26,26,26,2220.52,2233.6,26
+66,Kunal Shah,analyst,,qa,False,21,22,16,2235.74,2240.24,17
+67,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,31,31,21,2240.48,2260.27,21
+68,Kunal Shah,analyst,,qa,False,118,117,103,2264.6,2303.9,112
+69,Parag Sharma,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – SHRIRAM FINANCE LIMITED,qa,True,73,75,72,2306.32,2340.62,75
+70,Kunal Shah,analyst,,qa,False,34,34,34,2341.28,2349.96,34
+71,Parag Sharma,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – SHRIRAM FINANCE LIMITED,qa,True,4,4,4,2350.71,2352.05,4
+72,Kunal Shah,analyst,,qa,False,11,11,11,2353.39,2356.97,12
+73,Moderator,moderator,,qa,False,17,17,16,2359.62,2364.88,17
+74,Shreepal Doshi,analyst,,qa,False,69,70,69,2367.66,2393.58,69
+75,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,146,149,81,2396.23,2453.18,87
+76,Shreepal Doshi,analyst,,qa,False,55,55,53,2453.18,2497.04,56
+77,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,3,3,0,,,0
+78,Shreepal Doshi,analyst,,qa,False,50,50,50,2503.93,2521.01,52
+79,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,77,79,74,2522.14,2551.39,77
+80,Shreepal Doshi,analyst,,qa,False,16,16,15,2553.36,2557.48,19
+81,Moderator,moderator,,qa,False,18,18,15,2561.07,2567.09,18
+82,Vivek Singh,analyst,,qa,False,43,43,41,2571.55,2586.91,44
+83,Parag Sharma,management,MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – SHRIRAM FINANCE LIMITED,qa,True,68,68,64,2588.84,2614.28,64
+84,Vivek Singh,analyst,,qa,False,72,71,63,2616.9,2657.02,64
+85,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,44,44,2,,,0
+86,Vivek Singh,analyst,,qa,False,12,12,5,2677.39,2679.27,6
+87,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,1,1,0,,,0
+88,Vivek Singh,analyst,,qa,False,3,3,0,,,0
+89,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,7,7,2,,,0
+90,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,3,3,0,,,0
+91,Vivek Singh,analyst,,qa,False,5,5,2,,,0
+92,Moderator,moderator,,qa,False,17,17,13,2698.35,2702.91,13
+93,Abhishek Murarka,analyst,,qa,False,7,7,7,2705.27,2706.47,7
+94,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,1,1,1,,,0
+95,Abhishek Murarka,analyst,,qa,False,85,88,74,2709.82,2740.24,80
+96,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,14,14,12,2742.74,2750.71,12
+97,Abhishek Murarka,analyst,,qa,False,1,1,1,,,0
+98,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,68,68,18,2752.71,2786.58,20
+99,Abhishek Murarka,analyst,,qa,False,88,88,80,2787.73,2813.0,81
+100,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,27,27,24,2814.88,2825.14,24
+101,Abhishek Murarka,analyst,,qa,False,15,15,13,2825.46,2829.28,16
+102,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,8,8,8,2830.07,2832.39,9
+103,Abhishek Murarka,analyst,,qa,False,8,8,0,,,0
+104,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,26,26,23,2833.99,2843.2,24
+105,Abhishek Murarka,analyst,,qa,False,9,9,9,2846.26,2850.43,9
+106,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,70,70,29,2851.96,2889.43,32
+107,Abhishek Murarka,analyst,,qa,False,21,22,15,2889.43,2895.29,15
+108,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,34,34,26,2895.61,2908.98,27
+109,Abhishek Murarka,analyst,,qa,False,24,23,16,2913.28,2919.26,17
+110,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,2,2,0,,,0
+111,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,2,2,0,,,0
+112,Abhishek Murarka,analyst,,qa,False,3,3,1,,,0
+113,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,3,3,3,2924.74,2925.62,3
+114,Abhishek Murarka,analyst,,qa,False,28,28,17,2927.37,2934.09,17
+115,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,14,14,11,2934.57,2939.15,11
+116,Abhishek Murarka,analyst,,qa,False,13,13,13,2940.88,2944.46,13
+117,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,2,2,2,,,0
+118,Moderator,moderator,,qa,False,16,16,13,2947.94,2951.94,14
+119,Renish,analyst,,qa,False,101,102,86,2954.28,3002.12,107
+120,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,130,130,86,3004.05,3053.33,92
+121,Renish,analyst,,qa,False,30,30,26,3058.27,3069.01,34
+122,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,39,39,24,3070.22,3088.3,24
+123,Renish,analyst,,qa,False,42,42,32,3089.85,3112.29,40
+124,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,46,47,28,3114.1,3131.73,30
+125,Renish,analyst,,qa,False,10,10,6,3135.95,3138.72,6
+126,Moderator,moderator,,qa,False,18,18,16,3140.96,3147.08,18
+127,Aditya Tiwari,analyst,,qa,False,141,141,107,3148.4,3198.61,133
+128,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,126,125,26,3200.11,3262.51,30
+129,Aditya Tiwari,analyst,,qa,False,50,50,44,3264.44,3282.46,52
+130,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,14,14,14,3283.12,3288.54,15
+131,Aditya Tiwari,analyst,,qa,False,26,26,23,3290.35,3300.21,27
+132,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,1,1,1,,,0
+133,Aditya Tiwari,analyst,,qa,False,22,22,17,3303.47,3312.59,24
+134,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,44,44,21,3312.99,3333.08,21
+135,Aditya Tiwari,analyst,,qa,False,35,36,35,3334.93,3348.05,36
+136,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,40,40,26,3349.4,3364.41,26
+137,Aditya Tiwari,analyst,,qa,False,10,10,7,3367.92,3369.62,7
+138,Moderator,moderator,,qa,False,19,19,18,3371.68,3377.83,19
+139,Pranuj Shah,analyst,,qa,False,35,35,30,3379.94,3390.5,33
+140,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,47,48,45,3392.42,3412.8,46
+141,Pranuj Shah,analyst,,qa,False,38,38,33,3415.04,3428.13,41
+142,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,28,28,26,3428.94,3436.15,28
+143,Pranuj Shah,analyst,,qa,False,47,47,40,3437.04,3452.09,40
+144,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,7,7,6,3452.09,3452.99,6
+145,Pranuj Shah,analyst,,qa,False,19,19,16,3455.45,3461.67,19
+146,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,24,24,21,3462.17,3469.77,23
+147,Pranuj Shah,analyst,,qa,False,31,30,28,3474.59,3484.21,29
+148,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,17,17,10,3485.49,3500.68,11
+149,Pranuj Shah,analyst,,qa,False,13,13,12,3503.92,3507.56,12
+150,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,7,7,7,3508.62,3511.1,7
+151,Pranuj Shah,analyst,,qa,False,10,10,8,3511.83,3514.61,8
+152,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,22,22,18,3516.22,3522.52,19
+153,Pranuj Shah,analyst,,qa,False,14,14,9,3525.18,3528.02,12
+154,Moderator,moderator,,qa,False,14,14,13,3530.22,3535.16,14
+155,Hardik Shah,analyst,,qa,False,115,115,102,3537.66,3583.53,117
+156,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,200,200,32,3585.76,3632.06,33
+157,Hardik Shah,analyst,,qa,False,6,6,3,3633.64,3692.7,3
+158,S. Sunder,management,JOINT MANAGING DIRECTOR AND CHIEF FINANCIAL OFFICER – SHRIRAM FINANCE LIMITED,qa,True,46,47,37,3697.16,3714.86,39
+159,Hardik Shah,analyst,,qa,False,7,7,6,3717.23,3722.05,7
+160,Moderator,moderator,,qa,False,28,28,28,3725.06,3734.67,28
+161,Umesh Revankar,management,EXECUTIVE VICE CHAIRMAN – SHRIRAM FINANCE LIMITED,qa,False,101,102,2,,,0
+162,Moderator,moderator,,qa,False,27,27,18,3786.11,3794.99,23

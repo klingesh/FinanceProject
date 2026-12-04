@@ -1,0 +1,196 @@
+{
+ "source": "Yahoo Finance via yfinance",
+ "yfinance_version": "1.7.0",
+ "download_time_ist": "2026-12-01 22:34 IST",
+ "start": "2025-06-01",
+ "end_inclusive": "2026-11-20",
+ "auto_adjust": false,
+ "price_used": "Adj Close",
+ "tickers": {
+  "^NSEI": {
+   "rows": 365,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ADANIENSOL.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ADANIENT.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ADANIGREEN.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ADANIPORTS.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ADANIPOWER.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "APOLLOHOSP.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "BOSCHLTD.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "BPCL.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "BRITANNIA.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "CHOLAFIN.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "DIVISLAB.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "DLF.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "DRREDDY.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "GAIL.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "GODREJCP.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "GRASIM.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "HINDALCO.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "HYUNDAI.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "INDIGO.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "IRFC.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "JSWSTEEL.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "KOTAKBANK.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "MAZDOCK.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "MUTHOOTFIN.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "PIDILITIND.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "POLYCAB.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "POWERGRID.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "SHRIRAMFIN.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "TATACAP.NS": {
+   "rows": 274,
+   "first": "2025-10-13",
+   "last": "2026-11-20"
+  },
+  "TATACONSUM.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "TECHM.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "TORNTPHARM.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "UNIONBANK.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "VBL.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "WIPRO.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  },
+  "ZYDUSLIFE.NS": {
+   "rows": 366,
+   "first": "2025-06-02",
+   "last": "2026-11-20"
+  }
+ }
+}

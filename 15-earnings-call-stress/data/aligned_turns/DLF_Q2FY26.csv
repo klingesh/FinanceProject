@@ -1,0 +1,89 @@
+turn,speaker,role,title,section,ceo_md_cfo,n_words,norm_words,matched,start_s,end_s,whisper_words
+0,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",prepared,True,639,659,618,2.96,363.37,792
+1,Moderator,moderator,,qa,False,31,33,19,365.6,373.68,24
+2,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,15,17,15,392.98,399.84,16
+3,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,3,4,1,,,0
+4,Akash Gupta,analyst,,qa,False,79,79,78,421.83,453.83,78
+5,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,236,236,212,459.79,579.57,255
+6,Akash Gupta,analyst,,qa,False,47,49,47,580.75,598.91,47
+7,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,63,63,39,612.09,632.27,44
+8,Akash Gupta,analyst,,qa,False,16,16,15,633.72,637.62,16
+9,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,34,34,31,640.14,655.21,40
+10,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,61,62,57,656.63,681.38,75
+11,Akash Gupta,analyst,,qa,False,10,10,10,682.63,684.29,10
+12,Moderator,moderator,,qa,False,16,16,16,692.58,698.06,16
+13,Parikshit Khandpal,analyst,,qa,False,53,54,52,701.19,713.09,53
+14,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,86,86,67,714.49,752.72,91
+15,Parikhit Khandpal,analyst,,qa,False,51,51,45,754.1,768.2,48
+16,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,164,166,155,770.87,828.28,166
+17,Parikhit Khandpal,analyst,,qa,False,91,91,88,830.63,855.32,89
+18,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,13,13,13,856.6,860.32,13
+19,Parikhit Khandpal,analyst,,qa,False,10,10,6,862.28,864.24,8
+20,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,355,356,336,865.98,1014.74,399
+21,Parikhit Khandpal,analyst,,qa,False,46,48,48,1018.44,1030.46,49
+22,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,116,116,107,1032.24,1079.06,114
+23,Parikhit Khandpal,analyst,,qa,False,55,56,52,1080.7,1097.62,56
+24,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,211,212,200,1098.21,1189.5,237
+25,Parikhit Khandpal,analyst,,qa,False,2,2,1,,,0
+26,Moderator,moderator,,qa,False,16,16,16,1202.02,1207.66,17
+27,Pritesh Seth,analyst,,qa,False,72,71,66,1226.18,1253.33,72
+28,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,280,283,261,1254.43,1368.24,320
+29,Pritesh Seth,analyst,,qa,False,22,22,21,1372.2,1384.32,27
+30,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,12,12,6,1386.83,1391.47,9
+31,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,15,15,14,1392.73,1399.47,14
+32,Pritesh Seth,analyst,,qa,False,2,2,2,,,0
+33,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,7,7,7,1403.96,1407.42,8
+34,Pritesh Seth,analyst,,qa,False,3,3,3,1409.71,1410.47,3
+35,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,24,24,22,1411.49,1430.63,42
+36,Pritesh Seth,analyst,,qa,False,179,184,165,1433.42,1502.84,197
+37,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,5,5,1,,,0
+38,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,114,116,83,1517.41,1552.3,90
+39,Pritesh Seth,analyst,,qa,False,54,55,50,1553.64,1574.66,61
+40,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,61,62,62,1575.54,1597.48,66
+41,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,43,44,38,1598.16,1614.38,44
+42,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,125,126,114,1617.14,1679.85,137
+43,Pritesh Seth,analyst,,qa,False,7,7,0,,,0
+44,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,31,31,2,,,0
+45,Pritesh Seth,analyst,,qa,False,14,14,1,,,0
+46,Moderator,moderator,,qa,False,15,15,14,1725.41,1729.73,14
+47,Abhinav Sinha,analyst,,qa,False,47,48,47,1733.48,1751.02,47
+48,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,114,116,85,1752.04,1797.17,92
+49,Abhinav Sinha,analyst,,qa,False,13,13,12,1804.11,1815.3,13
+50,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,1,1,1,,,0
+51,Abhinav Sinha,analyst,,qa,False,26,26,25,1819.97,1831.77,29
+52,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,73,74,72,1833.32,1862.34,78
+53,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,38,40,40,1862.4,1876.72,40
+54,Abhinav Sinha,analyst,,qa,False,39,40,40,1879.93,1896.21,43
+55,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,182,182,166,1898.05,1973.32,200
+56,Abhinav Sinha,analyst,,qa,False,26,26,26,1976.92,1986.43,28
+57,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,173,175,162,1989.03,2065.46,183
+58,Abhinav Sinha,analyst,,qa,False,6,6,6,2069.38,2071.5,6
+59,Moderator,moderator,,qa,False,20,20,18,2099.9,2106.68,23
+60,Puneet Gulati,analyst,,qa,False,40,40,40,2112.25,2124.21,42
+61,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,32,32,24,2126.55,2142.02,34
+62,Puneet Gulati,analyst,,qa,False,20,20,19,2148.98,2157.48,19
+63,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,95,97,87,2157.95,2196.89,96
+64,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,23,23,22,2196.97,2205.17,23
+65,Puneet Gulati,analyst,,qa,False,8,8,3,2205.49,2207.27,8
+66,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,1,1,0,,,0
+67,Puneet Gulati,analyst,,qa,False,47,47,43,2207.89,2224.28,47
+68,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,7,7,0,,,0
+69,Puneet Gulati,analyst,,qa,False,1,1,0,,,0
+70,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,70,70,64,2234.86,2259.72,70
+71,Puneet Gulati,analyst,,qa,False,48,48,42,2261.69,2278.99,47
+72,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,2,2,2,,,0
+73,Puneet Gulati,analyst,,qa,False,14,14,13,2281.74,2283.8,13
+74,Moderator,moderator,,qa,False,15,15,15,2288.19,2292.71,15
+75,Parvez,analyst,,qa,False,44,45,42,2296.31,2312.95,46
+76,Badal Bagri,management,"GROUP CHIEF FINANCIAL OFFICER, DLF LIMITED.",qa,True,134,137,132,2322.48,2365.76,144
+77,Parvez,analyst,,qa,False,40,41,38,2369.53,2392.77,49
+78,Sriram Khattar,management,"VICE CHAIRMAN AND MANAGING DIRECTOR (RENTAL BUSINESS), DLF LIMITED",qa,True,82,82,74,2393.45,2435.99,81
+79,Parvez,analyst,,qa,False,7,7,7,2440.66,2442.94,7
+80,Moderator,moderator,,qa,False,19,19,19,2447.28,2453.94,19
+81,Ronald Sioni,analyst,,qa,False,88,88,85,2458.32,2495.91,92
+82,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,162,162,145,2500.93,2572.27,164
+83,Aakash Ohri,management,JOINT MANAGING DIRECTOR AND CHIEF BUSINESS OFFICER,qa,True,356,356,329,2572.73,2712.03,359
+84,Ronald Sioni,analyst,,qa,False,14,14,12,2714.08,2718.78,12
+85,Moderator,moderator,,qa,False,33,33,33,2722.82,2731.42,33
+86,Ashok Tyagi,management,"MANAGING DIRECTOR, DLF LIMITED",qa,True,165,169,165,2732.21,2804.56,178
+87,Moderator,moderator,,qa,False,28,28,28,2805.0,2815.39,32

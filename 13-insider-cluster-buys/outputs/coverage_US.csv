@@ -1,0 +1,31 @@
+market,rule,step,type,events_left
+US,headline,events in the sample period,cluster,12568
+US,headline,events in the sample period,single,44952
+US,headline,ticker has Yahoo prices,cluster,7245
+US,headline,ticker has Yahoo prices,single,27806
+US,headline,at least 120 trading days of prices before day 0,cluster,6152
+US,headline,at least 120 trading days of prices before day 0,single,25255
+US,headline,ticker check: filed price within 1.5x of Yahoo's unadjusted close,cluster,5933
+US,headline,ticker check: filed price within 1.5x of Yahoo's unadjusted close,single,24395
+US,headline,price on day 0 at least US$5 (US only),cluster,4451
+US,headline,price on day 0 at least US$5 (US only),single,19014
+US,S1_k2,events in the sample period,cluster,23770
+US,S1_k2,events in the sample period,single,43673
+US,S1_k2,ticker has Yahoo prices,cluster,14010
+US,S1_k2,ticker has Yahoo prices,single,26993
+US,S1_k2,at least 120 trading days of prices before day 0,cluster,12236
+US,S1_k2,at least 120 trading days of prices before day 0,single,24494
+US,S1_k2,ticker check: filed price within 1.5x of Yahoo's unadjusted close,cluster,11808
+US,S1_k2,ticker check: filed price within 1.5x of Yahoo's unadjusted close,single,23656
+US,S1_k2,price on day 0 at least US$5 (US only),cluster,8848
+US,S1_k2,price on day 0 at least US$5 (US only),single,18417
+US,S2_w60,events in the sample period,cluster,13760
+US,S2_w60,events in the sample period,single,43428
+US,S2_w60,ticker has Yahoo prices,cluster,7976
+US,S2_w60,ticker has Yahoo prices,single,26856
+US,S2_w60,at least 120 trading days of prices before day 0,cluster,6827
+US,S2_w60,at least 120 trading days of prices before day 0,single,24371
+US,S2_w60,ticker check: filed price within 1.5x of Yahoo's unadjusted close,cluster,6589
+US,S2_w60,ticker check: filed price within 1.5x of Yahoo's unadjusted close,single,23546
+US,S2_w60,price on day 0 at least US$5 (US only),cluster,4970
+US,S2_w60,price on day 0 at least US$5 (US only),single,18325
